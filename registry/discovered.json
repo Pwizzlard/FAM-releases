@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-05T0319",
+ "built": "2026-12-05T0807",
  "tier": "discovered",
  "addons": [
   {
@@ -31,7 +31,7 @@
     "Polestar_zhCN",
     "Polestar_zhTW"
    ],
-   "stars": 404,
+   "stars": 405,
    "summary": "Leveling guides for World of Warcraft: Forever: an in-game guide addon with simulated 1-60 routes, a waypoint arrow and travel planner, plus the data pipeline and authoring toolchain.",
    "updated": "2026-12-01",
    "sources": [
@@ -607,7 +607,7 @@
    ],
    "stars": 55,
    "summary": "An open source, seamless world map addon for WoW Forever that prioritizes the original Vanilla art style. Finally zoom and pan in the world map with a truly open source community built map addon. ",
-   "updated": "2026-12-03",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -5255,7 +5255,7 @@
    ],
    "stars": 8,
    "summary": "Shows CC, defensive, and important aura notifications.",
-   "updated": "2026-12-02",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -6960,7 +6960,7 @@
    ],
    "stars": 6,
    "summary": "SpellCoda  - Addon for World of Warcraft Classic",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -17680,6 +17680,23 @@
    ]
   },
   {
+   "name": "ChatFR",
+   "category": "chat",
+   "folders": [
+    "ChatFR"
+   ],
+   "stars": 2,
+   "summary": "Live chat translator for WoW Forever \u2014 read and reply in any language (FR/EN app) \u00b7 Traduction en direct du tchat de WoW Forever",
+   "updated": "2026-12-05",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "puenteur/Wow-traducteur",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "QuietUI",
    "category": "ui",
    "folders": [
@@ -17845,7 +17862,7 @@
    ],
    "stars": 2,
    "summary": "Modern guild window for WoW Forever: chat first, census of active members, professions and recipe search, synced between Guildy users.",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -20347,7 +20364,7 @@
    ],
    "stars": 1,
    "summary": "A free World of Warcraft addon that explains why, not just what: weekly planning, Great Vault advice, Delves coaching, a beginner professions course and a class keybind coach. Seven languages built in, no dependencies.",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -23941,6 +23958,25 @@
    ]
   },
   {
+   "name": "NodeRadar",
+   "category": "qol",
+   "folders": [
+    "NodeRadar"
+   ],
+   "stars": 1,
+   "summary": "",
+   "updated": "2026-11-13",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "Spotnick2/NodeRadar",
+     "flavors": [
+      "forever"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Priestly Forever",
    "category": "class",
    "folders": [
@@ -24182,7 +24218,7 @@
    ],
    "stars": 1,
    "summary": "TenUI - a clean, combat-focused HUD for World of Warcraft: cooldowns, auras, resources, cast bar and trinkets in one configurable package.",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -24473,7 +24509,7 @@
    ],
    "stars": 1,
    "summary": "Browse, track, craft, and place every World of Warcraft housing decoration -- full catalog with 3D previews, sources, account-wide collection tracking, and one-click in-editor placement.",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -26545,108 +26581,6 @@
    ]
   },
   {
-   "name": "EzWoW-ChatTranslator",
-   "category": "chat",
-   "folders": [
-    "EzWoW-ChatTranslator"
-   ],
-   "stars": 1,
-   "summary": "",
-   "updated": "2026-11-30",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "ezwow-addons/EzWoW-ChatTranslator",
-     "flavors": []
-    }
-   ]
-  },
-  {
-   "name": "EzWoW-FlightMap",
-   "category": "maps",
-   "folders": [
-    "EzWoW-FlightMap"
-   ],
-   "stars": 1,
-   "summary": "",
-   "updated": "2026-11-30",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "ezwow-addons/EzWoW-FlightMap",
-     "flavors": []
-    }
-   ]
-  },
-  {
-   "name": "EzWoW-FrameMover",
-   "category": "qol",
-   "folders": [
-    "EzWoW-FrameMover"
-   ],
-   "stars": 1,
-   "summary": "",
-   "updated": "2026-11-30",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "ezwow-addons/EzWoW-FrameMover",
-     "flavors": []
-    }
-   ]
-  },
-  {
-   "name": "EzWoW-ProfessionRecipes",
-   "category": "professions",
-   "folders": [
-    "EzWoW-ProfessionRecipes"
-   ],
-   "stars": 1,
-   "summary": "",
-   "updated": "2026-11-30",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "ezwow-addons/EzWoW-ProfessionRecipes",
-     "flavors": []
-    }
-   ]
-  },
-  {
-   "name": "EzWoW-SmartFishing",
-   "category": "professions",
-   "folders": [
-    "EzWoW-SmartFishing"
-   ],
-   "stars": 1,
-   "summary": "",
-   "updated": "2026-11-30",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "ezwow-addons/EzWoW-SmartFishing",
-     "flavors": []
-    }
-   ]
-  },
-  {
-   "name": "EzWoW-SpellControl",
-   "category": "qol",
-   "folders": [
-    "EzWoW-SpellControl"
-   ],
-   "stars": 1,
-   "summary": "",
-   "updated": "2026-11-30",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "ezwow-addons/EzWoW-SpellControl",
-     "flavors": []
-    }
-   ]
-  },
-  {
    "name": "Quest Beacon",
    "category": "quests",
    "folders": [
@@ -28640,7 +28574,7 @@
    ],
    "stars": 1,
    "summary": "WoW addon ChattyLittleNPC Voiceover pack for Vanilla WoW",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -29408,7 +29342,7 @@
    ],
    "stars": 1,
    "summary": "One-button spell sequences for WoW Retail and Forever, with default sequences for every spec and talent tree.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -29428,7 +29362,7 @@
    ],
    "stars": 1,
    "summary": "All-in-one addon for WoW Retail and Forever: Aurora menus, HUD, tools and one-button rotations.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -31600,7 +31534,7 @@
    ],
    "stars": 1,
    "summary": "",
-   "updated": "2026-11-12",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -32705,7 +32639,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -32976,7 +32910,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -33556,7 +33490,7 @@
    ],
    "stars": 0,
    "summary": "Finds new and changed WoW Forever items, shares them with other players, and keeps a searchable database of what drops where.",
-   "updated": "2026-11-30",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -36179,7 +36113,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever addon: routes, boss order and notes for the classic dungeons on the world map, with route editor and import/export",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -38253,7 +38187,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -38708,7 +38642,7 @@
    ],
    "stars": 0,
    "summary": "WoW Forever action panel with its own suggestion engine: priority lists for every class (leveling and level 60), burst cue, interrupts, defensives and reminders on buttons you press yourself. Keeps the HCOneButton diagno",
-   "updated": "2026-11-29",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -42173,10 +42107,10 @@
    ]
   },
   {
-   "name": "Gulli-DungeonPrep",
-   "category": "raids",
+   "name": "Gulli-WorthIt",
+   "category": "qol",
    "folders": [
-    "Gulli-DungeonPrep"
+    "Gulli-WorthIt"
    ],
    "stars": 0,
    "summary": "",
@@ -44531,7 +44465,7 @@
    ],
    "stars": 0,
    "summary": "WoW Forever addon: which beast teaches which hunter pet ability rank, and where to find it. Data collected in game by its players.",
-   "updated": "2026-11-20",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -47870,7 +47804,7 @@
    ],
    "stars": 0,
    "summary": "An addon for World of Warcraft: Forever: quest route, gear, pets, professions, dungeons and more in one window",
-   "updated": "2026-12-02",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -47961,7 +47895,7 @@
    ],
    "stars": 0,
    "summary": "Interface de RPG de a\u00e7\u00e3o para WoW Forever",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -49601,7 +49535,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -52395,6 +52329,23 @@
    ]
   },
   {
+   "name": "Zephyr",
+   "category": "raids",
+   "folders": [
+    "Zephyr"
+   ],
+   "stars": 0,
+   "summary": "Fast loot, vendors, mail, quests, and other obvious-click quality of life for WoW Classic. Hold Shift to skip.",
+   "updated": "2026-12-05",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "Ofer-Aharonson/Zephyr",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "Vault of Truths",
    "category": "qol",
    "folders": [
@@ -54312,7 +54263,7 @@
    ],
    "stars": 0,
    "summary": "Offline World of Warcraft addon for Quick WoW Talents import strings.",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -55589,7 +55540,7 @@
    ],
    "stars": 0,
    "summary": "WOW 2.5.5 addon",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -56962,7 +56913,7 @@
    ],
    "stars": 0,
    "summary": "Click-to-buff for WoW: Forever, with class and role assignments, caster coordination, raid coverage and readiness, spell-rank limits, town and city pauses, customizable themes, controller support, profiles, and searchabl",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -58236,8 +58187,8 @@
     "WhatItDrops_Retail"
    ],
    "stars": 0,
-   "summary": "World of Warcraft (TBC Classic / Anniversary) addon \u2014 instant loot tables for any target via Wowhead/LootCodex data, with an item & NPC browser, quest-item markers, instance boss lists, and a copyable Wowhead link.",
-   "updated": "2026-11-28",
+   "summary": "World of Warcraft addon (WoW: Forever, TBC Classic / Anniversary, Retail): instant loot tables for any target from the CMaNGOS and TrinityCore databases, with an item & NPC browser, a drop-chance filter, quest-item marke",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -58451,7 +58402,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -58798,25 +58749,6 @@
      "repo": "Spotnick2/MidnightMinimap",
      "flavors": [
       "bcc",
-      "forever"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "NodeRadar",
-   "category": "qol",
-   "folders": [
-    "NodeRadar"
-   ],
-   "stars": 0,
-   "summary": "",
-   "updated": "2026-11-13",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "Spotnick2/NodeRadar",
-     "flavors": [
       "forever"
      ]
     }
@@ -60064,7 +59996,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-03",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -60265,7 +60197,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft addon designed to help on making money off crafting and trading items.",
-   "updated": "2026-11-27",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -62214,7 +62146,7 @@
    ],
    "stars": 0,
    "summary": "Provides Chinese voices to MiniAuras for TTS announcements.",
-   "updated": "2026-12-02",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -62231,7 +62163,7 @@
    ],
    "stars": 0,
    "summary": "Provides the Donald Trump voice to MiniAuras for TTS announcements.",
-   "updated": "2026-12-02",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -63096,7 +63028,7 @@
    ],
    "stars": 0,
    "summary": "Addon World of Warcraft Forever pour la gestion de raid : presets de groupes pr\u00e9-plac\u00e9s pour les membres de la guilde, ready check (/rc), compatible FR/EN et EllesmereUI.",
-   "updated": "2026-11-16",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -63658,7 +63590,7 @@
    ],
    "stars": 0,
    "summary": "Profitdon: gold helper for WoW Forever",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -63677,7 +63609,7 @@
    ],
    "stars": 0,
    "summary": "Quest helper for World of Warcraft: Forever. Available quests and quest mobs on the map, direction arrow, auto accept and turn-in, best reward, XP bar and planner. Works alongside Questie.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -66226,7 +66158,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -66264,7 +66196,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -68397,7 +68329,7 @@
    ],
    "stars": 0,
    "summary": "Beautiful one-bag inventory with categories, snapshots and smart selling",
-   "updated": "2026-12-01",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -69428,7 +69360,7 @@
    ],
    "stars": 0,
    "summary": "wow forever beta addon",
-   "updated": "2026-11-25",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -74011,14 +73943,14 @@
    ]
   },
   {
-   "name": "PassTheTime",
-   "category": "qol",
+   "name": "BankViewer",
+   "category": "bags",
    "folders": [
-    "PassTheTime"
+    "BankViewer"
    ],
    "stars": 0,
    "summary": "Monorepository for all my World of Warcraft Addons.",
-   "updated": "2026-11-28",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -75043,14 +74975,14 @@
    ]
   },
   {
-   "name": "Guidelime_DogiexAIGuide",
+   "name": "RXPGuides_DogiexAIGuide",
    "category": "quests",
    "folders": [
-    "Guidelime_DogiexAIGuide"
+    "RXPGuides_DogiexAIGuide"
    ],
    "stars": 0,
    "summary": "Levutusopas WoW Foreveriin (RestedXP ja Guidelime)",
-   "updated": "2026-12-03",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -76373,23 +76305,6 @@
    ]
   },
   {
-   "name": "EzWoW-Quest",
-   "category": "quests",
-   "folders": [
-    "EzWoW-Quest"
-   ],
-   "stars": 0,
-   "summary": "EzWoW - Quest: quest tracker, auto accept/turn-in, party progress messages, quest objective and turn-in marks on the map and minimap (WoW Forever)",
-   "updated": "2026-11-30",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "ezwow-addons/EzWoW-Quest",
-     "flavors": []
-    }
-   ]
-  },
-  {
    "name": "FallensFlyouts",
    "category": "actionbars",
    "folders": [
@@ -76454,7 +76369,7 @@
    ],
    "stars": 0,
    "summary": "A complete interface for WoW Forever: 115 glass, fantasy and celestial themes, unit and raid frames, action bars, bags, quests, minimap and chat.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -78477,7 +78392,7 @@
    ],
    "stars": 0,
    "summary": "Farming, gathering, route guidance and gold tracking for World of Warcraft: Forever.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -79318,7 +79233,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft addon that adds small colored chat channel buttons next to the chat tab for quick switching between Say, Guild, Party, Raid and Instance chat. ElvUI compatible.",
-   "updated": "2026-12-01",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -82103,7 +82018,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -84494,6 +84409,23 @@
    ]
   },
   {
+   "name": "Questbond",
+   "category": "quests",
+   "folders": [
+    "Questbond"
+   ],
+   "stars": 0,
+   "summary": "World of Warcraft Forever addons: Hearthbound, TankList, Hearthbound Companion",
+   "updated": "2026-12-05",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "luigibeton/wow-addons",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "ChatArchive",
    "category": "chat",
    "folders": [
@@ -85218,7 +85150,7 @@
    ],
    "stars": 0,
    "summary": "Voiceover pack for ChattyLittleNpc WoW addon containing the npc gossip lines and book/letters (other readable items)",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -87929,7 +87861,7 @@
    ],
    "stars": 0,
    "summary": "Nate's Toolkit: combat HUD toolkit for WoW Forever - Retail-style spell alerts and button glows, buff reminders, unit frames with a drag-and-drop editor, and an auto-attack sword.",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -87946,7 +87878,7 @@
    ],
    "stars": 0,
    "summary": "WoW Forever addon: learns how much mana each mob costs you to kill and says Drink or OK before the next pull",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -89205,7 +89137,7 @@
    ],
    "stars": 0,
    "summary": "Group questing made easy in World of Warcraft: Forever: see what your crew is on, live, and what to pick up together next. Addon + Windows app.",
-   "updated": "2026-11-30",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -90278,7 +90210,7 @@
    ],
    "stars": 0,
    "summary": "A WoW Forever companion addon that extends OneForAll with restocking, ShieldBoard, and quality-of-life features.",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -92227,7 +92159,7 @@
    ],
    "stars": 0,
    "summary": "EverlookDB Auctions: auction house scans, prices in tooltips, live prices on everlookdb.com (WoW Forever)",
-   "updated": "2026-12-03",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -93077,7 +93009,7 @@
    ],
    "stars": 0,
    "summary": "Herb and ore respawn timers, spawn spots, routes and minimap HUD for WoW Classic",
-   "updated": "2026-12-02",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -96308,7 +96240,7 @@
    ],
    "stars": 0,
    "summary": "Healer party frames, click-casting and a GSE-style sequence button for WoW: Forever",
-   "updated": "2026-11-16",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -96475,7 +96407,7 @@
    ],
    "stars": 0,
    "summary": "A read-only addon for WoW Forever. Type /cc to open a Markdown snapshot of your character\u2019s stats, talents, gear, skills, quests, and buffs. Copy it into your notes or an AI chat.",
-   "updated": "2026-11-24",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -96738,7 +96670,7 @@
    ],
    "stars": 0,
    "summary": "WoW Forever addon: plays a random anime uwu on your crits and an ara ara when you get crit",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -99195,7 +99127,7 @@
    ],
    "stars": 0,
    "summary": "Join the Veev Addons Discord for feedback, suggestions, and bug reports:",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -99215,7 +99147,7 @@
    ],
    "stars": 0,
    "summary": "Join the Veev Addons Discord for feedback, suggestions, and bug reports:",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -100672,7 +100604,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -100731,7 +100663,7 @@
    ],
    "stars": 0,
    "summary": "Retail-style crafting orders for WoW Forever: post an order with mats and tip, and crafters using the addon can accept it in one click.",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -100805,7 +100737,7 @@
    ],
    "stars": 0,
    "summary": "One-click character export as readable text for WoW Forever 1.60.1",
-   "updated": "2026-12-02",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -101390,7 +101322,7 @@
    ],
    "stars": 0,
    "summary": "English Mythic+ regional rank and progress HUD for World of Warcraft.",
-   "updated": "2026-10-22",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -101430,7 +101362,7 @@
    ],
    "stars": 0,
    "summary": "WoW gear wishlist and configurable Mythic+ and raid loot requests",
-   "updated": "2026-11-11",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
@@ -101449,7 +101381,7 @@
    ],
    "stars": 0,
    "summary": "Mythic+ and raid boss talent recommendations for World of Warcraft, with one-click apply and personal loadouts.",
-   "updated": "2026-11-10",
+   "updated": "2026-12-05",
    "sources": [
     {
      "type": "github",
