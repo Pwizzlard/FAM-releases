@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-07T1221",
+ "built": "2026-12-07T1644",
  "tier": "discovered",
  "addons": [
   {
@@ -3469,7 +3469,12 @@
       "forever"
      ],
      "updated": "2026-10-14",
-     "cf_downloads": 2204918
+     "cf_downloads": 2208495,
+     "file": [
+      9182186,
+      "DBM-CountPack-HotS-1.7.49.zip",
+      "1.7.49"
+     ]
     }
    ]
   },
@@ -3511,6 +3516,29 @@
      ],
      "updated": "2026-12-02",
      "cf_downloads": 2133915
+    }
+   ]
+  },
+  {
+   "name": "Spoken Audio: Gossip",
+   "summary": "NPC gossip chatter, voiced. Optional extra for any of the quest packs. Needs Spoken Player.",
+   "updated": "2026-11-30",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "spoken-audio-gossip",
+     "id": 1660202,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 2123252,
+     "file": [
+      9929799,
+      "SpokenQuestsAudioGossip-3.0.0.zip",
+      "SpokenQuestsAudioGossip-3.0.0.zip"
+     ]
     }
    ]
   },
@@ -3745,24 +3773,6 @@
      ],
      "updated": "2026-12-01",
      "cf_downloads": 1985764
-    }
-   ]
-  },
-  {
-   "name": "Spoken Audio: Gossip",
-   "summary": "NPC gossip chatter, voiced. Optional extra for any of the quest packs. Needs Spoken Player.",
-   "updated": "2026-11-30",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "spoken-audio-gossip",
-     "id": 1660202,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 1976023
     }
    ]
   },
@@ -6391,7 +6401,7 @@
   {
    "name": "nUI",
    "summary": "nUI",
-   "updated": "2026-11-18",
+   "updated": "2026-12-06",
    "category": "ui",
    "sources": [
     {
@@ -6401,8 +6411,13 @@
      "flavors": [
       "forever"
      ],
-     "updated": "2026-11-18",
-     "cf_downloads": 775003
+     "updated": "2026-12-06",
+     "cf_downloads": 775693,
+     "file": [
+      10077097,
+      "nUI_1217_71319_0b.zip",
+      "nUI [Retail - Forever] 12.1.7.71319.0b"
+     ]
     }
    ]
   },
@@ -6846,7 +6861,12 @@
       "forever"
      ],
      "updated": "2026-10-13",
-     "cf_downloads": 661116,
+     "cf_downloads": 662091,
+     "file": [
+      9162343,
+      "DeModal-1.0.8.zip",
+      "1.0.8"
+     ],
      "github": "nezroy/DeModal"
     }
    ]
@@ -10878,6 +10898,29 @@
    ]
   },
   {
+   "name": "Peddler (automated junk seller)",
+   "summary": "Mark items for sale and they'll automatically be sold when you next interact with a vendor!",
+   "updated": "2026-11-29",
+   "category": "bags",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "peddler",
+     "id": 44080,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 268672,
+     "file": [
+      9915960,
+      "Peddler-Forever-v2.3.zip",
+      "Peddler - Forever v2.3"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Classic Frames",
    "summary": "Restores the classic UI and Unit Frames",
    "updated": "2026-12-01",
@@ -10952,24 +10995,6 @@
      "updated": "2026-10-25",
      "cf_downloads": 266579,
      "github": "AlexHaible/BetterBags-Teleports"
-    }
-   ]
-  },
-  {
-   "name": "Peddler (automated junk seller)",
-   "summary": "Mark items for sale and they'll automatically be sold when you next interact with a vendor!",
-   "updated": "2026-11-28",
-   "category": "bags",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "peddler",
-     "id": 44080,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 266283
     }
    ]
   },
@@ -12558,6 +12583,30 @@
    ]
   },
   {
+   "name": "LibDogTag-3.0",
+   "summary": "A library to provide a markup syntax",
+   "updated": "2026-10-21",
+   "category": "libraries",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "libdogtag-3-0",
+     "id": 14280,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-10-21",
+     "cf_downloads": 201149,
+     "file": [
+      9273561,
+      "LibDogTag-3.0-v120105.1.zip",
+      "v120105.1"
+     ],
+     "github": "parnic/LibDogTag-3.0"
+    }
+   ]
+  },
+  {
    "name": "SmartBuff - Retail & Classic Clients",
    "summary": "SmartBuff is a buff addon, to notify you who has missing buffs, and to cast buffs easily and quickly.  All classes are supported.",
    "updated": "2026-12-01",
@@ -12686,25 +12735,6 @@
      ],
      "updated": "2026-11-03",
      "cf_downloads": 199137
-    }
-   ]
-  },
-  {
-   "name": "LibDogTag-3.0",
-   "summary": "A library to provide a markup syntax",
-   "updated": "2026-10-21",
-   "category": "libraries",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "libdogtag-3-0",
-     "id": 14280,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-10-21",
-     "cf_downloads": 198953,
-     "github": "parnic/LibDogTag-3.0"
     }
    ]
   },
@@ -13182,6 +13212,29 @@
    ]
   },
   {
+   "name": "Point Blank Sniper",
+   "summary": "Scans for great deals using a shopping list",
+   "updated": "2026-10-14",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "point-blank-sniper",
+     "id": 606496,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-10-14",
+     "cf_downloads": 181732,
+     "file": [
+      9176627,
+      "PointBlankSniper-74.zip",
+      "74"
+     ]
+    }
+   ]
+  },
+  {
    "name": "The Fishing Log",
    "summary": "Track every catch, chase rare specimens and spot records, and challenge other anglers to live fishing matches wherever you cast your line.",
    "updated": "2026-12-04",
@@ -13298,24 +13351,6 @@
       "1.0.12"
      ],
      "github": "wowutils/addon"
-    }
-   ]
-  },
-  {
-   "name": "Point Blank Sniper",
-   "summary": "Scans for great deals using a shopping list",
-   "updated": "2026-10-14",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "point-blank-sniper",
-     "id": 606496,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-10-14",
-     "cf_downloads": 180584
     }
    ]
   },
@@ -19511,6 +19546,29 @@
    ]
   },
   {
+   "name": "KelaGraphics - Graphics Settings, FPS & View Distance",
+   "summary": "Boost FPS or max out view distance: precise graphics settings, presets, AutoTune and safe rollback.",
+   "updated": "2026-11-27",
+   "category": "qol",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "kelagraphics",
+     "id": 1711596,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 81140,
+     "file": [
+      9845096,
+      "KelaGraphics_0.53.12-rc.4.zip",
+      "KelaGraphics_0.53.12-rc.4.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Titan Panel [Trash Cash]",
    "summary": "Show the total value of trash items in your bags on the Titan Panel bar.",
    "updated": "2026-11-12",
@@ -19726,24 +19784,6 @@
    ]
   },
   {
-   "name": "KelaGraphics - Graphics Settings, FPS & View Distance",
-   "summary": "Boost FPS or max out view distance: precise graphics settings, presets, AutoTune and safe rollback.",
-   "updated": "2026-11-27",
-   "category": "qol",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "kelagraphics",
-     "id": 1711596,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-27",
-     "cf_downloads": 77234
-    }
-   ]
-  },
-  {
    "name": "Mark Target",
    "summary": "Mark Target Panel",
    "updated": "2026-12-05",
@@ -19881,6 +19921,30 @@
    ]
   },
   {
+   "name": "Class Trainer Plus",
+   "summary": "Adds the ability to ignore, search, and train all trainer spells",
+   "updated": "2026-12-03",
+   "category": "class",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "class-trainer-plus",
+     "id": 324903,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-03",
+     "cf_downloads": 75000,
+     "file": [
+      10011233,
+      "ClassTrainerPlus-2.0.0-beta2.zip",
+      "2.0.0-beta2"
+     ],
+     "github": "fusionpit/ClassTrainerPlus"
+    }
+   ]
+  },
+  {
    "name": "ClassUIEnhanced - Cooldown Manager, Resources and More",
    "summary": "A comprehensive class UI replacement that brings your cooldowns, resources, cast bars, and buffs together into one fully customizable, anchored layout \u2014 all configurable directly through WoW's Edit Mode.",
    "updated": "2026-12-03",
@@ -19895,25 +19959,6 @@
      ],
      "updated": "2026-12-03",
      "cf_downloads": 74826
-    }
-   ]
-  },
-  {
-   "name": "Class Trainer Plus",
-   "summary": "Adds the ability to ignore, search, and train all trainer spells",
-   "updated": "2026-11-16",
-   "category": "class",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "class-trainer-plus",
-     "id": 324903,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-16",
-     "cf_downloads": 74783,
-     "github": "fusionpit/ClassTrainerPlus"
     }
    ]
   },
@@ -22472,6 +22517,29 @@
    ]
   },
   {
+   "name": "Quest Item Cleaner Forever",
+   "summary": "Tooltip notes to help you keep needed quest items and identify items whose known quest uses are finished in WoW Forever.",
+   "updated": "2026-12-01",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "quest-item-cleaner-forever",
+     "id": 1727203,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 59202,
+     "file": [
+      9945093,
+      "QuestItemCleanerForever-v0.5.7.zip",
+      "QuestItemCleanerForever-v0.5.7"
+     ]
+    }
+   ]
+  },
+  {
    "name": "GoldCoffer",
    "summary": "Track WoW gold across your account.",
    "updated": "2026-11-06",
@@ -23897,24 +23965,6 @@
      ],
      "updated": "2026-10-02",
      "cf_downloads": 50378
-    }
-   ]
-  },
-  {
-   "name": "Quest Item Cleaner Forever",
-   "summary": "Tooltip notes to help you keep needed quest items and identify items whose known quest uses are finished in WoW Forever.",
-   "updated": "2026-12-01",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "quest-item-cleaner-forever",
-     "id": 1727203,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
-     "cf_downloads": 50173
     }
    ]
   },
@@ -26943,6 +26993,29 @@
    ]
   },
   {
+   "name": "Disenchant Helper",
+   "summary": "Queued disenchanting with material previews, safeguards, statistics and mailing. Includes material search and farming waypoints for WoW: Forever.",
+   "updated": "2026-11-29",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "disenchant-helper",
+     "id": 1597930,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 37126,
+     "file": [
+      9916897,
+      "DisenchantHelper-2.2.1.zip",
+      "DisenchantHelper-2.2.1.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Angleur_NicheOptions",
    "summary": "Niche functionality plugin for Angleur. Adding niche user requests through this plugin!",
    "updated": "2026-12-02",
@@ -26984,6 +27057,30 @@
    ]
   },
   {
+   "name": "BasicBuffHide",
+   "summary": "Hide the Blizzard Buff frame",
+   "updated": "2026-10-22",
+   "category": "auras",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "basic-buff-hide",
+     "id": 13502,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-10-22",
+     "cf_downloads": 36963,
+     "file": [
+      9291711,
+      "BasicBuffHide-v12.1.0.zip",
+      "v12.1.0"
+     ],
+     "github": "funkydude/BasicBuffHide"
+    }
+   ]
+  },
+  {
    "name": "TotalQuestXP",
    "summary": "Track the amount of XP you\u2019re set to gain at turn-in.",
    "updated": "2026-10-11",
@@ -27003,25 +27100,6 @@
       "TotalQuestXP-v2-0-0.zip",
       "TotalQuestXP (Forever)"
      ]
-    }
-   ]
-  },
-  {
-   "name": "BasicBuffHide",
-   "summary": "Hide the Blizzard Buff frame",
-   "updated": "2026-10-22",
-   "category": "auras",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "basic-buff-hide",
-     "id": 13502,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-10-22",
-     "cf_downloads": 36752,
-     "github": "funkydude/BasicBuffHide"
     }
    ]
   },
@@ -28453,24 +28531,6 @@
       "ZPerl-v8.0.15.zip",
       "v8.0.15"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Disenchant Helper",
-   "summary": "Queued disenchanting with material previews, safeguards, statistics and mailing. Includes material search and farming waypoints for WoW: Forever.",
-   "updated": "2026-11-29",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "disenchant-helper",
-     "id": 1597930,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 32093
     }
    ]
   },
@@ -31201,6 +31261,29 @@
    ]
   },
   {
+   "name": "Forever Visuals",
+   "summary": "A tool to set all important optics settings in one place with the classic UI. Grass density, Post Processing, Render Distance. FPS tests for before and after the settings change included.",
+   "updated": "2026-11-29",
+   "category": "ui",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "forevervisuals",
+     "id": 1741280,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 25247,
+     "file": [
+      9885683,
+      "ForeverVisuals-0.1.6.zip",
+      "ForeverVisuals-0.1.6.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "RurutiaSuite \u9732\u9732\u7684\u5de5\u5177\u7bb1",
    "summary": "A modular UI toolbox with fast focus, addon profiles, interface improvements and group utilities. Features vary by WoW client; optional RSS adds preset installation and layout tools.",
    "updated": "2026-12-03",
@@ -32735,24 +32818,6 @@
    ]
   },
   {
-   "name": "Forever Visuals",
-   "summary": "A tool to set all important optics settings in one place with the classic UI. Grass density, Post Processing, Render Distance. FPS tests for before and after the settings change included.",
-   "updated": "2026-11-29",
-   "category": "ui",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "forevervisuals",
-     "id": 1741280,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 21855
-    }
-   ]
-  },
-  {
    "name": "Simple Mouse Cursor",
    "summary": "An addon that replaces the default cursor feel with a set of animated visual rings, pings, trails, and indicators that follow your mouse in real time.",
    "updated": "2026-12-01",
@@ -32766,7 +32831,12 @@
       "forever"
      ],
      "updated": "2026-12-01",
-     "cf_downloads": 21847,
+     "cf_downloads": 21876,
+     "file": [
+      9953762,
+      "SimpleMouseCursor-v1.1.10-Release.zip",
+      "v1.1.10-Release"
+     ],
      "github": "Earthenmist/SimpleMouseCursor"
     }
    ]
@@ -34061,6 +34131,29 @@
    ]
   },
   {
+   "name": "Matt's Minimal Frames",
+   "summary": "Minimal unit frames for World of Warcraft. Clean, lightweight, and standalone.",
+   "updated": "2026-11-27",
+   "category": "unitframes",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "mattminimalframes",
+     "id": 1362998,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 20191,
+     "file": [
+      9846905,
+      "MattMinimalFrames-v10.0.8.zip",
+      "v10.0.8"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Chronicle: Voices of the Eastern Kingdoms",
    "summary": "Voice pack for Chronicle: Voices of Azeroth, with quest voiceover for every Eastern Kingdoms zone and city. Installed automatically with it.",
    "updated": "2026-11-28",
@@ -34181,24 +34274,6 @@
      "updated": "2026-12-03",
      "cf_downloads": 20100,
      "github": "kaldown/LazyProf"
-    }
-   ]
-  },
-  {
-   "name": "Matt's Minimal Frames",
-   "summary": "Minimal unit frames for World of Warcraft. Clean, lightweight, and standalone.",
-   "updated": "2026-11-27",
-   "category": "unitframes",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "mattminimalframes",
-     "id": 1362998,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-27",
-     "cf_downloads": 20088
     }
    ]
   },
@@ -35961,6 +36036,30 @@
    ]
   },
   {
+   "name": "PranGearView",
+   "summary": "A customizable way to view your equipped gear within the default character UI",
+   "updated": "2026-11-07",
+   "category": "unitframes",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "pran-gear-view",
+     "id": 1249452,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-07",
+     "cf_downloads": 17377,
+     "file": [
+      9494411,
+      "PranGearView-v3.1.1.zip",
+      "PranGearView-v3.1.1"
+     ],
+     "github": "pranavius/PranGearView"
+    }
+   ]
+  },
+  {
    "name": "Group Quest for Questie",
    "summary": "Questie tracker integration with party quest status, completion checks and one-click sharing for WoW Forever. / Gruppenquest-Status und gesammeltes Teilen direkt im Questie-Tracker f\u00fcr WoW Forever.",
    "updated": "2026-12-06",
@@ -36011,25 +36110,6 @@
      ],
      "updated": "2026-12-02",
      "cf_downloads": 17299
-    }
-   ]
-  },
-  {
-   "name": "PranGearView",
-   "summary": "A customizable way to view your equipped gear within the default character UI",
-   "updated": "2026-11-07",
-   "category": "unitframes",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "pran-gear-view",
-     "id": 1249452,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-07",
-     "cf_downloads": 17242,
-     "github": "pranavius/PranGearView"
     }
    ]
   },
@@ -38081,6 +38161,29 @@
    ]
   },
   {
+   "name": "AutoRoll (Classic)",
+   "summary": "Set up rules to automatically need/greed/pass on drops.",
+   "updated": "2026-11-28",
+   "category": "bags",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "autoroll-classic",
+     "id": 377746,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 14871,
+     "file": [
+      9859238,
+      "AutoRoll-v1-4-0.zip",
+      "AutoRoll-v1-4-0.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Movable Objective Frame",
    "summary": "Allows the Objective Frame to be resizeable (the movable part is handled by edit mode now)",
    "updated": "2026-12-02",
@@ -38263,24 +38366,6 @@
       "GroupLootForever-0.4.0.zip",
       "Group Loot Forever 0.4.0"
      ]
-    }
-   ]
-  },
-  {
-   "name": "AutoRoll (Classic)",
-   "summary": "Set up rules to automatically need/greed/pass on drops.",
-   "updated": "2026-11-28",
-   "category": "bags",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "autoroll-classic",
-     "id": 377746,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 14729
     }
    ]
   },
@@ -42115,6 +42200,29 @@
    ]
   },
   {
+   "name": "Improved Forever: Wiki",
+   "summary": "Everything about an item from the controller or gamepad in WoW Forever: drops, vendors, recipes, quests and auction prices.",
+   "updated": "2026-11-28",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "improved-forever-wiki",
+     "id": 1736880,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 11669,
+     "file": [
+      9870487,
+      "ImprovedForever_Wiki-0.10.0.zip",
+      "Improved Forever: Wiki 0.10.0"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Forever World Map Reveal",
    "summary": "Fixes missing Forever Beta world map textures for non-enUS clients and reveals fog of war.",
    "updated": "2026-09-18",
@@ -43568,6 +43676,29 @@
    ]
   },
   {
+   "name": "zTalentPlanner | Talent Calculator, Build Import, Auto Learn",
+   "summary": "In-game talent planner for WoW Classic Era, TBC Anniversary and WoW Forever. Plan, save and compare builds in the talent window, import from Wowhead, Icy Veins, Warcraft Tavern or Talents Forever, and auto-assign talent ",
+   "updated": "2026-11-30",
+   "category": "class",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "ztalentplanner",
+     "id": 1566630,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 10888,
+     "file": [
+      9923516,
+      "zTalentPlanner-0.9.8.10.zip",
+      "zTalentPlanner-0.9.8.10.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "APIInterface",
    "summary": "An interface for in-game API documentation",
    "updated": "2026-10-14",
@@ -44372,24 +44503,6 @@
    ]
   },
   {
-   "name": "Improved Forever: Wiki",
-   "summary": "Everything about an item from the controller or gamepad in WoW Forever: drops, vendors, recipes, quests and auction prices.",
-   "updated": "2026-11-28",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "improved-forever-wiki",
-     "id": 1736880,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 10377
-    }
-   ]
-  },
-  {
    "name": "Good to Go (GtG) // Stocked, Buffed, Ready! Connoisseur, Restocker, Raid Buff Status, Rank Watch, & Spellbook Macro Builder",
    "summary": "Auto-updating macros for your best food, water, potions, and healthstones, a Restock List that auto-buys and banks reagents and ammo, click-to-cast missing buffs, low spell rank alerts, and mouseover macros for every spe",
    "updated": "2026-12-02",
@@ -44843,6 +44956,29 @@
    ]
   },
   {
+   "name": "AutoShare (Forever supported)",
+   "summary": "Automatically share eligible quests with your group when you accept them.",
+   "updated": "2026-12-01",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "autoshare",
+     "id": 102603,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 10159,
+     "file": [
+      9944837,
+      "AutoShare-v1.0.14.zip",
+      "v1.0.14"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Loot Pocket - Recent Loot, Loot Rolls and Bag Cleanup",
    "summary": "Keeps the items you just got at the edge of the screen, shows what your items sell for, and marks what to drop when your bags fill up.",
    "updated": "2026-12-04",
@@ -45245,6 +45381,29 @@
    ]
   },
   {
+   "name": "Better Cast Bars",
+   "summary": "Better Cast Bars is a lightweight cast bar overhaul that improves visibility and control over enemy and player casts.  It provides clear, customizable cast bars for nameplates, player, target, focus, and enemies.",
+   "updated": "2026-11-28",
+   "category": "auras",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "better-cast-bars",
+     "id": 1515481,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 9935,
+     "file": [
+      9875999,
+      "BetterCastBars-2.2.5.zip",
+      "BetterCastBars-2.2.5.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "ArenaLive UnitFrames Classic",
    "summary": "PvP focused Unit Frames originally developed by Vadrak for MoP/WoD . Incorporates a bunch of ",
    "updated": "2026-11-25",
@@ -45415,24 +45574,6 @@
       "PostmesterForever-v1.2.18.zip",
       "v1.2.18"
      ]
-    }
-   ]
-  },
-  {
-   "name": "AutoShare (Forever supported)",
-   "summary": "Automatically share eligible quests with your group when you accept them.",
-   "updated": "2026-12-01",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "autoshare",
-     "id": 102603,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
-     "cf_downloads": 9859
     }
    ]
   },
@@ -45827,24 +45968,6 @@
      ],
      "updated": "2026-11-30",
      "cf_downloads": 9694
-    }
-   ]
-  },
-  {
-   "name": "zTalentPlanner | Talent Calculator, Build Import, Auto Learn",
-   "summary": "In-game talent planner for WoW Classic Era, TBC Anniversary and WoW Forever. Plan, save and compare builds in the talent window, import from Wowhead, Icy Veins, Warcraft Tavern or Talents Forever, and auto-assign talent ",
-   "updated": "2026-11-30",
-   "category": "class",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "ztalentplanner",
-     "id": 1566630,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 9688
     }
    ]
   },
@@ -47086,24 +47209,6 @@
       "CCAM-v0.38-nolib.zip",
       "v0.38-nolib"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Better Cast Bars",
-   "summary": "Better Cast Bars is a lightweight cast bar overhaul that improves visibility and control over enemy and player casts.  It provides clear, customizable cast bars for nameplates, player, target, focus, and enemies.",
-   "updated": "2026-11-02",
-   "category": "auras",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "better-cast-bars",
-     "id": 1515481,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-02",
-     "cf_downloads": 9031
     }
    ]
   },
@@ -51131,6 +51236,29 @@
    ]
   },
   {
+   "name": "Profession Recipe Tracker Forever",
+   "summary": "Your missing profession recipes by source (reputation, currency, vendor, drop, quest) and how to get them. ",
+   "updated": "2026-11-28",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "profession-recipe-tracker-forever-cyf",
+     "id": 1725131,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 7174,
+     "file": [
+      9873524,
+      "ProfessionRecipeTrackerForever-v0.13.0.zip",
+      "ProfessionRecipeTrackerForever-v0.13.0"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Gaap Ret Timer",
    "summary": "Swing timer, Seal tracker, Unsealed Wrath tracker, Seal Twist helper and Cooldown Manager for Retribution Paladins on WoW Forever and TBC Classic Anniversary.",
    "updated": "2026-12-02",
@@ -53029,24 +53157,6 @@
    ]
   },
   {
-   "name": "Profession Recipe Tracker Forever",
-   "summary": "Your missing profession recipes by source (reputation, currency, vendor, drop, quest) and how to get them. ",
-   "updated": "2026-11-28",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "profession-recipe-tracker-forever-cyf",
-     "id": 1725131,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 6475
-    }
-   ]
-  },
-  {
    "name": "PaladinPlan (moved to AllClassPlan)",
    "summary": "Moved to AllClassPlan (all classes in one addon), no longer updated. Paladin leveling companion for WoW Forever: talent plans, upgrade check, alerts and dungeon guide.",
    "updated": "2026-11-13",
@@ -53795,6 +53905,29 @@
    ]
   },
   {
+   "name": "LFG Buddy: LFG Group Finder, Filter & Sort for WoW Forever",
+   "summary": "LFG group finder for WoW Forever: filter and sort groups and players by role, class, level and zone, in 10 languages.",
+   "updated": "2026-12-02",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "lfgbuddy-forever",
+     "id": 1804603,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-02",
+     "cf_downloads": 6287,
+     "file": [
+      9960061,
+      "LfgBuddyForever-v1.9.7.zip",
+      "LfgBuddyForever-v1.9.7"
+     ]
+    }
+   ]
+  },
+  {
    "name": "ChatKeys",
    "summary": "Chatkeys allows you to bind keys and start chat messages for the standard channels.",
    "updated": "2026-11-18",
@@ -54073,24 +54206,6 @@
       "BetterDungeonQueue.zip",
       "BetterDungeonQueue 2.6.8"
      ]
-    }
-   ]
-  },
-  {
-   "name": "LFG Buddy: LFG Group Finder, Filter & Sort for WoW Forever",
-   "summary": "LFG group finder for WoW Forever: filter and sort groups and players by role, class, level and zone, in 10 languages.",
-   "updated": "2026-12-02",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "lfgbuddy-forever",
-     "id": 1804603,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-02",
-     "cf_downloads": 6228
     }
    ]
   },
@@ -58008,6 +58123,29 @@
    ]
   },
   {
+   "name": "Haul - Gold Per Hour, Loot & Farm Session Tracker",
+   "summary": "More than a gold per hour tracker, it is the everything-tracker. Every kill, every loot drop, every experience point, gathering, reputation, currencies, and gold in one movable bar, saved forever. If you farm it, Haul ha",
+   "updated": "2026-12-01",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "haul-gold-per-hour-farm-session-tracker",
+     "id": 1625852,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 5303,
+     "file": [
+      9944665,
+      "Haul-2026.12.01.1.zip",
+      "2026.12.01.1"
+     ]
+    }
+   ]
+  },
+  {
    "name": "ZamestoTV: Chat Helper",
    "summary": "Your indispensable assistant for chat, with many functions.",
    "updated": "2026-11-30",
@@ -61644,6 +61782,29 @@
    ]
   },
   {
+   "name": "ForeverForge Skill Tracker",
+   "summary": "Weapon skill, profession and reputation tracker: your skill ranks and reputations as bars on screen so you can watch them level up. Group them, pick which to show, choose bar textures, fonts and colors. Great for levelin",
+   "updated": "2026-11-29",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "foreverforge-skill-tracker",
+     "id": 1711381,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 4639,
+     "file": [
+      9884847,
+      "ForeverForge_SkillTracker_2.2.4.zip",
+      "ForeverForge_SkillTracker_2.2.4.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "DevilsaurTracker-Forever",
    "summary": "A simple tracker for skinners and leatherworkes seeking devilsaurs. ",
    "updated": "2026-11-28",
@@ -62244,24 +62405,6 @@
      ],
      "updated": "2026-11-26",
      "cf_downloads": 4539
-    }
-   ]
-  },
-  {
-   "name": "Haul - Gold Per Hour, Loot & Farm Session Tracker",
-   "summary": "More than a gold per hour tracker, it is the everything-tracker. Every kill, every loot drop, every experience point, gathering, reputation, currencies, and gold in one movable bar, saved forever. If you farm it, Haul ha",
-   "updated": "2026-12-01",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "haul-gold-per-hour-farm-session-tracker",
-     "id": 1625852,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
-     "cf_downloads": 4537
     }
    ]
   },
@@ -66014,6 +66157,29 @@
    ]
   },
   {
+   "name": "Forever Nameplates",
+   "summary": "Customize player and monster nameplates in WoW Forever with per-group layouts, guild colors, spell highlights, threat indicators, and combo points.  \uc640\uc6b0 \ud3ec\uc5d0\ubc84\uc5d0\uc11c \ud50c\ub808\uc774\uc5b4\u00b7\ubaac\uc2a4\ud130 \uc774\ub984\ud45c\ub97c \ub300\uc0c1\ubcc4\ub85c \uafb8\ubbf8\uace0, \uae38\ub4dc \uc0c9\uc0c1, \uc8fc\ubb38 \uac15\uc870, \uc704\ud611\ub3c4, \uc5f0\uacc4 \uc810\uc218\ub97c \uc124\uc815\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+   "updated": "2026-11-28",
+   "category": "nameplates",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "forever-nameplates",
+     "id": 1793896,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 3880,
+     "file": [
+      9876072,
+      "ForeverNameplates-v1.3.0-Forever.zip",
+      "ForeverNameplates-v1.3.0-Forever.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Betterblizzskins",
    "summary": "BetterBlizzSkins is a World of Warcraft addon that replaces Blizzard UI header textures with faction or campaign styles. It scans frames dynamically, offers slash commands, and Ace3 options. Simple UI",
    "updated": "2026-12-04",
@@ -67293,6 +67459,29 @@
       9781790,
       "SpiritSpawn-3.18.zip",
       "SpiritSpawn-3.18.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LauStance - InCombat Stance, Aura, Form & Aspect tracker!",
+   "summary": "In combat tracker! Warrior Stances, Druid Forms, Paladin Auras and Hunter Aspects as Icon.",
+   "updated": "2026-11-30",
+   "category": "auras",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "laustance",
+     "id": 1454053,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 3703,
+     "file": [
+      9934545,
+      "LauStance-v3.2.1.zip",
+      "LauStance v3.2.1"
      ]
     }
    ]
@@ -69948,6 +70137,29 @@
    ]
   },
   {
+   "name": "Slice Reminder",
+   "summary": "All-in-one Rogue utility for WoW Forever: Slice and Dice, Sap, poisons, sharpening stones, loot containers, energy markers, stealth paging and auto-attack assistance.",
+   "updated": "2026-11-27",
+   "category": "auras",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "slicereminder",
+     "id": 1750047,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 3326,
+     "file": [
+      9846302,
+      "SliceReminder_v1.8.45_Forever_Release.zip",
+      "SliceReminder_v1.8.45_Forever_Release.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Lore Forever - Female Narrator - Lore Answers",
    "summary": "Recorded answers about the world's lore and its items, in Lore Forever's female narrator voice. Her story bundle and quest dialogue are separate.",
    "updated": "2026-10-13",
@@ -71005,6 +71217,29 @@
       9503774,
       "BindPanel-1.0.10.zip",
       "BindPanel 1.0.10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "VVTT's Layer Hop",
+   "summary": "One Hop button that asks through AutoLayer and LayerSwap at once, so the first helper to answer moves you. Shows your layer too.",
+   "updated": "2026-11-28",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "layer-hop-for-autolayer",
+     "id": 1812080,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 3212,
+     "file": [
+      9872403,
+      "LayerHopForAutoLayer-1.2.0.zip",
+      "LayerHopForAutoLayer-1.2.0.zip"
      ]
     }
    ]
@@ -74376,24 +74611,6 @@
    ]
   },
   {
-   "name": "Slice Reminder",
-   "summary": "All-in-one Rogue utility for WoW Forever: Slice and Dice, Sap, poisons, sharpening stones, loot containers, energy markers, stealth paging and auto-attack assistance.",
-   "updated": "2026-11-27",
-   "category": "auras",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "slicereminder",
-     "id": 1750047,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-27",
-     "cf_downloads": 2877
-    }
-   ]
-  },
-  {
    "name": "Easy Collection Guides",
    "summary": "Step-by-step guides for every mount you are missing: quest chains, reputations, vendors on your map, drops, achievements and currencies. Steps tick themselves as you play, with a route from where you stand. Made for casu",
    "updated": "2026-12-06",
@@ -74454,6 +74671,29 @@
      ],
      "updated": "2026-11-09",
      "cf_downloads": 2873
+    }
+   ]
+  },
+  {
+   "name": "OpenMap on Gamepad Forever",
+   "summary": "Makes OpenMap fully usable with a controller on WoW Forever: recenter, jump from icon to icon, browse places, type on an on-screen keyboard and navigate every OpenMap window with the D-pad.",
+   "updated": "2026-11-29",
+   "category": "maps",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "openmap-on-gamepad-forever",
+     "id": 1816580,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 2873,
+     "file": [
+      9886785,
+      "OpenMapOnGamepad-0.6.2.zip",
+      "OpenMapOnGamepad-0.6.2.zip"
+     ]
     }
    ]
   },
@@ -75137,24 +75377,6 @@
       "alaTradeSkill-Forever-1.60.1-r39.zip",
       "alaTradeSkill-Forever-1.60.1-r39.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "ForeverForge Skill Tracker",
-   "summary": "Weapon skill, profession and reputation tracker: your skill ranks and reputations as bars on screen so you can watch them level up. Group them, pick which to show, choose bar textures, fonts and colors. Great for levelin",
-   "updated": "2026-11-16",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "foreverforge-skill-tracker",
-     "id": 1711381,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-16",
-     "cf_downloads": 2820
     }
    ]
   },
@@ -75869,24 +76091,6 @@
       "EnjoyLoseControlForever_Forever_1.60.1_v1.0.1.zip",
       "EnjoyLoseControlForever 1.0.1"
      ]
-    }
-   ]
-  },
-  {
-   "name": "VVTT's Layer Hop",
-   "summary": "One Hop button that asks through AutoLayer and LayerSwap at once, so the first helper to answer moves you. Shows your layer too.",
-   "updated": "2026-11-28",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "layer-hop-for-autolayer",
-     "id": 1812080,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 2749
     }
    ]
   },
@@ -76744,6 +76948,29 @@
       9781364,
       "EnhancedFriendsList-1.2.2.zip",
       "EnhancedFriendsList-1.2.2.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Shuklock's Scrolling Battle Text",
+   "summary": "An homage to Mik's SBT, this is for Forever. Easy to configure and use, with similar customizability",
+   "updated": "2026-11-29",
+   "category": "qol",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "shuklocks-scrolling-battle-text",
+     "id": 1796730,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 2693,
+     "file": [
+      9881867,
+      "Shuklocks_Scrolling_Battle_Text-v1.3.0-forever.zip",
+      "v1.3.0-forever"
      ]
     }
    ]
@@ -78253,24 +78480,6 @@
       "ForeverChanges-1.0.2.zip",
       "ForeverChanges-1.0.2.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "LauStance - InCombat Stance/Aura/Form/Aspect tracker!",
-   "summary": "In combat tracker! Warrior Stance, Druid Form, Paladin Aura and Hunter Aspect as Icon.",
-   "updated": "2026-11-22",
-   "category": "auras",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "laustance",
-     "id": 1454053,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-22",
-     "cf_downloads": 2585
     }
    ]
   },
@@ -80264,6 +80473,29 @@
    ]
   },
   {
+   "name": "Forever Translated | PL + Audio",
+   "summary": "Polish translations of quests and NPC conversations for World of Warcraft: Forever, shown in their own panel while Blizzard\u2019s text stays untouched.",
+   "updated": "2026-11-30",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "forever-translated",
+     "id": 1735702,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 2420,
+     "file": [
+      9938143,
+      "ForeverTranslations-plPL-1.2.3.zip",
+      "Forever Translated - PL - 1.2.3"
+     ]
+    }
+   ]
+  },
+  {
    "name": "BarShelf",
    "summary": "Hide your action bars and access them on-demand through compact popup shelves. Reparents Blizzard's own buttons \u2014   full cooldown/range support in combat. Fully configurable via Blizzard Settings.",
    "updated": "2026-11-18",
@@ -81343,24 +81575,6 @@
       "TitanSpeed-TitanSpeed-v1.1.1.zip",
       "TitanSpeed-v1.1.1"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Shuklock's Scrolling Battle Text",
-   "summary": "An homage to Mik's SBT, this is for Forever. Easy to configure and use, with similar customizability",
-   "updated": "2026-11-29",
-   "category": "qol",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "shuklocks-scrolling-battle-text",
-     "id": 1796730,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 2310
     }
    ]
   },
@@ -83291,24 +83505,6 @@
    ]
   },
   {
-   "name": "Forever Translated | PL + Audio",
-   "summary": "Polish translations of quests and NPC conversations for World of Warcraft: Forever, shown in their own panel while Blizzard\u2019s text stays untouched.",
-   "updated": "2026-11-30",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "forever-translated",
-     "id": 1735702,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 2193
-    }
-   ]
-  },
-  {
    "name": "MinimapOrganizer",
    "summary": "A World of Warcraft addon that collects minimap buttons into a clean, organized window.",
    "updated": "2026-12-04",
@@ -83611,6 +83807,29 @@
    ]
   },
   {
+   "name": "CraftedGather",
+   "summary": "All-in-one gathering for World of Warcraft: herbs, ore, fish and treasure on your minimap and world map, with farming routes built in.",
+   "updated": "2026-11-29",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "craftedgather",
+     "id": 1766481,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 2170,
+     "file": [
+      9914971,
+      "CraftedGather-0.2.38-Forever.zip",
+      "CraftedGather 0.2.38 (Forever)"
+     ]
+    }
+   ]
+  },
+  {
    "name": "WSGForever - Warsong Gulch Toolkit",
    "summary": "Warsong Gulch toolkit for WoW Forever: one-click callouts, flag carrier names and health, enemy frames, and rez and flag-spawn timers.",
    "updated": "2026-12-02",
@@ -83748,6 +83967,29 @@
       9722658,
       "WordHunterWoW-v1.22.8.zip",
       "v1.22.8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RGX | League of Legends Level-Up!",
+   "summary": "This is an addon that will play the \"LEVEL UP!\" chime from League of Legends when you level up in WoW.",
+   "updated": "2026-11-05",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "leagueoflegendslevelup",
+     "id": 594580,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-05",
+     "cf_downloads": 2158,
+     "file": [
+      9459128,
+      "LeagueOfLegendsLevelUp-v2.0.7.zip",
+      "v2.0.7"
      ]
     }
    ]
@@ -83979,24 +84221,6 @@
      "updated": "2026-12-04",
      "cf_downloads": 2144,
      "github": "zhufei1000/QFXSkillAlerts"
-    }
-   ]
-  },
-  {
-   "name": "RGX | League of Legends Level-Up!",
-   "summary": "This is an addon that will play the \"LEVEL UP!\" chime from League of Legends when you level up in WoW.",
-   "updated": "2026-11-05",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "leagueoflegendslevelup",
-     "id": 594580,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-05",
-     "cf_downloads": 2143
     }
    ]
   },
@@ -85321,24 +85545,6 @@
       "forever"
      ],
      "updated": "2026-11-05",
-     "cf_downloads": 2058
-    }
-   ]
-  },
-  {
-   "name": "Forever Nameplates",
-   "summary": "Customize player and monster nameplates in WoW Forever with per-group layouts, guild colors, spell highlights, threat indicators, and combo points.  \uc640\uc6b0 \ud3ec\uc5d0\ubc84\uc5d0\uc11c \ud50c\ub808\uc774\uc5b4\u00b7\ubaac\uc2a4\ud130 \uc774\ub984\ud45c\ub97c \ub300\uc0c1\ubcc4\ub85c \uafb8\ubbf8\uace0, \uae38\ub4dc \uc0c9\uc0c1, \uc8fc\ubb38 \uac15\uc870, \uc704\ud611\ub3c4, \uc5f0\uacc4 \uc810\uc218\ub97c \uc124\uc815\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
-   "updated": "2026-11-20",
-   "category": "nameplates",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "forever-nameplates",
-     "id": 1793896,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-20",
      "cf_downloads": 2058
     }
    ]
@@ -88279,24 +88485,6 @@
    ]
   },
   {
-   "name": "OpenMap on Gamepad Forever",
-   "summary": "Makes OpenMap fully usable with a controller on WoW Forever: recenter, jump from icon to icon, browse places, type on an on-screen keyboard and navigate every OpenMap window with the D-pad.",
-   "updated": "2026-11-29",
-   "category": "maps",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "openmap-on-gamepad-forever",
-     "id": 1816580,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 1893
-    }
-   ]
-  },
-  {
    "name": "Item Quester Forever",
    "summary": "Quest and profession context on every item tooltip \u2014 Hover an item in your bags or bank and instantly see whether it\u2019s needed for a quest, how many you still need, and whether any of your learned profession recipes use i",
    "updated": "2026-11-04",
@@ -88687,6 +88875,29 @@
       10099312,
       "WorthRemembering_1.3.3.zip",
       "WorthRemembering_1.3.3.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fSuite",
+   "summary": "Modular interface refinements for WoW Forever: chat skins, forever-styled progress bars, new minimap shapes, unit frame styling and everyday conveniences.",
+   "updated": "2026-11-29",
+   "category": "ui",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "fsuite",
+     "id": 1732330,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 1872,
+     "file": [
+      9880289,
+      "fSuite-1.3.2.zip",
+      "fSuite-1.3.2.zip"
      ]
     }
    ]
@@ -89452,24 +89663,6 @@
    ]
   },
   {
-   "name": "CraftedGather",
-   "summary": "All-in-one gathering for World of Warcraft: herbs, ore, fish and treasure on your minimap and world map, with farming routes built in.",
-   "updated": "2026-11-14",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "craftedgather",
-     "id": 1766481,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-14",
-     "cf_downloads": 1837
-    }
-   ]
-  },
-  {
    "name": "EasyFind: ALL THE THINGS Extension",
    "summary": "ALL THE THINGS in EasyFind's search: find its quests by name, and see where a mount, pet, toy or item comes from and whether you have it in the tooltip. Requires ALL THE THINGS.",
    "updated": "2026-11-23",
@@ -89549,6 +89742,30 @@
       "NetherChat.zip",
       "NetherChat.zip"
      ]
+    }
+   ]
+  },
+  {
+   "name": "Xals Xpedited Routes",
+   "summary": "Remembers every herb, ore and lumber node you gather, routes you through them with a compass and a line on your maps, and on WoW: Forever lights up the node in front of you and points the way to forges, mailboxes, vendor",
+   "updated": "2026-11-30",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "xals-xpedited-routes",
+     "id": 1632781,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 1835,
+     "file": [
+      9928510,
+      "XalsXpeditedRoutes-V3.2.1.zip",
+      "V3.2.1"
+     ],
+     "github": "XalaMental/Xal-sXpeditedRoutes"
     }
    ]
   },
@@ -91445,24 +91662,6 @@
    ]
   },
   {
-   "name": "fSuite",
-   "summary": "Modular interface refinements for WoW Forever: chat skins, forever-styled progress bars, new minimap shapes, unit frame styling and everyday conveniences.",
-   "updated": "2026-11-29",
-   "category": "ui",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "fsuite",
-     "id": 1732330,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 1729
-    }
-   ]
-  },
-  {
    "name": "Forever Loot Finder",
    "summary": "Find gear for your class, role and equipment slot and see where it comes from: boss and drop chance, world drop, quest or profession, with the reagents' auction house prices. ",
    "updated": "2026-11-25",
@@ -91906,6 +92105,29 @@
       "1.1.2"
      ],
      "github": "Starlynk1/nopenode"
+    }
+   ]
+  },
+  {
+   "name": "RGX | Fortnite Level-Up!",
+   "summary": "This is an addon that will play the \"LEVEL UP!\" chime from Fortnite when you level up in WoW.",
+   "updated": "2026-11-05",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "fortnitelevelup",
+     "id": 594129,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-05",
+     "cf_downloads": 1714,
+     "file": [
+      9459122,
+      "FortniteLevelUp-v2.0.7.zip",
+      "v2.0.7"
+     ]
     }
    ]
   },
@@ -92384,24 +92606,6 @@
       "SlickLoot-v1.3.3.zip",
       "SlickLoot-v1.3.3.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "RGX | Fortnite Level-Up!",
-   "summary": "This is an addon that will play the \"LEVEL UP!\" chime from Fortnite when you level up in WoW.",
-   "updated": "2026-11-05",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "fortnitelevelup",
-     "id": 594129,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-05",
-     "cf_downloads": 1694
     }
    ]
   },
@@ -92890,6 +93094,29 @@
       9062278,
       "MSFPSCounter.zip",
       "MSFPSCounter 1.3.7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mage's Table (DaylightUI Plugin)",
+   "summary": "A DaylightUI plugin for mages: conjure, trade, travel, buff, and track Arcane Blast from one compact table.",
+   "updated": "2026-12-01",
+   "category": "class",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "mages-table-daylightui-plugin",
+     "id": 1816703,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 1675,
+     "file": [
+      9940582,
+      "MagesTable_DUI-1.6.0.zip",
+      "MagesTable_DUI-1.6.0.zip"
      ]
     }
    ]
@@ -93873,25 +94100,6 @@
       "TimeWellXPent-1.3.2.zip",
       "TimeWellXPent-1.3.2.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Xals Xpedited Routes",
-   "summary": "Saves your herb and ore nodes and routes you back through them. On WoW: Forever a tavern sign also leads you to vendors, trainers, mailboxes, flight masters and more. For Retail, Forever, MoP Classic and Classic Era.",
-   "updated": "2026-11-30",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "xals-xpedited-routes",
-     "id": 1632781,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 1630,
-     "github": "XalaMental/Xal-sXpeditedRoutes"
     }
    ]
   },
@@ -97071,7 +97279,8 @@
       "forever"
      ],
      "updated": "2026-12-06",
-     "cf_downloads": 1508
+     "cf_downloads": 1508,
+     "github": "Krool/KroolWorldForever"
     }
    ]
   },
@@ -97553,6 +97762,29 @@
       10109561,
       "QuestRoute-v1.13.6.zip",
       "QuestRoute v1.13.6."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WrittenWhispers",
+   "summary": "A Warcraft-themed whisper manager with popup chats, searchable history, notifications, and support for Retail, Classic, Hardcore, TBC, and WoW Forever.",
+   "updated": "2026-11-28",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "writtenwhispers",
+     "id": 1765248,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 1486,
+     "file": [
+      9876018,
+      "WrittenWhisper-v0.3.297-Universal.zip",
+      "WrittenWhispers"
      ]
     }
    ]
@@ -101671,6 +101903,29 @@
    ]
   },
   {
+   "name": "TwichUI",
+   "summary": "A carefully crafted UI enhancement addon for WoW Forever that makes the game interface feel a little cleaner, more cohesive, and more considered, without  making it feel modernized beyond recognition.",
+   "updated": "2026-11-29",
+   "category": "ui",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "twichui",
+     "id": 1719280,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 1359,
+     "file": [
+      9902270,
+      "!!!TwichUI-v2.2.5-forever.zip",
+      "v2.2.5-forever"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Forever Rosetta Stone - Multilingual Quest & Item Translator",
    "summary": "Translation addon for WoW Forever quests, items & tooltips. 21 locales: English, Fran\u00e7ais, Deutsch, Espa\u00f1ol (ES/LA), Italiano, Portugu\u00eas (BR), \u0420\u0443\u0441\u0441\u043a\u0438\u0439, \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430, Polski, \u010ce\u0161tina, Dansk, Svenska, Hrvatski, Lietuvi\u0173, T\u00fcr",
    "updated": "2026-12-02",
@@ -102314,24 +102569,6 @@
       "ElitePlates.zip",
       "ElitePlates 1.5.8"
      ]
-    }
-   ]
-  },
-  {
-   "name": "WrittenWhispers",
-   "summary": "A Warcraft-themed whisper manager with popup chats, searchable history, notifications, and support for Retail, Classic, Hardcore, TBC, and WoW Forever.",
-   "updated": "2026-11-28",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "writtenwhispers",
-     "id": 1765248,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 1344
     }
    ]
   },
@@ -104465,6 +104702,29 @@
    ]
   },
   {
+   "name": "Automatic Guild Interactions",
+   "summary": "Automatically perform some simple guild interactions",
+   "updated": "2026-11-14",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "automatic-guild-interactions",
+     "id": 602729,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-14",
+     "cf_downloads": 1275,
+     "file": [
+      9603857,
+      "automatic-guild-interactions-v3.1.0.zip",
+      "v3.1.0"
+     ]
+    }
+   ]
+  },
+  {
    "name": "GRS \u2014 Gnome Removal Service",
    "summary": "Track open-world gnome killing blows, compete on guild leaderboards, unlock achievements, and climb the ranks of Gnome Removal Service!",
    "updated": "2026-11-26",
@@ -104612,24 +104872,6 @@
       "QIM-126.zip",
       "QIM-126.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Automatic Guild Interactions",
-   "summary": "Automatically perform some simple guild interactions",
-   "updated": "2026-11-14",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "automatic-guild-interactions",
-     "id": 602729,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-14",
-     "cf_downloads": 1269
     }
    ]
   },
@@ -107259,6 +107501,29 @@
    ]
   },
   {
+   "name": "Field Guide",
+   "summary": "Leveling guides for WoW Forever, planned by XP against travel. Picks the next best route from your level and finished quests, adds any prerequisite you missed, and points the way with Waypoint. /fg",
+   "updated": "2026-11-30",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "field-guide",
+     "id": 1759231,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 1193,
+     "file": [
+      9927551,
+      "FieldGuide_v0_1_29.zip",
+      "FieldGuide v0.1.29"
+     ]
+    }
+   ]
+  },
+  {
    "name": "ForeverActionBarTweaks",
    "summary": "Allows World of Warcraft: Forever action bars to use 1\u201312 buttons while preserving Blizzard\u2019s native visuals and Edit Mode behavior.",
    "updated": "2026-11-07",
@@ -107735,6 +108000,29 @@
       8943709,
       "TrainerFilterFix-1.3.zip",
       "TrainerFilterFix-1.3.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Headhunter\u2013 PvP Trophy Collection",
+   "summary": "kill log, enemy player tracker, rival tracker, nemesis, pvp trophies, honor tracker, killing blow",
+   "updated": "2026-11-29",
+   "category": "collections",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "headhunter",
+     "id": 1713780,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 1179,
+     "file": [
+      9914152,
+      "Headhunter_altar-1.6.1.zip",
+      "Headhunter_altar-1.6.1.zip"
      ]
     }
    ]
@@ -109796,6 +110084,30 @@
    ]
   },
   {
+   "name": "Squizzframes",
+   "summary": "Cell inspired Party and raid frames including pet, unit and arena frames built for 12.1, with a full indicator system, click-casting, a tank tracker, a resource bar and party CDs.",
+   "updated": "2026-12-01",
+   "category": "unitframes",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "squizzframes",
+     "id": 1649203,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 1126,
+     "file": [
+      9941633,
+      "SquizzFrames-v2.12.zip",
+      "v2.12"
+     ],
+     "github": "SquizzCheeze/SquizzFrames"
+    }
+   ]
+  },
+  {
    "name": "ExperienceLeft",
    "summary": "A World of Warcraft addon that shows an estimate of how much time is needed to reach the next level.",
    "updated": "2026-10-02",
@@ -110892,24 +111204,6 @@
       "WhisperBox-v1.3.1-forever.zip",
       "v1.3.1-forever"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Field Guide",
-   "summary": "Leveling guides for WoW Forever, planned by XP against travel. Picks the next best route from your level and finished quests, adds any prerequisite you missed, and points the way with Waypoint. /fg",
-   "updated": "2026-11-30",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "field-guide",
-     "id": 1759231,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 1099
     }
    ]
   },
@@ -113653,6 +113947,29 @@
    ]
   },
   {
+   "name": "BlazeCraftProfit - Simple crafting cost and profit in crafting window",
+   "summary": "Compare crafting costs and auction profits in WoW Forever using Goldwright minimum prices, market value and learned vendor prices.",
+   "updated": "2026-11-28",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "blazecraftprofit",
+     "id": 1828981,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 1031,
+     "file": [
+      9873499,
+      "BlazeCraftProfit-v0.1.2.zip",
+      "v0.1.2"
+     ]
+    }
+   ]
+  },
+  {
    "name": "ForeverPowerBars",
    "summary": "Timer bars for your buffs and debuffs in WoW Forever: a new version of RoguePowerBars with an icon picker to choose spells from any class.",
    "updated": "2026-11-07",
@@ -114724,25 +115041,6 @@
    ]
   },
   {
-   "name": "Squizzframes",
-   "summary": "Cell inspired Party and raid frames including pet, unit and arena frames built for 12.1, with a full indicator system, click-casting, a tank tracker, a resource bar and party CDs.",
-   "updated": "2026-11-28",
-   "category": "unitframes",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "squizzframes",
-     "id": 1649203,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 1005,
-     "github": "SquizzCheeze/SquizzFrames"
-    }
-   ]
-  },
-  {
    "name": "Whats Next? Quest Planner",
    "summary": "Find your next questing zone, search level ranges, track suitable quests and turn-ins, and plan travel using observed flight connections.",
    "updated": "2026-11-07",
@@ -115027,6 +115325,29 @@
    ]
   },
   {
+   "name": "Grimlight Enchanting",
+   "summary": "An enchanting service desk with learned recipes, buyer request review, native trade assistance and local history for WoW Forever.",
+   "updated": "2026-11-30",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "grimlight-enchanting",
+     "id": 1721081,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 998,
+     "file": [
+      9926383,
+      "GrimlightEnchanting-v0.13.0.zip",
+      "Grimlight Enchanting v0.13.0"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Best Value",
    "summary": "Pick the right quest reward: best vendor value, Pawn upgrades and auto-sell.",
    "updated": "2026-11-27",
@@ -115268,24 +115589,6 @@
       "MapCompletion-1.7.4.zip",
       "MapCompletion-1.7.4.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Mage's Table (DaylightUI Plugin)",
-   "summary": "A DaylightUI plugin for mages: conjure, trade, travel, buff, and track Arcane Blast from one compact table.",
-   "updated": "2026-11-29",
-   "category": "class",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "mages-table-daylightui-plugin",
-     "id": 1816703,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 994
     }
    ]
   },
@@ -117799,6 +118102,29 @@
    ]
   },
   {
+   "name": "Dungeon Finder Forever",
+   "summary": "LFG auto-invite for WoW Forever. Pick a dungeon, press Start, and it fills your tank, healer and damage spots.",
+   "updated": "2026-12-07",
+   "category": "raids",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "dungeon-finder-forever",
+     "id": 1805653,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-07",
+     "cf_downloads": 940,
+     "file": [
+      10119715,
+      "DungeonFinderForever-1.18.0.zip",
+      "DungeonFinderForever-1.18.0.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "PadChat",
    "summary": "Controller chat keyboard, suggestions and friend invites, plus optional keyboard/controller voice-to-text via a Windows companion.",
    "updated": "2026-12-02",
@@ -118247,24 +118573,6 @@
      "updated": "2026-11-17",
      "cf_downloads": 930,
      "github": "saga-addon/saga"
-    }
-   ]
-  },
-  {
-   "name": "TwichUI",
-   "summary": "A carefully crafted UI enhancement addon for WoW Forever that makes the game interface feel a little cleaner, more cohesive, and more considered, without  making it feel modernized beyond recognition.",
-   "updated": "2026-11-29",
-   "category": "ui",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "twichui",
-     "id": 1719280,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 930
     }
    ]
   },
@@ -120292,24 +120600,6 @@
    ]
   },
   {
-   "name": "Headhunter\u2013 PvP Trophy Collection",
-   "summary": "kill log, enemy player tracker, rival tracker, nemesis, pvp trophies, honor tracker, killing blow",
-   "updated": "2026-11-29",
-   "category": "collections",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "headhunter",
-     "id": 1713780,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 898
-    }
-   ]
-  },
-  {
    "name": "WyldCraft Character Sheets",
    "summary": "Tabletop character sheets, Character Bridge imports, shared roleplay tools, dice, and optional Total RP 3 integration inside World of Warcraft.",
    "updated": "2026-11-05",
@@ -120466,6 +120756,29 @@
      ],
      "updated": "2026-12-05",
      "cf_downloads": 895
+    }
+   ]
+  },
+  {
+   "name": "Piston Bucket's Traveling Merchant",
+   "summary": "Be your own shop out in the world of warcraft, Buy sell and trade with others in your zone!",
+   "updated": "2026-11-28",
+   "category": "roleplay",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "piston-buckets-traveling-merchant",
+     "id": 1727831,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 895,
+     "file": [
+      9866579,
+      "TravelingMerchant-1.2.18.zip",
+      "TravelingMerchant-1.2.18.zip"
+     ]
     }
    ]
   },
@@ -122202,24 +122515,6 @@
       "PerformanceMetrics.zip",
       "Performance Metrics"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Piston Bucket's Traveling Merchant",
-   "summary": "Be your own shop out in the world of warcraft, Buy sell and trade with others in your zone!",
-   "updated": "2026-11-28",
-   "category": "roleplay",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "piston-buckets-traveling-merchant",
-     "id": 1727831,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 865
     }
    ]
   },
@@ -124222,6 +124517,29 @@
       9048696,
       "EasyFishing-0.2.0.zip",
       "v0.2.0"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Forever Chat Filter (WoW Forever)",
+   "summary": "Hides gold-seller and boost spam, plus your own blocked words, on the chat channels you choose. It only hides lines and never ignores or reports anyone.",
+   "updated": "2026-11-27",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "forever-chat-filter-wow-forever",
+     "id": 1742246,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 831,
+     "file": [
+      9849338,
+      "ForeverChatFilter-v0.2.16.zip",
+      "ForeverChatFilter-v0.2.16"
      ]
     }
    ]
@@ -126313,24 +126631,6 @@
      ],
      "updated": "2026-12-02",
      "cf_downloads": 801
-    }
-   ]
-  },
-  {
-   "name": "Grimlight Enchanting",
-   "summary": "An enchanting service desk with learned recipes, buyer request review, native trade assistance and local history for WoW Forever.",
-   "updated": "2026-11-30",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "grimlight-enchanting",
-     "id": 1721081,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 800
     }
    ]
   },
@@ -130508,6 +130808,29 @@
    ]
   },
   {
+   "name": "Loot Compass",
+   "summary": "Loot, reminders and optimisation: gear planner and upgrade advisor for every class",
+   "updated": "2026-11-29",
+   "category": "maps",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "loot-compass",
+     "id": 1815281,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 742,
+     "file": [
+      9891782,
+      "LootCompass-0.9.67.zip",
+      "LootCompass-0.9.67."
+     ]
+    }
+   ]
+  },
+  {
    "name": "CC Nameplate Auras",
    "summary": "Moves and enlarges enemy nameplate debuff and crowd control icons above the name.",
    "updated": "2026-10-02",
@@ -131078,6 +131401,29 @@
      ],
      "updated": "2026-11-30",
      "cf_downloads": 732
+    }
+   ]
+  },
+  {
+   "name": "MendeLedger",
+   "summary": "A WoW Forever addon that keeps Auctionator's scan prices long after Auctionator forgets them, and lets you search and graph that history.",
+   "updated": "2026-12-01",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "mendeledger",
+     "id": 1809703,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 732,
+     "file": [
+      9944636,
+      "MendeLedger-v0.4.1-forever.zip",
+      "v0.4.1-forever"
+     ]
     }
    ]
   },
@@ -131974,24 +132320,6 @@
    ]
   },
   {
-   "name": "Forever Chat Filter (WoW Forever)",
-   "summary": "Hides gold-seller and boost spam, plus your own blocked words, on the chat channels you choose. It only hides lines and never ignores or reports anyone.",
-   "updated": "2026-11-27",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "forever-chat-filter-wow-forever",
-     "id": 1742246,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-27",
-     "cf_downloads": 717
-    }
-   ]
-  },
-  {
    "name": "Junk & Repair Manager",
    "summary": "Automatically sell junk, repair gear and accept the confirmation when selling junk using the built-in Sell Junk button.",
    "updated": "2026-11-18",
@@ -132318,6 +132646,29 @@
      ],
      "updated": "2026-12-03",
      "cf_downloads": 713
+    }
+   ]
+  },
+  {
+   "name": "Party Quests Forever",
+   "summary": "Addon made to help you with groups, shows you your party member quest logs so you can easily assist them without needing to share every quest with you whether they have the addon or not. ",
+   "updated": "2026-11-28",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "party-quests-forever",
+     "id": 1803646,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 713,
+     "file": [
+      9862819,
+      "SimplyPartyQuests-1.2.0.zip",
+      "1.2.0"
+     ]
     }
    ]
   },
@@ -135614,6 +135965,29 @@
    ]
   },
   {
+   "name": "Convergence",
+   "summary": "Shows the known Elemental Convergence spots on the world map, so you can route long trips past them.",
+   "updated": "2026-11-30",
+   "category": "maps",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "convergence",
+     "id": 1759230,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 672,
+     "file": [
+      9927550,
+      "Convergence_v1_0_5.zip",
+      "Convergence v1.0.5"
+     ]
+    }
+   ]
+  },
+  {
    "name": "QFXUnitframes",
    "summary": "Lightweight oUF unit frames for Retail and WoW Forever, with player, target, focus, pet, boss and arena frames, auras, absorb overlays, opt-in cast bars, drag grid and EN/zhCN/zhTW UI.",
    "updated": "2026-11-22",
@@ -136804,6 +137178,29 @@
       10109090,
       "QuestBuddy.zip",
       "QuestBuddy 1.4.1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ForeverFix for RestedXP Guides",
+   "summary": "Unofficial companion for RestedXP Guides on WoW Forever: progress hints, Russian translation, group sync",
+   "updated": "2026-11-28",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "foreverfix-for-restedxp-guides",
+     "id": 1807698,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 659,
+     "file": [
+      9869541,
+      "ForeverFix-RestedXP-1.3.1.zip",
+      "ForeverFix 1.3.1"
      ]
     }
    ]
@@ -138374,42 +138771,6 @@
    ]
   },
   {
-   "name": "Dungeon Finder Forever",
-   "summary": "LFG auto-invite for WoW Forever. Pick a dungeon, press Start, and it fills your tank, healer and damage spots.",
-   "updated": "2026-11-30",
-   "category": "raids",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "dungeon-finder-forever",
-     "id": 1805653,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 642
-    }
-   ]
-  },
-  {
-   "name": "Loot Compass",
-   "summary": "Loot, reminders and optimisation: gear planner and upgrade advisor for every class",
-   "updated": "2026-11-29",
-   "category": "maps",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "loot-compass",
-     "id": 1815281,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 642
-    }
-   ]
-  },
-  {
    "name": "Auto Discount Repair",
    "summary": "Automatically repair your gear \u2013 where it\u2019s cheap.",
    "updated": "2026-12-02",
@@ -139770,6 +140131,29 @@
    ]
   },
   {
+   "name": "No Contact",
+   "summary": "Control social chat, whispers, invitations, and other interruptions with account-wide modes and a minimap menu.",
+   "updated": "2026-11-30",
+   "category": "maps",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "no-contact",
+     "id": 1608881,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 625,
+     "file": [
+      9925324,
+      "NoContact-1.6.11-forever-16001.zip",
+      "No Contact 1.6.11 - WoW Forever"
+     ]
+    }
+   ]
+  },
+  {
    "name": "project-1740910",
    "summary": "Czech voice-over for WoWF.cz quest translations, bringing World of Warcraft quests and dialogues to life in Czech.",
    "updated": "2026-10-13",
@@ -139961,6 +140345,29 @@
      ],
      "updated": "2026-11-23",
      "cf_downloads": 623
+    }
+   ]
+  },
+  {
+   "name": "Unbuffed",
+   "summary": "Bouncing reminders for missing and expiring buffs \u2014 yours, your party's on you, and yours on your party. No setup needed.",
+   "updated": "2026-11-30",
+   "category": "auras",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "unbuffed",
+     "id": 1622653,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 623,
+     "file": [
+      9930973,
+      "Unbuffed-v1.9.1.zip",
+      "v1.9.1"
+     ]
     }
    ]
   },
@@ -140757,24 +141164,6 @@
       "forever"
      ],
      "updated": "2026-11-27",
-     "cf_downloads": 613
-    }
-   ]
-  },
-  {
-   "name": "MendeLedger",
-   "summary": "A WoW Forever addon that keeps Auctionator's scan prices long after Auctionator forgets them, and lets you search and graph that history.",
-   "updated": "2026-12-01",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "mendeledger",
-     "id": 1809703,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
      "cf_downloads": 613
     }
    ]
@@ -142269,24 +142658,6 @@
    ]
   },
   {
-   "name": "No Contact",
-   "summary": "Control social chat, whispers, invitations, and other interruptions with account-wide modes and a minimap menu.",
-   "updated": "2026-11-30",
-   "category": "maps",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "no-contact",
-     "id": 1608881,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 597
-    }
-   ]
-  },
-  {
    "name": "SNRN Backhand - Controller Paddles",
    "summary": "Extra action slots for controller back paddles (Xbox Elite, DualSense Edge, Steam Input back buttons), built into WoW: Forever's native gamepad crossbar with BASE, LT, RT and LT + RT layers.",
    "updated": "2026-10-14",
@@ -143084,24 +143455,6 @@
    ]
   },
   {
-   "name": "Unbuffed",
-   "summary": "Bouncing reminders for missing and expiring buffs \u2014 yours, your party's on you, and yours on your party. No setup needed.",
-   "updated": "2026-11-30",
-   "category": "auras",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "unbuffed",
-     "id": 1622653,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 589
-    }
-   ]
-  },
-  {
    "name": "Tankmate",
    "summary": "A customizable tanking companion for WoW Classic Era, with live defensive stats, alerts, announcements, nameplate indicators, and combat logs.",
    "updated": "2026-11-25",
@@ -143442,6 +143795,29 @@
    ]
   },
   {
+   "name": "HansB",
+   "summary": "Spot items that are new in WoW: Forever, track gold per hour while farming, and keep a ledger of income and spending across all your characters.",
+   "updated": "2026-11-28",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "hansb",
+     "id": 1784196,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 585,
+     "file": [
+      9866321,
+      "HansB-0.10.10.zip",
+      "HansB 0.10.10"
+     ]
+    }
+   ]
+  },
+  {
    "name": "World Map Forever by xige",
    "summary": "Show services, available quests and dungeon quest chains on WoW Forever zone maps, with smart icon grouping and OpenMap integration.",
    "updated": "2026-11-11",
@@ -143659,24 +144035,6 @@
       "FastPet_v1.08.zip",
       "FastPet_v1.08.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Party Quests Forever",
-   "summary": "Addon made to help you with groups, shows you your party member quest logs so you can easily assist them without needing to share every quest with you whether they have the addon or not. ",
-   "updated": "2026-11-28",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "party-quests-forever",
-     "id": 1803646,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 583
     }
    ]
   },
@@ -148300,24 +148658,6 @@
    ]
   },
   {
-   "name": "BlazeCraftProfit - Simple crafting cost and profit in crafting window",
-   "summary": "Compare crafting costs and auction profits in WoW Forever using Goldwright minimum prices, market value and learned vendor prices.",
-   "updated": "2026-11-28",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "blazecraftprofit",
-     "id": 1828981,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 534
-    }
-   ]
-  },
-  {
    "name": "Tales of the Old Roads",
    "summary": "Every quest chain in Azeroth is a tale waiting to be told. Find the ones you can start, follow each step to its end, and see the gold, gear and glory it pays.",
    "updated": "2026-11-30",
@@ -148985,24 +149325,6 @@
       "GuildLedger-v0.4.6.zip",
       "v0.4.6"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Convergence",
-   "summary": "Shows the known Elemental Convergence spots on the world map, so you can route long trips past them.",
-   "updated": "2026-11-30",
-   "category": "maps",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "convergence",
-     "id": 1759230,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 528
     }
    ]
   },
@@ -152831,6 +153153,29 @@
    ]
   },
   {
+   "name": "Shortened Chat Channels",
+   "summary": "A lightweight World of Warcraft addon that shortens public chat channel labels.",
+   "updated": "2026-11-30",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "shortened-chat-channels",
+     "id": 1708631,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 497,
+     "file": [
+      9924977,
+      "ShortenedChatChannels-V1.4.zip",
+      "ShortenedChatChannels-V1.4.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Quest Compass",
    "summary": "Leveling helper: shows what to do next with an on-screen arrow, map route line and auto quest accept/turn-in.",
    "updated": "2026-11-13",
@@ -154605,6 +154950,29 @@
       10109127,
       "LevelingAdvisor-1.6.0.zip",
       "LevelingAdvisor-1.6.0"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SetGo!",
+   "summary": "Create profiles for Default UI that save you Edit Mode, Character Settings, Keybinds and Skill Configurations, with a few extra modules.",
+   "updated": "2026-12-07",
+   "category": "actionbars",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "setgo",
+     "id": 1732431,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-07",
+     "cf_downloads": 483,
+     "file": [
+      10121270,
+      "SetGo-1.5.0-forever.zip",
+      "1.5.0-forever"
      ]
     }
    ]
@@ -157241,24 +157609,6 @@
    ]
   },
   {
-   "name": "ForeverFix for RestedXP Guides",
-   "summary": "Unofficial companion for RestedXP Guides on WoW Forever: progress hints, Russian translation, group sync",
-   "updated": "2026-11-28",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "foreverfix-for-restedxp-guides",
-     "id": 1807698,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 464
-    }
-   ]
-  },
-  {
    "name": "Atlasloot Forever by Finch",
    "summary": "A modern Adventure Guide-style loot browser, boss overview, interactive map, and global search addon for WoW Forever (Classic+), built on AtlasLootClassic data in 18 languages.",
    "updated": "2026-11-18",
@@ -157347,24 +157697,6 @@
       "CrossTalk.zip",
       "CrossTalk.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "SetGo!",
-   "summary": "Create profiles for Default UI that save you Edit Mode, Character Settings, Keybinds and Skill Configurations, with a few extra modules.",
-   "updated": "2026-11-28",
-   "category": "actionbars",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "setgo",
-     "id": 1732431,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 463
     }
    ]
   },
@@ -160330,6 +160662,29 @@
    ]
   },
   {
+   "name": "gNEI \u2014 Recipe & Reagent Assistance for WoW Forever",
+   "summary": "gNEI brings the functionality of Minecraft's NEI mod to World of Warcraft. Instantly see which recipes use an item, where to find reagents, and how to craft them. Features full Auctionator integration for real-time AH pr",
+   "updated": "2026-11-29",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "gnei-recipe-reagent-assistance-for-wow-forever",
+     "id": 1804930,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 441,
+     "file": [
+      9921553,
+      "GNEI-2.0.0.zip",
+      "GNEI-2.0.0"
+     ]
+    }
+   ]
+  },
+  {
    "name": "RollPeek",
    "summary": "A lightweight World of Warcraft addon for Forever, Classic Era and Retail. Track loot decisions, Need/Greed/Pass rolls, winners and regular /roll results at a glance.",
    "updated": "2026-12-06",
@@ -162105,24 +162460,6 @@
    ]
   },
   {
-   "name": "Shortened Chat Channels",
-   "summary": "A lightweight World of Warcraft addon that shortens public chat channel labels.",
-   "updated": "2026-11-30",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "shortened-chat-channels",
-     "id": 1708631,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 429
-    }
-   ]
-  },
-  {
    "name": "Whetstone",
    "summary": "Floating bar showing every tradeskill and weapon skills' current skill and cap.",
    "updated": "2026-11-27",
@@ -162425,6 +162762,29 @@
       9258360,
       "ActionbarRecolor.zip",
       "ActionbarRecolor v1.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Operasjon Firkl\u00f8ver \u2013 Forever",
+   "summary": "Ask your guild for help with PvP, quests and dungeons in-game, and share requests to Discord and Spillportalen.",
+   "updated": "2026-12-07",
+   "category": "pvp",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "operasjon-firklover-forever",
+     "id": 1785002,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-07",
+     "cf_downloads": 427,
+     "file": [
+      10114880,
+      "O4K-0.16.0.zip",
+      "O4K-0.16.0.zip"
      ]
     }
    ]
@@ -163241,6 +163601,29 @@
       9040565,
       "HoverTTS 1.7.zip",
       "HoverTTS 1.7 - Hear the Game!"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Achievements Collector",
+   "summary": "Create custom lists to track your achievements, monitor and manage your objectives. A tool designed to optimize collectors' organization and guide casual players looking for new goals.",
+   "updated": "2026-12-01",
+   "category": "collections",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "achievements-collector",
+     "id": 1673302,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 421,
+     "file": [
+      9940643,
+      "AchievementsCollector_v1.0.10.zip",
+      "AchievementsCollector_v1.0.10"
      ]
     }
    ]
@@ -164303,6 +164686,29 @@
       9702738,
       "DungeonManager-1.5.3.zip",
       "1.5.3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Postage",
+   "summary": "Classic-styled mailbox upgrade with filtered Open All, bulk attachments and a contacts list showing professions.",
+   "updated": "2026-12-01",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "postage",
+     "id": 1784103,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 414,
+     "file": [
+      9945536,
+      "Postage-1.1.0.zip",
+      "Postage v1.1.0"
      ]
     }
    ]
@@ -165728,24 +166134,6 @@
    ]
   },
   {
-   "name": "Achievements Collector",
-   "summary": "Create custom lists to track your achievements, monitor and manage your objectives. A tool designed to optimize collectors' organization and guide casual players looking for new goals.",
-   "updated": "2026-12-01",
-   "category": "collections",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "achievements-collector",
-     "id": 1673302,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
-     "cf_downloads": 405
-    }
-   ]
-  },
-  {
    "name": "SimpleBind",
    "summary": "An opinionated keybinding addon that shows every key and mouse button on one board and lets you rebind them by dragging spells, items and macros onto them.",
    "updated": "2026-10-19",
@@ -166537,6 +166925,29 @@
       9753159,
       "Evertally_Meter-0.11.26.zip",
       "Evertally_Meter-0.11.26.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Writs Ledger",
+   "summary": "A table of every Craftsman's Writ with tier, requested item, turn-in point and Auctionator prices, with buy buttons. Auctionator extension.",
+   "updated": "2026-12-07",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "writsledger",
+     "id": 1820653,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-07",
+     "cf_downloads": 401,
+     "file": [
+      10114430,
+      "WritsLedger-0.7.0.zip",
+      "WritsLedger-0.7.0.zip"
      ]
     }
    ]
@@ -168906,6 +169317,53 @@
    ]
   },
   {
+   "name": "LaryIsland's SwingTimer",
+   "summary": "Weapon swing timers for Forever. Better auto-shot timing display.",
+   "updated": "2026-10-08",
+   "category": "auras",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "laryislands-swingtimer",
+     "id": 1711947,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-10-08",
+     "cf_downloads": 387,
+     "file": [
+      9097529,
+      "LaryIsland_SwingTimer-1.3.1.zip",
+      "1.3.1"
+     ],
+     "github": "LaryIsland/SwingTimer"
+    }
+   ]
+  },
+  {
+   "name": "CG Forever (Clemmergear)",
+   "summary": "Stop looking through your bags for an upgrade. This is a role-aware gear upgrade addon for Forever: tooltips, character pane arrows, an Upgrade Panel, quest reward markers, and an AH scanner, built for Forever's vanilla-",
+   "updated": "2026-11-28",
+   "category": "bags",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "cg-forever-clemmergear",
+     "id": 1716746,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 387,
+     "file": [
+      9862075,
+      "CGForever-v1.2.1.zip",
+      "CGForever v1.2.1.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "WoW Forever Companion",
    "summary": "A character and party companion for levelling to 60: sessions, goals, gold, mob XP and a slim live tracker.",
    "updated": "2026-10-11",
@@ -171209,24 +171667,6 @@
    ]
   },
   {
-   "name": "Operasjon Firkl\u00f8ver \u2013 Forever",
-   "summary": "Ask your guild for help with PvP, quests and dungeons in-game, and share requests to Discord and Spillportalen.",
-   "updated": "2026-11-30",
-   "category": "pvp",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "operasjon-firklover-forever",
-     "id": 1785002,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 374
-    }
-   ]
-  },
-  {
    "name": "Jumper - PvP Escape",
    "summary": "Allows you to escape unwanted PvP encounters in WoW Forever.",
    "updated": "2026-11-24",
@@ -171517,25 +171957,6 @@
       "MetaGearSets-Forever-20261109-standalone.zip",
       "MetaGearSets-Forever-20261109-standalone.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "LaryIsland's SwingTimer",
-   "summary": "Weapon swing timers for Forever. Better auto-shot timing display.",
-   "updated": "2026-10-08",
-   "category": "auras",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "laryislands-swingtimer",
-     "id": 1711947,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-10-08",
-     "cf_downloads": 372,
-     "github": "LaryIsland/SwingTimer"
     }
    ]
   },
@@ -174167,8 +174588,7 @@
       "forever"
      ],
      "updated": "2026-12-06",
-     "cf_downloads": 357,
-     "github": "Krool/KroolWorldForever"
+     "cf_downloads": 357
     }
    ]
   },
@@ -176471,24 +176891,6 @@
    ]
   },
   {
-   "name": "gNEI \u2014 Recipe & Reagent Assistance for WoW Forever",
-   "summary": "gNEI brings the functionality of Minecraft's NEI mod to World of Warcraft. Instantly see which recipes use an item, where to find reagents, and how to craft them. Features full Auctionator integration for real-time AH pr",
-   "updated": "2026-11-29",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "gnei-recipe-reagent-assistance-for-wow-forever",
-     "id": 1804930,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 345
-    }
-   ]
-  },
-  {
    "name": "FoxFrames",
    "summary": "FoxFrames customizes Blizzard's party and raid frames while keeping their familiar layout and Edit Mode integration.",
    "updated": "2026-12-06",
@@ -177411,6 +177813,29 @@
      ],
      "updated": "2026-11-23",
      "cf_downloads": 340
+    }
+   ]
+  },
+  {
+   "name": "Forever Cozy Bag",
+   "summary": "A Cozy Sleeping Bag quest guide for Horde and Alliance in WoW Forever, with a waypoint arrow and automatic checklist.",
+   "updated": "2026-11-28",
+   "category": "bags",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "forever-cozy-bag",
+     "id": 1806981,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 340,
+     "file": [
+      9865390,
+      "ForeverCozyBag-v1.1.3-beta.zip",
+      "Forever Cozy Bag 1.1.3"
+     ]
     }
    ]
   },
@@ -182711,24 +183136,6 @@
    ]
   },
   {
-   "name": "Postage",
-   "summary": "Classic-styled mailbox upgrade with filtered Open All, bulk attachments and a contacts list showing professions.",
-   "updated": "2026-11-25",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "postage",
-     "id": 1784103,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-25",
-     "cf_downloads": 315
-    }
-   ]
-  },
-  {
    "name": "Weapon Kill Counter",
    "summary": "Every weapon remembers its kills: hover a weapon to see its Monster and Player kills, with a Trophy Case ranking your deadliest gear.",
    "updated": "2026-12-07",
@@ -185372,24 +185779,6 @@
       "CampfireStoryteller.zip",
       "Campfire Storyteller 1.5.0"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Writs Ledger",
-   "summary": "A table of every Craftsman's Writ with tier, requested item, turn-in point and Auctionator prices, with buy buttons. Auctionator extension.",
-   "updated": "2026-12-01",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "writsledger",
-     "id": 1820653,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
-     "cf_downloads": 304
     }
    ]
   },
@@ -194464,24 +194853,6 @@
    ]
   },
   {
-   "name": "CG Forever (Clemmergear)",
-   "summary": "Stop looking through your bags for an upgrade. This is a role-aware gear upgrade addon for Forever: tooltips, character pane arrows, an Upgrade Panel, quest reward markers, and an AH scanner, built for Forever's vanilla-",
-   "updated": "2026-10-12",
-   "category": "bags",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "cg-forever-clemmergear",
-     "id": 1716746,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-10-12",
-     "cf_downloads": 269
-    }
-   ]
-  },
-  {
    "name": "CompactPad",
    "summary": "Compact, resizable controller layout for WoW Forever. Shows only the layer you're holding.",
    "updated": "2026-11-05",
@@ -196396,6 +196767,29 @@
    ]
   },
   {
+   "name": "Second Wind: Close Call & Death Debrief",
+   "summary": "Review close calls and deaths after combat. See what hit you, which emergency tools went unused and what your dangerous fights have in common.",
+   "updated": "2026-11-14",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "second-wind",
+     "id": 1739380,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-14",
+     "cf_downloads": 263,
+     "file": [
+      9602823,
+      "SecondWind-v0.7.0.zip",
+      "v0.7.0"
+     ]
+    }
+   ]
+  },
+  {
    "name": "UIBuddy - Forever UI Tweaks",
    "summary": "Take full control of your WoW Forever UI. Hide, fade, move, and fine-tune interface elements with custom fonts, dark mode, and character-specific settings, all in one lightweight addon.",
    "updated": "2026-11-12",
@@ -197050,6 +197444,29 @@
       10108410,
       "GuildActivity.zip",
       "Guild Activity 1.9.1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Profession Profit Tracker",
+   "summary": "Shows which of your known recipes are profitable to craft and sell. Scans the auction house, records vendor prices, and lists each craft's cost, sale price and profit inside the profession window.",
+   "updated": "2026-11-30",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "profession-profit-tracker",
+     "id": 1826653,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 262,
+     "file": [
+      9930158,
+      "ProfessionProfitTracker-0.17.1.zip",
+      "ProfessionProfitTracker-0.17.1.zip"
      ]
     }
    ]
@@ -199771,24 +200188,6 @@
    ]
   },
   {
-   "name": "Second Wind: Close Call & Death Debrief",
-   "summary": "Review close calls and deaths after combat. See what hit you, which emergency tools went unused and what your dangerous fights have in common.",
-   "updated": "2026-11-14",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "second-wind",
-     "id": 1739380,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-14",
-     "cf_downloads": 251
-    }
-   ]
-  },
-  {
    "name": "Simple Wand Timer Forever",
    "summary": "A simple, customisable bar that tracks the time until your next wand shot. For Mages, Priests and Warlocks.",
    "updated": "2026-10-15",
@@ -200368,6 +200767,29 @@
       9602776,
       "BookOfGrudges-v3.6.2.zip",
       "BookOfGrudges-v3.6.2.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Horcrux - Guild Cup, buff & transmute reminder, Maps & Shared Harvests",
+   "summary": "Turn your guild into a wizarding school: houses, points for every level, weekly challenges, shared harvest maps and farm tools.",
+   "updated": "2026-11-30",
+   "category": "auras",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "horcrux",
+     "id": 1789203,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 250,
+     "file": [
+      9939687,
+      "Horcrux-1.16.7.zip",
+      "Horcrux-1.16.7"
      ]
     }
    ]
@@ -203310,6 +203732,29 @@
    ]
   },
   {
+   "name": "QuestGlow",
+   "summary": "A glowing marker on the quest object",
+   "updated": "2026-11-30",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "questglow",
+     "id": 1832603,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 241,
+     "file": [
+      9931846,
+      "QuestGlow-1.1.1.zip",
+      "QuestGlow-1.1.1.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Radialcast",
    "summary": "A radial spell wheel on middle mouse. Hold it, flick toward a spell, release to cast.",
    "updated": "2026-09-23",
@@ -203480,24 +203925,6 @@
       "Another-Day-in-Azeroth-Forever-v0.9.45-beta4-No-Title-Guesses-CurseForge.zip",
       "Another-Day-in-Azeroth-Forever-v0.9.45.4.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Horcrux - Guild Cup, buff & transmute reminder, Maps & Shared Harvests",
-   "summary": "Turn your guild into a wizarding school: houses, points for every level, weekly challenges, shared harvest maps and farm tools.",
-   "updated": "2026-11-30",
-   "category": "auras",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "horcrux",
-     "id": 1789203,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 240
     }
    ]
   },
@@ -206581,24 +207008,6 @@
       "QuestMaster_Voices_ZoneLore-2.zip",
       "QuestMaster_Voices_ZoneLore.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Forever Cozy Bag",
-   "summary": "A Cozy Sleeping Bag quest guide for Horde and Alliance in WoW Forever, with a waypoint arrow and automatic checklist.",
-   "updated": "2026-11-28",
-   "category": "bags",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "forever-cozy-bag",
-     "id": 1806981,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 231
     }
    ]
   },
@@ -212425,6 +212834,30 @@
    ]
   },
   {
+   "name": "sesh",
+   "summary": "Tracks gold per hour, XP per hour and more for every play session and every level.",
+   "updated": "2026-11-29",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "sesh",
+     "id": 1732631,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 215,
+     "file": [
+      9880929,
+      "Sesh-v0.4.1-forever.zip",
+      "v0.4.1-forever"
+     ],
+     "github": "missilebarrage/sesh"
+    }
+   ]
+  },
+  {
    "name": "McAwesome Action Bars",
    "summary": "A customizable action bar replacement for WoW Forever/Camelot. Move, scale, split, space, and style action bars, bags, game menu, XP/reputation, currencies, and more\u2014with character setting imports.",
    "updated": "2026-11-14",
@@ -212741,6 +213174,52 @@
       10109510,
       "SummonBoard.zip",
       "Summon Board 1.2.1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LibSharedScrollsNetwork",
+   "summary": "For Developers: One shared list of players a mage can visit with a Scroll of Liminal Passage, across add-ons - A listed player takes any mage who asks. The library answers and sends the invite. The rest of the visit is u",
+   "updated": "2026-11-28",
+   "category": "libraries",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "libsharedscrollsnetwork",
+     "id": 1833898,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 215,
+     "file": [
+      9861701,
+      "LibSharedScrollsNetwork-3.0-r9.zip",
+      "LibSharedScrollsNetwork-3.0 r9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BuloGuildCrafting",
+   "summary": "Find guild crafters and share auction scans for up-to-date reagent prices, crafting costs, and profit in WoW: Forever.",
+   "updated": "2026-12-01",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "buloguildcrafting",
+     "id": 1836253,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 215,
+     "file": [
+      9953527,
+      "BuloGuildCrafting-1.0.0-beta.18.zip",
+      "BuloGuildCrafting 1.0.0-beta.18"
      ]
     }
    ]
@@ -213427,24 +213906,6 @@
       "forever"
      ],
      "updated": "2026-11-28",
-     "cf_downloads": 213
-    }
-   ]
-  },
-  {
-   "name": "BuloGuildCrafting",
-   "summary": "Find guild crafters and share auction scans for up-to-date reagent prices, crafting costs, and profit in WoW: Forever.",
-   "updated": "2026-12-01",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "buloguildcrafting",
-     "id": 1836253,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
      "cf_downloads": 213
     }
    ]
@@ -218402,24 +218863,6 @@
    ]
   },
   {
-   "name": "HansB",
-   "summary": "Spot items that are new in WoW: Forever, track gold per hour while farming, and keep a ledger of income and spending across all your characters.",
-   "updated": "2026-11-07",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "hansb",
-     "id": 1784196,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-07",
-     "cf_downloads": 201
-    }
-   ]
-  },
-  {
    "name": "What's in the bag?",
    "summary": "A category-first view of your World of Warcraft inventory",
    "updated": "2026-11-28",
@@ -219526,6 +219969,29 @@
      ],
      "updated": "2026-12-04",
      "cf_downloads": 199
+    }
+   ]
+  },
+  {
+   "name": "Azerim - Compass",
+   "summary": "A customizable Skyrim-inspired compass HUD for World of Warcraft: Forever, featuring immersive quest tracking, landmarks, and animated navigation effects.",
+   "updated": "2026-11-28",
+   "category": "maps",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "azerim-compass",
+     "id": 1832597,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 199,
+     "file": [
+      9862013,
+      "Azerim-Compass-v1.2.1.zip",
+      "Azerim-Compass-v1.2.1.zip"
+     ]
     }
    ]
   },
@@ -224613,6 +225079,29 @@
    ]
   },
   {
+   "name": "Forever Upgrade",
+   "summary": "Compare gear and quest rewards, plan talents and professions, and explore pets and their abilities in World of Warcraft: Forever.",
+   "updated": "2026-11-30",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "forever-upgrade",
+     "id": 1819702,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 187,
+     "file": [
+      9938986,
+      "ForeverUpgrade-1.5.0.zip",
+      "Forever Upgrade 1.5.0"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Romantic SellCheck",
    "summary": "Tells you right under the Post button when selling to a vendor beats the auction house after the cut.",
    "updated": "2026-11-22",
@@ -227093,6 +227582,29 @@
       9740565,
       "FlintsEZHealing-1.6.1.zip",
       "FlintsEZHealing-1.6.1.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Orbs | Diablo-inspired Health & Mana/Resource Frames UI",
+   "summary": "Diablo-style health and mana orbs with a live-preview designer, combat effects and one-click potion slots.",
+   "updated": "2026-11-28",
+   "category": "ui",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "orbsui-diablo-inspired-health-mana-resource-hud",
+     "id": 1811198,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 182,
+     "file": [
+      9867877,
+      "Orbs-1.2.1.zip",
+      "1.2.1"
      ]
     }
    ]
@@ -236920,24 +237432,6 @@
    ]
   },
   {
-   "name": "Forever Upgrade",
-   "summary": "Compare gear and quest rewards, plan talents and professions, and explore pets and their abilities in World of Warcraft: Forever.",
-   "updated": "2026-11-30",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "forever-upgrade",
-     "id": 1819702,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 162
-    }
-   ]
-  },
-  {
    "name": "CatTrack",
    "summary": "A tiny addon to auto-track humanoids in cat because macros fail with it sometimes.",
    "updated": "2026-11-29",
@@ -243069,24 +243563,6 @@
    ]
   },
   {
-   "name": "QuestGlow",
-   "summary": "A glowing marker on the quest object",
-   "updated": "2026-11-30",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "questglow",
-     "id": 1832603,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 151
-    }
-   ]
-  },
-  {
    "name": "Worth Preparing: Loot",
    "summary": "Adds a Loot tab to Worth Preparing: every dungeon's loot to search and filter, stats included. Star what you want and it shows which boss has it, tells you when it drops, and clears the star once it's yours.",
    "updated": "2026-12-07",
@@ -244515,24 +244991,6 @@
       "Spiritbound-v0.2.5.zip",
       "v0.2.5"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Profession Profit Tracker",
-   "summary": "Shows which of your known recipes are profitable to craft and sell. Scans the auction house, records vendor prices, and lists each craft's cost, sale price and profit inside the profession window.",
-   "updated": "2026-11-30",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "profession-profit-tracker",
-     "id": 1826653,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 149
     }
    ]
   },
@@ -246353,6 +246811,29 @@
      ],
      "updated": "2026-11-28",
      "cf_downloads": 146
+    }
+   ]
+  },
+  {
+   "name": "DungeonPilot",
+   "summary": "WoW: Forever (1.60.1) dungeon quest navigator \u2014 popup dungeon selector, Purple (!) map pins for dungeon quests & pre-quest chains across all 28 dungeons, Quest Log tracking, and waypoints.",
+   "updated": "2026-12-01",
+   "category": "raids",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "dungeonpilot",
+     "id": 1836552,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 146,
+     "file": [
+      9942595,
+      "DungeonPilot-v1.2.0.zip",
+      "DungeonPilot v1.2.0 (WoW: Forever)"
+     ]
     }
    ]
   },
@@ -254880,6 +255361,29 @@
    ]
   },
   {
+   "name": "Saddlebags: Tab System",
+   "summary": "Pack your quest tracker, damage meters, Details! and nearly any other window into tabbed Saddles and switch with one click. Drop a window on a tab to lock it in, make as many Saddles as you like, and windows stay put, ev",
+   "updated": "2026-11-30",
+   "category": "combat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "saddlebags-tab-system",
+     "id": 1735030,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 131,
+     "file": [
+      9927561,
+      "SaddleBags_v1_0_9.zip",
+      "SaddleBags v1.0.9"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Abzald: 2048",
    "summary": "Play classic puzzle game 2048 in World of Warcraft, opens automatically on flight paths and closes when you land.",
    "updated": "2026-10-11",
@@ -260150,6 +260654,29 @@
    ]
   },
   {
+   "name": "DugoFriends",
+   "summary": "A compact look for the WoW: Forever friends list and Looking for Group window: about 3x more per screen. Works with EllesmereUI.",
+   "updated": "2026-11-29",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "dugofriends",
+     "id": 1787231,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 124,
+     "file": [
+      9915862,
+      "DugoFriends-v1.5.3.zip",
+      "DugoFriends 1.5.3"
+     ]
+    }
+   ]
+  },
+  {
    "name": "TooltipFontFix",
    "summary": "Fix Blizzard built-in tooltip font size independently. /ttf",
    "updated": "2026-11-07",
@@ -262519,6 +263046,29 @@
       9833288,
       "SkullLevel-2.3.zip",
       "SkullLevel 2.3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Forever Profession Companion (Handwerksbegleiter)",
+   "summary": "WoW Forever profession companion with skill guides, material planning and navigation.",
+   "updated": "2026-12-01",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "forever-profession-companion-handwerksbegleiter",
+     "id": 1810952,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 121,
+     "file": [
+      9946302,
+      "ProfessionCompanion-1.2.1.zip",
+      "ProfessionCompanion-1.2.1.zip"
      ]
     }
    ]
@@ -265248,24 +265798,6 @@
    ]
   },
   {
-   "name": "Saddlebags: Tab System",
-   "summary": "Pack your quest tracker, damage meters, Details! and nearly any other window into tabbed Saddles and switch with one click. Drop a window on a tab to lock it in, make as many Saddles as you like, and windows stay put, ev",
-   "updated": "2026-11-30",
-   "category": "combat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "saddlebags-tab-system",
-     "id": 1735030,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 117
-    }
-   ]
-  },
-  {
    "name": "Dalorrian's Stat Tracker",
    "summary": "Your spec's most important stats first, and green, gray or red stats on every piece of gear in your character window.",
    "updated": "2026-11-23",
@@ -266303,24 +266835,6 @@
    ]
   },
   {
-   "name": "DugoFriends",
-   "summary": "A compact look for the WoW: Forever friends list and Looking for Group window: about 3x more per screen. Works with EllesmereUI.",
-   "updated": "2026-11-29",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "dugofriends",
-     "id": 1787231,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 116
-    }
-   ]
-  },
-  {
    "name": "Flight Mini Sudoku",
    "summary": "A compact 6x6 Sudoku addon for World of Warcraft. Solve puzzles while waiting for flight paths and compete with friends and guild members.",
    "updated": "2026-11-07",
@@ -266577,6 +267091,29 @@
       9836813,
       "HabibiAutoMail-1.0.2.zip",
       "Habibi Auto Mail 1.0.2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rogue Assist",
+   "summary": "Rogue Assistant & Utility Addon creating Quality of Life for all Rogue players needs.",
+   "updated": "2026-11-30",
+   "category": "class",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "rogue-assist",
+     "id": 1809581,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 116,
+     "file": [
+      9925631,
+      "RogueAssistForever_v1.57.00.zip",
+      "RogueAssistForever_v1.57.00.zip"
      ]
     }
    ]
@@ -274425,6 +274962,29 @@
    ]
   },
   {
+   "name": "AtlasProf - Forever Recipes",
+   "summary": "Atlasloot inspired Forever profession browser. Up to date mats for recipes + shift click linking capability, better organization of recipes.",
+   "updated": "2026-11-25",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "atlasprof-forever-recipes",
+     "id": 1825753,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-25",
+     "cf_downloads": 107,
+     "file": [
+      9804511,
+      "AtlasProf-v1.2.zip",
+      "AtlasProf-v1.2.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "QuiverCount",
    "summary": "QuiverCount tracks your equipped ammo over your quiver or ammo pouch, featuring color thresholds, custom text placement, and configurable low-ammo alerts.",
    "updated": "2026-11-28",
@@ -275191,6 +275751,29 @@
      ],
      "updated": "2026-12-05",
      "cf_downloads": 106
+    }
+   ]
+  },
+  {
+   "name": "MangUI Voice Pack",
+   "summary": "Optional voice and combat sound pack for MangUI, adding spoken character dialogue and attack sounds.",
+   "updated": "2026-11-27",
+   "category": "ui",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "mangui-voice-pack",
+     "id": 1834198,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 106,
+     "file": [
+      9847917,
+      "MangUIVoicePack-v2.zip",
+      "MangUIVoicePack-v2.zip"
+     ]
     }
    ]
   },
@@ -276480,24 +277063,6 @@
    ]
   },
   {
-   "name": "Forever Profession Companion (Handwerksbegleiter)",
-   "summary": "WoW Forever profession companion with skill guides, material planning and navigation.",
-   "updated": "2026-12-01",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "forever-profession-companion-handwerksbegleiter",
-     "id": 1810952,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
-     "cf_downloads": 104
-    }
-   ]
-  },
-  {
    "name": "EzDemonTrainer",
    "summary": "EzDemonTrainer remembers what each of your demons has learned and tells you which grimoire to buy next.",
    "updated": "2026-11-17",
@@ -277540,6 +278105,29 @@
       9692012,
       "Everhearth-1.7.0-forever.zip",
       "Everhearth 1.7.0 \u2013 Forever"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ReScroll: Scrolls Reminder & ReStock",
+   "summary": "Shows which scroll buffs you are missing in WoW Forever, makes them easy to apply and restocks scrolls from the auction house and the bank.",
+   "updated": "2026-11-27",
+   "category": "pvp",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "rescroll",
+     "id": 1812247,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 103,
+     "file": [
+      9846318,
+      "ReScroll-v1.5.0.zip",
+      "v1.5.0"
      ]
     }
    ]
@@ -283102,24 +283690,6 @@
    ]
   },
   {
-   "name": "DungeonPilot",
-   "summary": "WoW: Forever (1.60.1) dungeon quest navigator \u2014 popup dungeon selector, Purple (!) map pins for dungeon quests & pre-quest chains across all 28 dungeons, Quest Log tracking, and waypoints.",
-   "updated": "2026-12-01",
-   "category": "raids",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "dungeonpilot",
-     "id": 1836552,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
-     "cf_downloads": 98
-    }
-   ]
-  },
-  {
    "name": "Paladin Healer",
    "summary": "Modern party heal frames for Paladins: click-to-heal bars, low health warnings and one-click Purify or Blessing of Freedom for poisons, diseases and roots.",
    "updated": "2026-12-06",
@@ -284463,6 +285033,29 @@
    ]
   },
   {
+   "name": "Rere Guild Pack (Relapsed)",
+   "summary": "Optional cleansing, loot council, guild roll games, and more in one shared settings hub.",
+   "updated": "2026-12-01",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "rere-guild-pack-relapsed",
+     "id": 1788552,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 96,
+     "file": [
+      9942753,
+      "RerePack-2.4.0.zip",
+      "RerePack-2.4.0.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Shan'do",
    "summary": "A voiced night elf spirit guide for quiet moments and immersion enhancement: breathing, rituals, kindness and a word of care.",
    "updated": "2026-11-25",
@@ -284968,6 +285561,29 @@
      ],
      "updated": "2026-12-02",
      "cf_downloads": 96
+    }
+   ]
+  },
+  {
+   "name": "TotalWarcraft",
+   "summary": "Quickly form parties to seek out world PvP or rally your faction to retaliate against enemy attacks in WoW Forever.",
+   "updated": "2026-11-28",
+   "category": "pvp",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "total-warcraft",
+     "id": 1819796,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 96,
+     "file": [
+      9862628,
+      "TotalWarcraft-0.7.13-release.zip",
+      "TotalWarcraft 0.7.13"
+     ]
     }
    ]
   },
@@ -290204,24 +290820,6 @@
    ]
   },
   {
-   "name": "TotalWarcraft",
-   "summary": "Quickly form parties to seek out world PvP or rally your faction to retaliate against enemy attacks in WoW Forever.",
-   "updated": "2026-11-28",
-   "category": "pvp",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "total-warcraft",
-     "id": 1819796,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 91
-    }
-   ]
-  },
-  {
    "name": "ManaFlow - Forever",
    "summary": "Ultra-lightweight Five-Second Rule (5SR) & active mana regeneration visualizer directly on your Mana Bar for WoW Forever \u2014 zero external libraries, 0% idle CPU.",
    "updated": "2026-12-01",
@@ -290899,24 +291497,6 @@
       "PRDTextForever-1.0.1.zip",
       "PRDTextForever-1.0.1.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Orbs | Diablo-inspired Health & Mana/Resource Frames UI",
-   "summary": "Diablo-style health and mana orbs with a live-preview designer, combat effects and one-click potion slots.",
-   "updated": "2026-11-23",
-   "category": "ui",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "orbsui-diablo-inspired-health-mana-resource-hud",
-     "id": 1811198,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-23",
-     "cf_downloads": 90
     }
    ]
   },
@@ -291911,24 +292491,6 @@
    ]
   },
   {
-   "name": "Rere Guild Pack (Relapsed)",
-   "summary": "Optional cleansing, loot council, guild roll games, and more in one shared settings hub.",
-   "updated": "2026-12-01",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "rere-guild-pack-relapsed",
-     "id": 1788552,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
-     "cf_downloads": 89
-    }
-   ]
-  },
-  {
    "name": "Greavs Commands",
    "summary": "My favorite /console commands with slider menu",
    "updated": "2026-12-07",
@@ -292384,6 +292946,30 @@
      ],
      "updated": "2026-12-05",
      "cf_downloads": 89
+    }
+   ]
+  },
+  {
+   "name": "ActionHouse",
+   "summary": "Auction House addon with vim keybindings. Never move your hand off the keyboard",
+   "updated": "2026-11-25",
+   "category": "actionbars",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "actionhouse",
+     "id": 1827802,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-25",
+     "cf_downloads": 89,
+     "file": [
+      9811591,
+      "ActionHouse-0.5.4.zip",
+      "ActionHouse-0.5.4.zip"
+     ],
+     "github": "bookenjoyer67/ActionHouse"
     }
    ]
   },
@@ -295780,6 +296366,29 @@
    ]
   },
   {
+   "name": "ThanksForBuffing",
+   "summary": "One-click, context-sensitive /say thank-yous for helpful buffs\u2014no whispers, emotes or intrusive windows.",
+   "updated": "2026-11-26",
+   "category": "auras",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "thanksforbuffing",
+     "id": 1827053,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-26",
+     "cf_downloads": 86,
+     "file": [
+      9822881,
+      "ThanksForBuffing-1.0.8-Forever.zip",
+      "ThanksForBuffing-1.0.8-Forever.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "AzaathUI",
    "summary": "Full action-RPG interface for WoW Forever: centered HUD, styled nameplates, custom world map, reimagined character sheet, bags and item cards.",
    "updated": "2026-12-05",
@@ -295949,6 +296558,30 @@
       "ChatQuell-0.2.0.zip",
       "ChatQuell 0.2.0"
      ]
+    }
+   ]
+  },
+  {
+   "name": "GuildKarma",
+   "summary": "This addon enables guilds to track guild members participation and helpfulness in their guild. ",
+   "updated": "2026-11-12",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "guildkarma",
+     "id": 1406731,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-12",
+     "cf_downloads": 85,
+     "file": [
+      9568025,
+      "GuildKarma-1.5.0.zip",
+      "1.5.0"
+     ],
+     "github": "GhostVox/GuildKarma"
     }
    ]
   },
@@ -300750,25 +301383,6 @@
    ]
   },
   {
-   "name": "GuildKarma",
-   "summary": "This addon enables guilds to track guild members participation and helpfulness in their guild. ",
-   "updated": "2026-11-12",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "guildkarma",
-     "id": 1406731,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-12",
-     "cf_downloads": 81,
-     "github": "GhostVox/GuildKarma"
-    }
-   ]
-  },
-  {
    "name": "FixedBets",
    "summary": "Guild bets: stake gold into the guild bank, and winners split the pool in proportion to their stakes.",
    "updated": "2026-11-30",
@@ -302666,6 +303280,29 @@
    ]
   },
   {
+   "name": "Sintezza UI",
+   "summary": "Combat text fonts, nameplate debuff colors, raid tools, and extra controls for EllesmereUI and DandersFrames.",
+   "updated": "2026-11-30",
+   "category": "ui",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "sintezza-ui",
+     "id": 1813153,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 80,
+     "file": [
+      9935252,
+      "Sintezza_UI-v1.7.2.zip",
+      "v1.7.2"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Forever QHide",
    "summary": "Hide the Blizzard quest and objective tracker, including visual masking during combat, in WoW Forever.",
    "updated": "2026-11-15",
@@ -304140,6 +304777,29 @@
    ]
   },
   {
+   "name": "TurnInXP",
+   "summary": "Shows how much XP you'd have if you turned in every quest in your log.",
+   "updated": "2026-11-27",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "turninxp",
+     "id": 1799797,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 79,
+     "file": [
+      9853218,
+      "TurnInXP-1.13.1.zip",
+      "TurnInXP-1.13.1"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Galdor Craft Profit",
    "summary": "Shows a gold, silver, or copper coin on each profession recipe when Auctionator reports a positive profit. No Auctionator, profit off, or a loss: nothing is shown.",
    "updated": "2026-12-01",
@@ -304785,6 +305445,29 @@
       9544986,
       "VortexRaidToolForever-0.1.13.zip",
       "VortexRaidToolForever-0.1.13.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NeatBags",
+   "summary": "A simple, unified bag and bank UI for Classic Era, WoW Forever and Retail: live search, one-click stack merging, item levels, bag type colors, buying past one stack at vendors, auto-sell grays and auto-repair. Set up in ",
+   "updated": "2026-11-28",
+   "category": "bags",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "neatbags",
+     "id": 1705564,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 78,
+     "file": [
+      9863046,
+      "NeatBags-v2.0.0.zip",
+      "NeatBags-v2.0.0.zip"
      ]
     }
    ]
@@ -310306,24 +310989,6 @@
    ]
   },
   {
-   "name": "NeatBags",
-   "summary": "A simple, unified bag and bank UI for Classic Era, WoW Forever and Retail: live search, one-click stack merging, item levels, bag type colors, buying past one stack at vendors, auto-sell grays and auto-repair. Set up in ",
-   "updated": "2026-11-28",
-   "category": "bags",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "neatbags",
-     "id": 1705564,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 74
-    }
-   ]
-  },
-  {
    "name": "Xals Roster Roundup",
    "summary": "Everything you need to run your guild in one window: recruit new players, keep notes on every member, link alts, handle applications, and follow a full activity log. Made for Guild Masters and officers.",
    "updated": "2026-11-15",
@@ -310407,6 +311072,30 @@
      ],
      "updated": "2026-12-02",
      "cf_downloads": 74
+    }
+   ]
+  },
+  {
+   "name": "Werkbank",
+   "summary": "Recipe book, shopping list and profession tooltips for WoW Forever, synced with the profession planner on foreverui.de.",
+   "updated": "2026-11-05",
+   "category": "bags",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "werkbank",
+     "id": 1785129,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-05",
+     "cf_downloads": 74,
+     "file": [
+      9453904,
+      "Werkbank-v1.0.0-forever.zip",
+      "v1.0.0-forever"
+     ],
+     "github": "foreverui-dev/werkbank"
     }
    ]
   },
@@ -314735,24 +315424,6 @@
    ]
   },
   {
-   "name": "TurnInXP",
-   "summary": "Shows how much XP you'd have if you turned in every quest in your log.",
-   "updated": "2026-11-27",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "turninxp",
-     "id": 1799797,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-27",
-     "cf_downloads": 71
-    }
-   ]
-  },
-  {
    "name": "Pet Auras",
    "summary": "Ever lost track of whether your pet still has Mend Pet ticking, or missed a debuff sitting on a Warlock's Voidwalker? **Pet Auras** shows your group's pet buffs and debuffs right on the party and raid pet frames.",
    "updated": "2026-11-16",
@@ -316588,24 +317259,6 @@
       "forever"
      ],
      "updated": "2026-12-01",
-     "cf_downloads": 70
-    }
-   ]
-  },
-  {
-   "name": "LibSharedScrollsNetwork",
-   "summary": "One shared list of players a mage can visit with a Scroll of Liminal Passage, across add-ons - A listed player takes any mage who asks. The library answers and sends the invite. The rest of the visit is up to the add-on ",
-   "updated": "2026-11-28",
-   "category": "libraries",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "libsharedscrollsnetwork",
-     "id": 1833898,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
      "cf_downloads": 70
     }
    ]
@@ -318677,25 +319330,6 @@
    ]
   },
   {
-   "name": "Werkbank",
-   "summary": "Recipe book, shopping list and profession tooltips for WoW Forever, synced with the profession planner on foreverui.de.",
-   "updated": "2026-11-05",
-   "category": "bags",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "werkbank",
-     "id": 1785129,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-05",
-     "cf_downloads": 68,
-     "github": "foreverui-dev/werkbank"
-    }
-   ]
-  },
-  {
    "name": "LootRange",
    "summary": "Automatically sets party loot to Free for All when a member is out of range, and back to Group Loot when everyone is nearby. Range is 100yrds",
    "updated": "2026-11-09",
@@ -319114,24 +319748,6 @@
       "forever"
      ],
      "updated": "2026-11-30",
-     "cf_downloads": 68
-    }
-   ]
-  },
-  {
-   "name": "Rogue Assist",
-   "summary": "Rogue Assistant & Utility Addon creating Quality of Life for all Rogue players needs.",
-   "updated": "2026-11-18",
-   "category": "class",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "rogue-assist",
-     "id": 1809581,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-18",
      "cf_downloads": 68
     }
    ]
@@ -319590,6 +320206,29 @@
      ],
      "updated": "2026-12-04",
      "cf_downloads": 68
+    }
+   ]
+  },
+  {
+   "name": "Forever Gear & Quest Atlas",
+   "summary": "Track Tier 0.5 upgrades, pre-raid BiS gear, and class quest chains with labeled map pins in WoW Forever.",
+   "updated": "2026-11-29",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "forever-gear-quest-atlas",
+     "id": 1839363,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 68,
+     "file": [
+      9902229,
+      "ForeverGearQuestAtlas-1.2.2.zip",
+      "ForeverGearQuestAtlas-1.2.2.zip"
+     ]
     }
    ]
   },
@@ -320495,6 +321134,29 @@
       9618412,
       "StancePager-2.1.zip",
       "StancePager-2.1.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RUDA_E_DeathNote",
+   "summary": "A lightweight PvP DeathNote and friendly social distancing tracker with head markers, permanent combat history, and gentle proximity alerts.",
+   "updated": "2026-11-28",
+   "category": "pvp",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "ruda-e-deathnote",
+     "id": 1806980,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 67,
+     "file": [
+      9872237,
+      "RUDA_E_DeathNote-v4.8.0.zip",
+      "RUDA_E_DeathNote-v4.8.0.zip"
      ]
     }
    ]
@@ -330921,6 +331583,29 @@
    ]
   },
   {
+   "name": "StepsCounter",
+   "summary": "A steps/yards counter for WoW Forever",
+   "updated": "2026-11-28",
+   "category": "tooltips",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "stepscounter",
+     "id": 1808481,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 60,
+     "file": [
+      9873643,
+      "StepCounter-1.8.1.zip",
+      "StepCounter-1.8.1.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "NEXOS Error Collector",
    "summary": "Capture, track, review, and share World of Warcraft Lua errors and warnings with an easy-to-use in-game error viewer.",
    "updated": "2026-11-23",
@@ -331400,6 +332085,29 @@
       9821899,
       "HeadcountPvP-v1.2.2.zip",
       "HeadcountPvP v1.2.2.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IcePowerTracker",
+   "summary": "Shows a glowing icon with a countdown when the Ice Power buff (Ice Barrier) is missing or about to expire.",
+   "updated": "2026-11-25",
+   "category": "auras",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "icepowertracker",
+     "id": 1824153,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-25",
+     "cf_downloads": 60,
+     "file": [
+      9804176,
+      "IcePowerTracker.zip",
+      "IcePowerTracker v1.1.zip"
      ]
     }
    ]
@@ -332736,24 +333444,6 @@
    ]
   },
   {
-   "name": "RUDA_E_DeathNote",
-   "summary": "A lightweight PvP DeathNote and friendly social distancing tracker with head markers, permanent combat history, and gentle proximity alerts.",
-   "updated": "2026-11-28",
-   "category": "pvp",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "ruda-e-deathnote",
-     "id": 1806980,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 59
-    }
-   ]
-  },
-  {
    "name": "Ghostmap",
    "summary": "A clean, semi-transparent world map: only the map, no border or quest log. Movable, with a minimap toggle back to the normal map.",
    "updated": "2026-11-15",
@@ -333145,24 +333835,6 @@
       "ForeverStandaloneQuestLog-1.1.1.zip",
       "ForeverStandaloneQuestLog-1.1.1.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "MangUI Voice Pack",
-   "summary": "Optional voice and combat sound pack for MangUI, adding spoken character dialogue and attack sounds.",
-   "updated": "2026-11-27",
-   "category": "ui",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "mangui-voice-pack",
-     "id": 1834198,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-27",
-     "cf_downloads": 59
     }
    ]
   },
@@ -336766,6 +337438,29 @@
       9848061,
       "MagePortals.zip",
       "MagePortals_R_103"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Quest Lore",
+   "summary": "Every WoW Forever quest and their rewards as well as all Chain quests  in one window: where to get it, who gives it, what unlocks it and what it rewards, plus a reward finder with stat filters.",
+   "updated": "2026-11-26",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "quest-lore",
+     "id": 1833246,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-26",
+     "cf_downloads": 57,
+     "file": [
+      9830757,
+      "Questlore-v0.8.0.zip",
+      "Questlore-v0.8.0.zip"
      ]
     }
    ]
@@ -350499,24 +351194,6 @@
    ]
   },
   {
-   "name": "ReScroll: Scrolls Reminder & ReStock",
-   "summary": "Shows which scroll buffs you are missing in WoW Forever, makes them easy to apply and restocks scrolls from the auction house and the bank.",
-   "updated": "2026-11-23",
-   "category": "pvp",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "rescroll",
-     "id": 1812247,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-23",
-     "cf_downloads": 49
-    }
-   ]
-  },
-  {
    "name": "How2Dungeon",
    "summary": "A learning aid for WoW Forever dungeons: short boss tips for your role (tank, healer or DPS), plus a pre-pull checklist. Vibecoded.",
    "updated": "2026-11-18",
@@ -351005,24 +351682,6 @@
       "forever"
      ],
      "updated": "2026-12-01",
-     "cf_downloads": 49
-    }
-   ]
-  },
-  {
-   "name": "IcePowerTracker",
-   "summary": "Shows a glowing icon with a countdown when the Ice Power buff (Ice Barrier) is missing or about to expire.",
-   "updated": "2026-11-25",
-   "category": "auras",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "icepowertracker",
-     "id": 1824153,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-25",
      "cf_downloads": 49
     }
    ]
@@ -359631,6 +360290,29 @@
    ]
   },
   {
+   "name": "Campfire Library: Classics",
+   "summary": "24 great novels and plays for Campfire Library",
+   "updated": "2026-11-30",
+   "category": "libraries",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "campfire-library-classics",
+     "id": 1824352,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 45,
+     "file": [
+      9935874,
+      "CampfireLibrary-classics.zip",
+      "Campfire Library: Classics 1.0.1"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Gamepad Controller Swap",
    "summary": "Automatically switch your addons when you toggle the Gamepad UI in WoW: Forever.",
    "updated": "2026-11-27",
@@ -359926,6 +360608,29 @@
      ],
      "updated": "2026-12-02",
      "cf_downloads": 45
+    }
+   ]
+  },
+  {
+   "name": "OnlyHideRedErrorText",
+   "summary": "Hides the red error text.",
+   "updated": "2026-11-27",
+   "category": "qol",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "onlyhiderederrortext",
+     "id": 1834047,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 45,
+     "file": [
+      9839256,
+      "OnlyHideRedErrorText.zip",
+      "OnlyHideRedErrorText.zip"
+     ]
     }
    ]
   },
@@ -365158,6 +365863,30 @@
    ]
   },
   {
+   "name": "WoW Pong",
+   "summary": "Pong, as a WoW addon. Play against bots or friends. Perfect while sitting at campfires.",
+   "updated": "2026-09-29",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "wow-pong",
+     "id": 1718303,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-09-29",
+     "cf_downloads": 42,
+     "file": [
+      9013128,
+      "WoWPong-v1.0.1-forever.zip",
+      "v1.0.1-forever"
+     ],
+     "github": "swirllyman/Wow-Pong"
+    }
+   ]
+  },
+  {
    "name": "Fight Club, Forever",
    "summary": "Automatic same-level 1v1 duel matchmaking for WoW Forever, featuring seasonal Elo ratings and community leaderboards.",
    "updated": "2026-10-05",
@@ -367223,6 +367952,29 @@
      ],
      "updated": "2026-12-05",
      "cf_downloads": 42
+    }
+   ]
+  },
+  {
+   "name": "Lean BGTargets",
+   "summary": "Minimalist addon for targeting enemies in Battlegrounds",
+   "updated": "2026-12-01",
+   "category": "pvp",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "lean-bgtargets",
+     "id": 1843703,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 42,
+     "file": [
+      9943570,
+      "LeanBGTargets-v1.0.zip",
+      "LeanBGTargets-v1.0"
+     ]
     }
    ]
   },
@@ -370930,24 +371682,6 @@
    ]
   },
   {
-   "name": "StepsCounter",
-   "summary": "A steps/yards counter for WoW Forever",
-   "updated": "2026-11-26",
-   "category": "tooltips",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "stepscounter",
-     "id": 1808481,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-26",
-     "cf_downloads": 40
-    }
-   ]
-  },
-  {
    "name": "CrateFill",
    "summary": "Shows the cheapest bundle to fill a Waylaid Crate with, using Auctionator prices",
    "updated": "2026-11-15",
@@ -372272,25 +373006,6 @@
       "1.4.7.zip",
       "weaponrack-1.4.7.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "WoW Pong",
-   "summary": "Pong, as a WoW addon. Play against bots or friends. Perfect while sitting at campfires.",
-   "updated": "2026-09-29",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "wow-pong",
-     "id": 1718303,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-09-29",
-     "cf_downloads": 39,
-     "github": "swirllyman/Wow-Pong"
     }
    ]
   },
@@ -376300,24 +377015,6 @@
    ]
   },
   {
-   "name": "Campfire Library: Classics",
-   "summary": "24 great novels and plays for Campfire Library",
-   "updated": "2026-11-30",
-   "category": "libraries",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "campfire-library-classics",
-     "id": 1824352,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 38
-    }
-   ]
-  },
-  {
    "name": "Classic Guild Frame Forever",
    "summary": "Brings back the classic TBC-style guild panel to WoW Forever: roster, guild status view, member details, notes and MOTD.",
    "updated": "2026-11-23",
@@ -379188,6 +379885,29 @@
    ]
   },
   {
+   "name": "WhoBuffed? ( Forever )",
+   "summary": "See who buffed you by adding a \"Cast by: Name\" line to the tooltip of your buffs",
+   "updated": "2026-12-01",
+   "category": "auras",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "whobuffed-forever",
+     "id": 1844302,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 37,
+     "file": [
+      9945990,
+      "WhoBuffed.zip",
+      "WhoBuffed.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Handwerker der Zukunft",
    "summary": "This addon is designed to provide a better overview of the Trade Commission in WoW Forever, making it easier to see which materials are required for each recipe.",
    "updated": "2026-11-30",
@@ -380664,24 +381384,6 @@
    ]
   },
   {
-   "name": "Sintezza UI",
-   "summary": "Combat alerts, combat font replacement, nameplate debuff colors, and addon fixes for WoW Forever.",
-   "updated": "2026-11-24",
-   "category": "ui",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "sintezza-ui",
-     "id": 1813153,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-24",
-     "cf_downloads": 36
-    }
-   ]
-  },
-  {
    "name": "EzNotebook",
    "summary": "EzNotebook is a notebook inside the game: notes and todo lists in folders, with real quest, item and dungeon links. Tasks with a link tick themselves while you play.",
    "updated": "2026-11-18",
@@ -382081,25 +382783,6 @@
       "ForeverShops-v0.7.2-test.zip",
       "ForeverShops-v0.7.2-test.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "sesh",
-   "summary": "Tracks gold per hour, XP per hour and more for every play session and every level.",
-   "updated": "2026-10-11",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "sesh",
-     "id": 1732631,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-10-11",
-     "cf_downloads": 35,
-     "github": "missilebarrage/sesh"
     }
    ]
   },
@@ -384001,24 +384684,6 @@
       "forever"
      ],
      "updated": "2026-11-30",
-     "cf_downloads": 35
-    }
-   ]
-  },
-  {
-   "name": "Forever Gear & Quest Atlas",
-   "summary": "Track Tier 0.5 upgrades, pre-raid BiS gear, and class quest chains with labeled map pins in WoW Forever.",
-   "updated": "2026-11-29",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "forever-gear-quest-atlas",
-     "id": 1839363,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
      "cf_downloads": 35
     }
    ]
@@ -391960,24 +392625,6 @@
    ]
   },
   {
-   "name": "ThanksForBuffing",
-   "summary": "One-click, context-sensitive /say thank-yous for helpful buffs\u2014no whispers, emotes or intrusive windows.",
-   "updated": "2026-11-26",
-   "category": "auras",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "thanksforbuffing",
-     "id": 1827053,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-26",
-     "cf_downloads": 32
-    }
-   ]
-  },
-  {
    "name": "Profession Tracker Forever",
    "summary": "Compact profession tracking for WoW: Forever, with skill bars, gathering estimates, recipe guides, and optional Auctionator pricing.",
    "updated": "2026-11-23",
@@ -396672,6 +397319,29 @@
       9693766,
       "Chatterbane-WoW-Forever-v1.0.4.zip",
       "Chatterbane-WoW-Forever-v1.0.4.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ZInvite",
+   "summary": "One click whispers a group leader your role, level and class so you get invited faster.",
+   "updated": "2026-11-30",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "zinvite",
+     "id": 1810703,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 30,
+     "file": [
+      9935171,
+      "ZInvite-1.2.2-forever.1.zip",
+      "ZInvite-1.2.2-forever.1"
      ]
     }
    ]
@@ -402330,24 +403000,6 @@
    ]
   },
   {
-   "name": "ZInvite",
-   "summary": "One click whispers a group leader your role, level and class so you get invited faster.",
-   "updated": "2026-11-30",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "zinvite",
-     "id": 1810703,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 28
-    }
-   ]
-  },
-  {
    "name": "SideNote",
    "summary": "Your own notebook for every character: notes with links, a gold calculator, a recipe hunter, reminders and a diary.",
    "updated": "2026-11-16",
@@ -403169,6 +403821,29 @@
      ],
      "updated": "2026-12-01",
      "cf_downloads": 28
+    }
+   ]
+  },
+  {
+   "name": "UNHINGED: Pocket Arcade",
+   "summary": "A standalone single-player arena fighter for WoW Forever, with 24 fighters, arcade towers, and shadow bosses.",
+   "updated": "2026-11-27",
+   "category": "pvp",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "unhinged-pocket-arcade",
+     "id": 1833396,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 28,
+     "file": [
+      9845166,
+      "UnhingedPocketArcade-0.5.2.zip",
+      "Pocket Arcade 0.5.2 \u2014 WoW Forever"
+     ]
     }
    ]
   },
@@ -406493,6 +407168,29 @@
    ]
   },
   {
+   "name": "Foxy Numerical Health Text Forever",
+   "summary": "Shows health and resources as real numbers instead of percent on your unit frames. For WoW Forever, secret-value safe.",
+   "updated": "2026-11-28",
+   "category": "unitframes",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "numerical-health-text-forever",
+     "id": 1837980,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 27,
+     "file": [
+      9874303,
+      "NumericalHealthTextForever-1.1.0.zip",
+      "Foxy Numerical Health Text Forever"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Tavern Tales: Dwarf Voice (Her)",
    "summary": "The recorded voice of a female dwarf hero for Tavern Tales: her own voice and her own words, about 20 hours of acted lines. Requires Tavern Tales.",
    "updated": "2026-11-30",
@@ -409288,25 +409986,6 @@
    ]
   },
   {
-   "name": "ActionHouse",
-   "summary": "Auction House addon with vim keybindings. Never move your hand off the keyboard",
-   "updated": "2026-11-25",
-   "category": "actionbars",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "actionhouse",
-     "id": 1827802,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-25",
-     "cf_downloads": 26,
-     "github": "bookenjoyer67/ActionHouse"
-    }
-   ]
-  },
-  {
    "name": "Reaper's Log",
    "summary": "Reaper's Log ist deine Kill-on-Sight-Liste f\u00fcr PvP-Server in WoW Forever.",
    "updated": "2026-11-24",
@@ -409320,24 +409999,6 @@
       "forever"
      ],
      "updated": "2026-11-24",
-     "cf_downloads": 26
-    }
-   ]
-  },
-  {
-   "name": "AtlasProf - Forever Recipes",
-   "summary": "Atlasloot inspired Forever profession browser. Up to date mats for recipes + shift click linking capability, better organization of recipes.",
-   "updated": "2026-11-25",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "atlasprof-forever-recipes",
-     "id": 1825753,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-25",
      "cf_downloads": 26
     }
    ]
@@ -409384,6 +410045,29 @@
       9879112,
       "Groupie-0.2.1.zip",
       "Groupie-0.2.1.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PoisonKit",
+   "summary": "Track Rogue poisons on equipped and bagged weapons through swaps, reapply from the HUD, and restock reagents in WoW Forever.",
+   "updated": "2026-11-27",
+   "category": "auras",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "poisonkit",
+     "id": 1829296,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 26,
+     "file": [
+      9853897,
+      "PoisonKit-1.12.11.zip",
+      "PoisonKit-1.12.11.zip"
      ]
     }
    ]
@@ -412520,6 +413204,29 @@
    ]
   },
   {
+   "name": "PullMark \u2022 Pullzeichen",
+   "summary": "Preview skull, cross and other target markers as you approach dungeon enemies, then confirm each group mark with a mouseover key before the pull.",
+   "updated": "2026-11-27",
+   "category": "raids",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "pullzeichen",
+     "id": 1832846,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 25,
+     "file": [
+      9845928,
+      "PullMark-1.3.1-Forever.zip",
+      "PullMark \u2022 Pullzeichen 1.3.1 \u2022 Forever"
+     ]
+    }
+   ]
+  },
+  {
    "name": "CopyPasteCoaching",
    "summary": "Copy your progress into any AI chat and get one clear goal back in your quest tracker. Guidance only.",
    "updated": "2026-11-26",
@@ -412649,6 +413356,29 @@
      ],
      "updated": "2026-11-27",
      "cf_downloads": 25
+    }
+   ]
+  },
+  {
+   "name": "Big Buddy",
+   "summary": "Quest XP on your XP bar plus a bundle of helpers: quest automation, spell rank updates, group finder whispers, a tidy minimap, graphics and sound tweaks, flight times and fast loot.",
+   "updated": "2026-11-28",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "big-buddy",
+     "id": 1835730,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 25,
+     "file": [
+      9870592,
+      "BigBuddy-1.2.1.zip",
+      "Big Buddy 1.2.1 "
+     ]
     }
    ]
   },
@@ -415827,7 +416557,12 @@
       "forever"
      ],
      "updated": "2026-12-01",
-     "cf_downloads": 24
+     "cf_downloads": 24,
+     "file": [
+      9954063,
+      "StrikeGold-0.8.1.zip",
+      "Strike Gold 0.8.1"
+     ]
     }
    ]
   },
@@ -418088,6 +418823,29 @@
    ]
   },
   {
+   "name": "megaxiekun_guild",
+   "summary": "Guild PvP lists, shared player ratings, and encounter alerts for World of Warcraft Forever.",
+   "updated": "2026-12-01",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "megaxiekun-guild",
+     "id": 1814052,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 23,
+     "file": [
+      9943669,
+      "MegaXieKun-0.8.1.zip",
+      "MegaXieKun 0.8.1"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Nemesis Notes",
    "summary": "Remembers the players who killed you in world PvP and marks them when you meet again, ranked by how often they killed you.",
    "updated": "2026-11-20",
@@ -418723,6 +419481,29 @@
       10081511,
       "PetForeverWithMe-1.1.0.zip",
       "1.1.0"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Forever BossTips",
+   "summary": "One-click boss strats, routes and quest reminders for your party in every WoW Forever dungeon.",
+   "updated": "2026-11-28",
+   "category": "raids",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "forever-bosstips",
+     "id": 1829381,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 23,
+     "file": [
+      9877851,
+      "BossTips-1.2.0.zip",
+      "BossTips-1.2.0.zip"
      ]
     }
    ]
@@ -421810,24 +422591,6 @@
    ]
   },
   {
-   "name": "PullMark \u2022 Pullzeichen",
-   "summary": "Preview skull, cross and other target markers as you approach dungeon enemies, then confirm each group mark with a mouseover key before the pull.",
-   "updated": "2026-11-27",
-   "category": "raids",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "pullzeichen",
-     "id": 1832846,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-27",
-     "cf_downloads": 22
-    }
-   ]
-  },
-  {
    "name": "Nickname Forever",
    "summary": "Give any player a nickname. Right-click them, choose **Set Nickname...**, and from then on the nickname shows wherever their name normally would: nameplates, chat, unit frames, tooltips, damage meters and the guild roste",
    "updated": "2026-11-27",
@@ -421837,24 +422600,6 @@
      "type": "curseforge",
      "slug": "nickname-forever",
      "id": 1833014,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-27",
-     "cf_downloads": 22
-    }
-   ]
-  },
-  {
-   "name": "UNHINGED: Pocket Arcade",
-   "summary": "A standalone single-player arena fighter for WoW Forever, with 24 fighters, arcade towers, and shadow bosses.",
-   "updated": "2026-11-27",
-   "category": "pvp",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "unhinged-pocket-arcade",
-     "id": 1833396,
      "flavors": [
       "forever"
      ],
@@ -421900,24 +422645,6 @@
       "forever"
      ],
      "updated": "2026-11-27",
-     "cf_downloads": 22
-    }
-   ]
-  },
-  {
-   "name": "Big Buddy",
-   "summary": "Quest XP on your XP bar plus a bundle of helpers: quest automation, spell rank updates, group finder whispers, a tidy minimap, graphics and sound tweaks, flight times and fast loot.",
-   "updated": "2026-11-28",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "big-buddy",
-     "id": 1835730,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
      "cf_downloads": 22
     }
    ]
@@ -424734,6 +425461,30 @@
       "BagBroker-0.4.0.zip",
       "BagBroker 0.4.0"
      ]
+    }
+   ]
+  },
+  {
+   "name": "NoiseOnEvent",
+   "summary": "Plays your own sound files on game events: pick a sound per event from a dropdown. Where the game has its own sound for an event, yours replaces it, or you switch it off.",
+   "updated": "2026-11-27",
+   "category": "qol",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "noiseonevent",
+     "id": 1827447,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 21,
+     "file": [
+      9846058,
+      "NoiseOnEvent-v0.2.1.zip",
+      "NoiseOnEvent-v0.2.1"
+     ],
+     "github": "tf4482/NoiseOnEvent"
     }
    ]
   },
@@ -432324,24 +433075,6 @@
    ]
   },
   {
-   "name": "Azerim - Compass",
-   "summary": "A customizable Skyrim-inspired compass HUD for World of Warcraft: Forever, featuring immersive quest tracking, landmarks, and animated navigation effects.",
-   "updated": "2026-11-27",
-   "category": "maps",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "azerim-compass",
-     "id": 1832597,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-27",
-     "cf_downloads": 19
-    }
-   ]
-  },
-  {
    "name": "Snufkin's Buff Reminder",
    "summary": "Keep track of missing food, rested and custom buffs with a movable reminder.",
    "updated": "2026-11-27",
@@ -435287,6 +436020,29 @@
    ]
   },
   {
+   "name": "PocketWorth",
+   "summary": "Lightweight companion addon for Auctionator that quickly shows the vendor and AH total sell value of your bags.",
+   "updated": "2026-11-26",
+   "category": "bags",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "pocketworth",
+     "id": 1833647,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-26",
+     "cf_downloads": 18,
+     "file": [
+      9834964,
+      "Pocketworth-v1.2-16001.zip",
+      "Pocketworth-v1.2-16001.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Legenden Purge",
    "summary": "Helps to remove inactive players from your guild.",
    "updated": "2026-12-01",
@@ -435406,6 +436162,29 @@
      ],
      "updated": "2026-12-01",
      "cf_downloads": 18
+    }
+   ]
+  },
+  {
+   "name": "GuildLink",
+   "summary": "Find the ideal guild easily, or find ideal guild members quickly. In-game guild recruiting and matching for WoW Forever.",
+   "updated": "2026-11-29",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "guildlink",
+     "id": 1835431,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 18,
+     "file": [
+      9882260,
+      "GuildLink-0.2.2.zip",
+      "GuildLink-0.2.2.zip"
+     ]
     }
    ]
   },
@@ -438443,24 +439222,6 @@
       "PoisonWatch-2.zip",
       "PoisonWatch (v1.2.0).zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Forever BossTips",
-   "summary": "One-click boss strats, routes and quest reminders for your party in every WoW Forever dungeon.",
-   "updated": "2026-11-28",
-   "category": "raids",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "forever-bosstips",
-     "id": 1829381,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 17
     }
    ]
   },
@@ -442878,6 +443639,29 @@
    ]
   },
   {
+   "name": "Player Language",
+   "summary": "Instantly know which language nearby players speak in World of Warcraft !",
+   "updated": "2026-11-27",
+   "category": "unitframes",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "player-language",
+     "id": 1835130,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 16,
+     "file": [
+      9849686,
+      "PlayerLanguage.zip",
+      "Player Language v2.4.1"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Threatening",
    "summary": "Track group and raid threat with a customizable meter, recent-fight history, and clear nameplate indicators.",
    "updated": "2026-12-02",
@@ -445991,7 +446775,12 @@
       "forever"
      ],
      "updated": "2026-11-25",
-     "cf_downloads": 15
+     "cf_downloads": 15,
+     "file": [
+      9804782,
+      "Loupe.zip",
+      "Loupe.zip"
+     ]
     }
    ]
   },
@@ -446559,24 +447348,6 @@
    ]
   },
   {
-   "name": "GuildLink",
-   "summary": "Find the ideal guild easily, or find ideal guild members quickly. In-game guild recruiting and matching for WoW Forever.",
-   "updated": "2026-11-29",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "guildlink",
-     "id": 1835431,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 15
-    }
-   ]
-  },
-  {
    "name": "Horde Funeral Services",
    "summary": "Guild funeral notices, member counts, and recruitment requests for Horde Funeral Services.",
    "updated": "2026-12-03",
@@ -446771,6 +447542,29 @@
      ],
      "updated": "2026-11-30",
      "cf_downloads": 15
+    }
+   ]
+  },
+  {
+   "name": "StBu  CraftBook AH Prices | Forever",
+   "summary": "Lightweight, account-wide Auction House price database with a Blizzard-compliant 15-minute full-scan button for STBU CraftBook and STBU CraftBook Guides.",
+   "updated": "2026-12-01",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "stbu-craftbook-ah-prices",
+     "id": 1842253,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 15,
+     "file": [
+      9943242,
+      "STBU_CraftBook_AHPrices-1.0.00.zip",
+      "STBU_CraftBook_AHPrices-1.0.00.zip"
+     ]
     }
    ]
   },
@@ -450512,24 +451306,6 @@
    ]
   },
   {
-   "name": "OnlyHideRedErrorText",
-   "summary": "Hides the red error text.",
-   "updated": "2026-11-27",
-   "category": "qol",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "onlyhiderederrortext",
-     "id": 1834047,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-27",
-     "cf_downloads": 14
-    }
-   ]
-  },
-  {
    "name": "ActionWheel - Customizable Radial Menu",
    "summary": "Press one key to open a wheel of spells, items, macros, emotes, markers, professions, mounts, toys, and more. Fine-tune how your wheels look and work, and switch between them with ease.",
    "updated": "2026-11-30",
@@ -450906,6 +451682,29 @@
      ],
      "updated": "2026-12-02",
      "cf_downloads": 14
+    }
+   ]
+  },
+  {
+   "name": "AltScope: Alts You Can Trade With",
+   "summary": "AltScope: Alts You Can Trade With",
+   "updated": "2026-12-01",
+   "category": "bags",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "altscope-alts-you-can-trade-with",
+     "id": 1840703,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 14,
+     "file": [
+      9950202,
+      "AltScope-0.1.1.zip",
+      "AltScope 0.1.1 (Beta)"
+     ]
     }
    ]
   },
@@ -454675,6 +455474,29 @@
    ]
   },
   {
+   "name": "Forever - Ident Quest Arrow",
+   "summary": "3D compass-style arrow pointing to your tracked quest, plus a color-selectable pin on the world map. Draggable, with English and Hungarian UI.",
+   "updated": "2026-11-28",
+   "category": "quests",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "forever-ident-quest-arrow",
+     "id": 1836430,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 13,
+     "file": [
+      9859808,
+      "IdentQuestArrow-v1.0.0.zip",
+      "IdentQuestArrow-v1.0.0.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "project-1836519",
    "summary": "Story-first leveling for WoW: Forever. Pick what you care about; Delphi plans the quests and points the way.",
    "updated": "2026-11-28",
@@ -455133,6 +455955,29 @@
    ]
   },
   {
+   "name": "WTSPortal",
+   "summary": "WTSPortal is a lightweight World of Warcraft Forever addon for mages to quickly advertise portal services. Choose your destination, set your price, select General or Trade chat, and prepare your WTS message with just a f",
+   "updated": "2026-11-30",
+   "category": "roleplay",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "wtsportal",
+     "id": 1840453,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 13,
+     "file": [
+      9932597,
+      "WTSPortal-v1.0.zip",
+      "WTSPortal-v1.0.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Profession Ledger Companion",
    "summary": "Track profession earnings, analyze Auction House prices, discover profitable items, and estimate the market value of your inventory.",
    "updated": "2026-12-01",
@@ -455165,6 +456010,29 @@
      ],
      "updated": "2026-11-29",
      "cf_downloads": 13
+    }
+   ]
+  },
+  {
+   "name": "Pawn AH Scout",
+   "summary": "By Kylan for ClanStop. Scans a whole Auction House category and lists only the gear that's an upgrade for you, scored with your Pawn scale. Spec and level filled in for you, coin prices, compare at a glance. Needs Pawn.",
+   "updated": "2026-11-30",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "pawn-ah-scout",
+     "id": 1841553,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 13,
+     "file": [
+      9925821,
+      "PawnAHScout-0.2.0.zip",
+      "PawnAHScout-0.2.0.zip"
+     ]
     }
    ]
   },
@@ -458570,24 +459438,6 @@
    ]
   },
   {
-   "name": "PoisonKit",
-   "summary": "Track Rogue poisons on equipped and bagged weapons through swaps, reapply from the HUD, and restock reagents in WoW Forever.",
-   "updated": "2026-11-25",
-   "category": "auras",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "poisonkit",
-     "id": 1829296,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-25",
-     "cf_downloads": 12
-    }
-   ]
-  },
-  {
    "name": "XP Forge",
    "summary": "Ranks WoW Forever dungeons by real XP/hr or gold/hr and routes you there by flight path.",
    "updated": "2026-12-07",
@@ -459004,24 +459854,6 @@
    ]
   },
   {
-   "name": "Quest Lore",
-   "summary": "Every WoW Forever quest and their rewards as well as all Chain quests  in one window: where to get it, who gives it, what unlocks it and what it rewards, plus a reward finder with stat filters.",
-   "updated": "2026-11-26",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "quest-lore",
-     "id": 1833246,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-26",
-     "cf_downloads": 12
-    }
-   ]
-  },
-  {
    "name": "Quest Navigator",
    "summary": "Follow custom quest queues with step-by-step guides and a separate target panel in WoW Forever.",
    "updated": "2026-11-26",
@@ -459150,6 +459982,29 @@
       9878052,
       "VrashPartyBags.zip",
       "VrashPartyBags.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sell First",
+   "summary": "Your auctions sell first: priced just under the cheapest live listing, right inside Blizzard's own Auction House.",
+   "updated": "2026-11-27",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "sell-first",
+     "id": 1835831,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 12,
+     "file": [
+      9855321,
+      "BetterAuctionPrice.zip",
+      "BetterAuctionPrice 1.6.0"
      ]
     }
    ]
@@ -462605,6 +463460,29 @@
       9892979,
       "OlympusBlock.zip",
       "OlympusBlock.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Forever LFG Whisper",
+   "summary": "Whisper group leaders with a customizable message that includes your class and role.",
+   "updated": "2026-11-30",
+   "category": "chat",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "forever-lfg-whisper",
+     "id": 1838864,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-30",
+     "cf_downloads": 11,
+     "file": [
+      9922144,
+      "ForeverLFGWhisper-v1.1.1.zip",
+      "ForeverLFGWhisper-v1.1.1.zip"
      ]
     }
    ]
@@ -466524,6 +467402,29 @@
    ]
   },
   {
+   "name": "RoleBoard",
+   "summary": "Clearly see what players are available for groups organized by role.",
+   "updated": "2026-11-26",
+   "category": "qol",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "roleboard",
+     "id": 1832447,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-26",
+     "cf_downloads": 10,
+     "file": [
+      9825031,
+      "RoleBoard.zip",
+      "RoleBoard.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Kotoba",
    "summary": "Learn Japanese while you play: a Travel path with real dialogues, the full JLPT N5 vocabulary, kana and kanji, spaced repetition. French only for now, English coming.",
    "updated": "2026-11-26",
@@ -467107,6 +468008,29 @@
    ]
   },
   {
+   "name": "Player Ratings",
+   "summary": "Player ratings for group members with a dual rating system for social and skill ratings, also had a built in KOS list for enemies that lets you mark them good or evil players",
+   "updated": "2026-12-01",
+   "category": "pvp",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "player-ratings",
+     "id": 1842752,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 10,
+     "file": [
+      9944089,
+      "PlayerRatings-0.15.1.zip",
+      "PlayerRatings-0.15.1.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "BagSlots (Free Bag Slots Infoframe)",
    "summary": "Displays free slots in regular, reagent, ammo, and keyring bags in a tiny frame. Movable with customizable layout and appearance. Also comes with a history window.",
    "updated": "2026-11-30",
@@ -467252,24 +468176,6 @@
      "type": "curseforge",
      "slug": "quill",
      "id": 1840237,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 10
-    }
-   ]
-  },
-  {
-   "name": "WTSPortal",
-   "summary": "WTSPortal is a lightweight World of Warcraft Forever addon for mages to quickly advertise portal services. Choose your destination, set your price, select General or Trade chat, and prepare your WTS message with just a f",
-   "updated": "2026-11-30",
-   "category": "roleplay",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "wtsportal",
-     "id": 1840453,
      "flavors": [
       "forever"
      ],
@@ -470555,6 +471461,29 @@
    ]
   },
   {
+   "name": "FoodSnitch",
+   "summary": "FoodSnitch \u2014 Cooking & Alt Recipe Tracker",
+   "updated": "2026-11-28",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "foodsnitch",
+     "id": 1837830,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 9,
+     "file": [
+      9873143,
+      "FoodSnitch-1.0.zip",
+      "FoodSnitch 1.0.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Pala Timer Lumiere",
    "summary": "Movable timer for the Paladin's Seal of Light: white 30\u201320s, yellow 19\u201310s, red 9\u20131s. Works in combat. Built for WoW Forever.",
    "updated": "2026-12-01",
@@ -470742,6 +471671,29 @@
      ],
      "updated": "2026-11-27",
      "cf_downloads": 9
+    }
+   ]
+  },
+  {
+   "name": "Allied Guilds Nameplates",
+   "summary": "Add the Alliance or Horde crest to the nameplates of allied guilds.",
+   "updated": "2026-11-28",
+   "category": "nameplates",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "alliedguildsnameplates",
+     "id": 1828914,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 9,
+     "file": [
+      9868014,
+      "AlliedGuildsNameplates.zip",
+      "AlliedGuildsNameplates.zip"
+     ]
     }
    ]
   },
@@ -470980,24 +471932,6 @@
    ]
   },
   {
-   "name": "WhoBuffed? ( Forever )",
-   "summary": "See who buffed you by adding a \"Cast by: Name\" line to the tooltip of your buffs",
-   "updated": "2026-12-01",
-   "category": "auras",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "whobuffed-forever",
-     "id": 1844302,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
-     "cf_downloads": 9
-    }
-   ]
-  },
-  {
    "name": "Inked Name Plates",
    "summary": "Hand-painted, ink-styled nameplates with torn or clean bars, aura frames, cast bars, quest progress, painted raid markers and an elite skull. Nearly everything can be moved, resized and recoloured.",
    "updated": "2026-12-01",
@@ -471106,24 +472040,6 @@
       "forever"
      ],
      "updated": "2026-11-29",
-     "cf_downloads": 9
-    }
-   ]
-  },
-  {
-   "name": "AltScope: Alts You Can Trade With",
-   "summary": "AltScope: Alts You Can Trade With",
-   "updated": "2026-12-01",
-   "category": "bags",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "altscope-alts-you-can-trade-with",
-     "id": 1840703,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
      "cf_downloads": 9
     }
    ]
@@ -474069,6 +474985,29 @@
    ]
   },
   {
+   "name": "barLE",
+   "summary": "Customizable button bar for minimap icons, spells, items and macros with hover expansion, drag-and-drop and optional confirmation dialogs",
+   "updated": "2026-11-27",
+   "category": "actionbars",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "barle",
+     "id": 1828848,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-27",
+     "cf_downloads": 8,
+     "file": [
+      9854424,
+      "barLE_0.7.45.zip",
+      "barLE_0.7.45.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "HUD Hush",
    "summary": "Fade the HUD you choose between fights. Restore it in combat, peek on demand, and let whispers or other selected messages reveal chat.",
    "updated": "2026-11-27",
@@ -474878,24 +475817,6 @@
    ]
   },
   {
-   "name": "Forever LFG Whisper",
-   "summary": "Whisper group leaders with a customizable message that includes your class and role.",
-   "updated": "2026-11-30",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "forever-lfg-whisper",
-     "id": 1838864,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 8
-    }
-   ]
-  },
-  {
    "name": "QuestSyncForever",
    "summary": "To do quest list that sync's between party members",
    "updated": "2026-12-04",
@@ -475150,6 +476071,29 @@
      ],
      "updated": "2026-12-01",
      "cf_downloads": 8
+    }
+   ]
+  },
+  {
+   "name": "NodeBook",
+   "summary": "Records your ore, herb, and fishing spots on the world map and minimap in WoW Forever.",
+   "updated": "2026-12-01",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "nodebook",
+     "id": 1844053,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-12-01",
+     "cf_downloads": 8,
+     "file": [
+      9944265,
+      "NodeBook-0.3.10.zip",
+      "NodeBook 0.3.10"
+     ]
     }
    ]
   },
@@ -479091,24 +480035,6 @@
    ]
   },
   {
-   "name": "Sell First",
-   "summary": "Your auctions sell first: priced just under the cheapest live listing, right inside Blizzard's own Auction House.",
-   "updated": "2026-11-27",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "sell-first",
-     "id": 1835831,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-27",
-     "cf_downloads": 7
-    }
-   ]
-  },
-  {
    "name": "Puzzles & Peons",
    "summary": "An orb-matching puzzle RPG inside WoW, in the style of Puzzle & Dragons: collect Warcraft creatures, build a team and fight through miniature dungeons.",
    "updated": "2026-11-28",
@@ -479264,24 +480190,6 @@
       "EchoesOfRoleplay-0.8.0.zip",
       "EchoesOfRoleplay-0.8.0.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Numerical Health Text Forever",
-   "summary": "Shows health and resources as real numbers instead of percent on your unit frames. For WoW Forever, secret-value safe.",
-   "updated": "2026-11-28",
-   "category": "unitframes",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "numerical-health-text-forever",
-     "id": 1837980,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 7
     }
    ]
   },
@@ -479540,24 +480448,6 @@
    ]
   },
   {
-   "name": "Player Ratings",
-   "summary": "Player ratings for group members with a dual rating system for social and skill ratings, also had a built in KOS list for enemies that lets you mark them good or evil players",
-   "updated": "2026-12-01",
-   "category": "pvp",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "player-ratings",
-     "id": 1842752,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
-     "cf_downloads": 7
-    }
-   ]
-  },
-  {
    "name": "Novidar-XP-REP-Bars",
    "summary": "Replaces your default Blizzard XP and Reputation bars with an orb that fills with water to show your current progress.",
    "updated": "2026-12-01",
@@ -479625,24 +480515,6 @@
       "forever"
      ],
      "updated": "2026-11-30",
-     "cf_downloads": 7
-    }
-   ]
-  },
-  {
-   "name": "Lean BGTargets",
-   "summary": "Minimalist addon for targeting enemies in Battlegrounds",
-   "updated": "2026-12-01",
-   "category": "pvp",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "lean-bgtargets",
-     "id": 1843703,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
      "cf_downloads": 7
     }
    ]
@@ -482178,24 +483050,6 @@
    ]
   },
   {
-   "name": "megaxiekun_guild",
-   "summary": "Guild PvP lists, shared player ratings, and encounter alerts for World of Warcraft Forever.",
-   "updated": "2026-11-25",
-   "category": "chat",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "megaxiekun-guild",
-     "id": 1814052,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-25",
-     "cf_downloads": 6
-    }
-   ]
-  },
-  {
    "name": "Settlers of Azeroth",
    "summary": "Settle a new land inside WoW: Forever! A hex-board game of gathering, trading and building for 2-4 players. Play with friends anywhere, no group needed, or against Easy, Medium or Hard AI. Animated dice, WoW icons and so",
    "updated": "2026-11-18",
@@ -483291,24 +484145,6 @@
    ]
   },
   {
-   "name": "RoleBoard",
-   "summary": "Clearly see what players are available for groups organized by role.",
-   "updated": "2026-11-26",
-   "category": "qol",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "roleboard",
-     "id": 1832447,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-26",
-     "cf_downloads": 6
-    }
-   ]
-  },
-  {
    "name": "GuildSpark 2.0",
    "summary": "Guildspark brings guild chat to life with classic WoW lore, trivia and fun conversation starters. Customisable automated prompts encourage guild members to interact, share knowledge and make every adventure in Azeroth a ",
    "updated": "2026-11-26",
@@ -483496,24 +484332,6 @@
    ]
   },
   {
-   "name": "Forever - Ident Quest Arrow",
-   "summary": "3D compass-style arrow pointing to your tracked quest, plus a color-selectable pin on the world map. Draggable, with English and Hungarian UI.",
-   "updated": "2026-11-28",
-   "category": "quests",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "forever-ident-quest-arrow",
-     "id": 1836430,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 6
-    }
-   ]
-  },
-  {
    "name": "Supper Signal",
    "summary": "A simple XP food reminder for WoW Forever. When your Well Fed bonus wears off, click the food icon to eat again. Use /supper to check your status or set your preferred food.",
    "updated": "2026-11-28",
@@ -483641,24 +484459,6 @@
      "type": "curseforge",
      "slug": "gigis-ui",
      "id": 1837796,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 6
-    }
-   ]
-  },
-  {
-   "name": "FoodSnitch",
-   "summary": "FoodSnitch \u2014 Cooking & Alt Recipe Tracker",
-   "updated": "2026-11-28",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "foodsnitch",
-     "id": 1837830,
      "flavors": [
       "forever"
      ],
@@ -483807,24 +484607,6 @@
       "forever"
      ],
      "updated": "2026-11-27",
-     "cf_downloads": 6
-    }
-   ]
-  },
-  {
-   "name": "Allied Guilds Nameplates",
-   "summary": "Add the Alliance or Horde crest to the nameplates of allied guilds.",
-   "updated": "2026-11-28",
-   "category": "nameplates",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "alliedguildsnameplates",
-     "id": 1828914,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
      "cf_downloads": 6
     }
    ]
@@ -484200,6 +484982,29 @@
    ]
   },
   {
+   "name": "BelgianWritBeer",
+   "summary": "Casually manage Craftman's Writs as you adventure around Azeroth",
+   "updated": "2026-11-29",
+   "category": "professions",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "belgianwritbeer",
+     "id": 1839802,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 6,
+     "file": [
+      9891245,
+      "BelgianWritBeer-0.1.0.zip",
+      "BelgianWritBeer 0.1.0"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Cozy Bag Share",
    "summary": " CozyBagShare is a World of Warcraft: Forever addon that announces where your bag is, invites players who want to rest in it, and helps you free the slot once they have 3 stacks of Well-Rested (+3% XP).",
    "updated": "2026-11-29",
@@ -484335,24 +485140,6 @@
      "type": "curseforge",
      "slug": "flipshot",
      "id": 1841423,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-30",
-     "cf_downloads": 6
-    }
-   ]
-  },
-  {
-   "name": "Pawn AH Scout",
-   "summary": "By Kylan for ClanStop. Scans a whole Auction House category and lists only the gear that's an upgrade for you, scored with your Pawn scale. Spec and level filled in for you, coin prices, compare at a glance. Needs Pawn.",
-   "updated": "2026-11-30",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "pawn-ah-scout",
-     "id": 1841553,
      "flavors": [
       "forever"
      ],
@@ -487733,6 +488520,52 @@
    ]
   },
   {
+   "name": "Tidy Totems",
+   "summary": "Turns long shaman totem tooltips into short descriptive lines: Tools, Health, Duration and effect. Works for every totem and rank. Hold ALT for the original tooltip.  For WoW Forever.",
+   "updated": "2026-11-26",
+   "category": "tooltips",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "tidy-totems",
+     "id": 1833497,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-26",
+     "cf_downloads": 5,
+     "file": [
+      9833131,
+      "TidyTotems.zip",
+      "TidyTotems.zip"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "QuickDecode",
+   "summary": "adds a minimap button to comprehend scrolls from your inventory in one click",
+   "updated": "2026-11-26",
+   "category": "bags",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "quickdecode",
+     "id": 1833646,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-26",
+     "cf_downloads": 5,
+     "file": [
+      9837878,
+      "QuickDecode.zip",
+      "QuickDecode.zip"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Edit Mode Window Shading",
    "summary": "Roll Edit Mode windows up to their title and keep them where you drag them. Made for WoW: Forever.",
    "updated": "2026-11-26",
@@ -487816,24 +488649,6 @@
       "RemoteBankView-1.0.0.zip",
       "RemoteBankView-1.0.0.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Player Language",
-   "summary": "Instantly know which language nearby players speak in World of Warcraft !",
-   "updated": "2026-11-27",
-   "category": "unitframes",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "player-language",
-     "id": 1835130,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-27",
-     "cf_downloads": 5
     }
    ]
   },
@@ -488391,24 +489206,6 @@
    ]
   },
   {
-   "name": "StBu  CraftBook AH Prices | Forever",
-   "summary": "Lightweight, account-wide Auction House price database with a Blizzard-compliant 15-minute full-scan button for STBU CraftBook and STBU CraftBook Guides.",
-   "updated": "2026-12-01",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "stbu-craftbook-ah-prices",
-     "id": 1842253,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
-     "cf_downloads": 5
-    }
-   ]
-  },
-  {
    "name": "Brules' Crit Sounds",
    "summary": "Dr. Brule Crit Sounds",
    "updated": "2026-11-30",
@@ -488643,7 +489440,12 @@
       "forever"
      ],
      "updated": "2026-11-29",
-     "cf_downloads": 5
+     "cf_downloads": 5,
+     "file": [
+      9917218,
+      "WaylaidCrateTooltips_1.2.zip",
+      "WaylaidCrateTooltips_1.2.zip"
+     ]
     }
    ]
   },
@@ -488716,6 +489518,29 @@
      ],
      "updated": "2026-11-29",
      "cf_downloads": 5
+    }
+   ]
+  },
+  {
+   "name": "Mayak",
+   "summary": "Map signals and shared route points for your group: hold the middle mouse button on the world map to ping Attack, Warning, On my way, Assist or add a route point.",
+   "updated": "2026-11-29",
+   "category": "maps",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "mayak",
+     "id": 1840302,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 5,
+     "file": [
+      9914555,
+      "Mayak-1.1.0.zip",
+      "Mayak-1.1.0.zip"
+     ]
     }
    ]
   },
@@ -491713,25 +492538,6 @@
    ]
   },
   {
-   "name": "NoiseOnEvent",
-   "summary": "Plays your own sound files on game events: pick a sound per event from a dropdown. Where the game has its own sound for an event, yours replaces it, or you switch it off.",
-   "updated": "2026-11-24",
-   "category": "qol",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "noiseonevent",
-     "id": 1827447,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-24",
-     "cf_downloads": 4,
-     "github": "tf4482/NoiseOnEvent"
-    }
-   ]
-  },
-  {
    "name": "Cazarrecompensas - Guild Bounties",
    "summary": "Guild bounties on enemy players, with nameplate marks and alerts.",
    "updated": "2026-11-24",
@@ -492213,6 +493019,29 @@
      ],
      "updated": "2026-11-26",
      "cf_downloads": 4
+    }
+   ]
+  },
+  {
+   "name": "Freewood-Mail",
+   "summary": "An advanced Mailing-System",
+   "updated": "2026-11-26",
+   "category": "economy",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "freewood-mail",
+     "id": 1833597,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-26",
+     "cf_downloads": 4,
+     "file": [
+      9833742,
+      "Freewood-Mail.zip",
+      "Freewood-Mail.zip"
+     ]
     }
    ]
   },
@@ -496469,24 +497298,6 @@
    ]
   },
   {
-   "name": "barLE",
-   "summary": "Customizable button bar for minimap icons, spells, items and macros with hover expansion, drag-and-drop and optional confirmation dialogs",
-   "updated": "2026-11-24",
-   "category": "actionbars",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "barle",
-     "id": 1828848,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-24",
-     "cf_downloads": 3
-    }
-   ]
-  },
-  {
    "name": "Eastern Kingdoms Radio",
    "summary": "A Russian-language in-game radio station with evening broadcasts in Redridge Mountains.",
    "updated": "2026-11-24",
@@ -496729,24 +497540,6 @@
    ]
   },
   {
-   "name": "Tidy Totems",
-   "summary": "Turns long shaman totem tooltips into short descriptive lines: Tools, Health, Duration and effect. Works for every totem and rank. Hold ALT for the original tooltip.  For WoW Forever.",
-   "updated": "2026-11-26",
-   "category": "tooltips",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "tidy-totems",
-     "id": 1833497,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-26",
-     "cf_downloads": 3
-    }
-   ]
-  },
-  {
    "name": "Bujas Healers",
    "summary": "Track healer mana in WoW Forever parties and raids with customizable bars that update in combat and show current mana, percentage, or both.",
    "updated": "2026-11-26",
@@ -496756,24 +497549,6 @@
      "type": "curseforge",
      "slug": "bujas-healers",
      "id": 1833512,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-26",
-     "cf_downloads": 3
-    }
-   ]
-  },
-  {
-   "name": "Freewood-Mail",
-   "summary": "An advanced Mailing-System",
-   "updated": "2026-11-26",
-   "category": "economy",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "freewood-mail",
-     "id": 1833597,
      "flavors": [
       "forever"
      ],
@@ -496802,24 +497577,6 @@
       "GreatGoblinRest-1.0.0-beta.zip",
       "GreatGoblinRest-1.0.0-beta.zip"
      ]
-    }
-   ]
-  },
-  {
-   "name": "PocketWorth",
-   "summary": "Lightweight companion addon for Auctionator that quickly shows the vendor and AH total sell value of your bags.",
-   "updated": "2026-11-26",
-   "category": "bags",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "pocketworth",
-     "id": 1833647,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-26",
-     "cf_downloads": 3
     }
    ]
   },
@@ -496937,7 +497694,12 @@
       "forever"
      ],
      "updated": "2026-11-27",
-     "cf_downloads": 3
+     "cf_downloads": 3,
+     "file": [
+      9857042,
+      "QuestNetwork.zip",
+      "QuestNetwork.zip"
+     ]
     }
    ]
   },
@@ -496956,6 +497718,29 @@
      ],
      "updated": "2026-11-27",
      "cf_downloads": 3
+    }
+   ]
+  },
+  {
+   "name": "Terp Graphics",
+   "summary": "For streamers: lowers the game's render scale a step at a time when your frame rate drops, and brings it back when there is room.",
+   "updated": "2026-11-28",
+   "category": "qol",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "terp-graphics",
+     "id": 1836779,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-28",
+     "cf_downloads": 3,
+     "file": [
+      9863279,
+      "TerpGraphics-1.1.zip",
+      "Terp Graphics 1.1"
+     ]
     }
    ]
   },
@@ -497430,6 +498215,29 @@
      ],
      "updated": "2026-11-27",
      "cf_downloads": 3
+    }
+   ]
+  },
+  {
+   "name": "CM Core",
+   "summary": "The shared core of the CM addons for World of Warcraft Forever",
+   "updated": "2026-11-29",
+   "category": "libraries",
+   "sources": [
+    {
+     "type": "curseforge",
+     "slug": "cm-core",
+     "id": 1838402,
+     "flavors": [
+      "forever"
+     ],
+     "updated": "2026-11-29",
+     "cf_downloads": 3,
+     "file": [
+      9914114,
+      "ChanceMod-0.3.9.zip",
+      "ChanceMod 0.3.9"
+     ]
     }
    ]
   },
@@ -497921,24 +498729,6 @@
    ]
   },
   {
-   "name": "BelgianWritBeer",
-   "summary": "Casually manage Craftman's Writs as you adventure around Azeroth",
-   "updated": "2026-11-29",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "belgianwritbeer",
-     "id": 1839802,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 3
-    }
-   ]
-  },
-  {
    "name": "Role Lock",
    "summary": "Pick your role once per character. Role Lock answers group role checks for you and keeps your group role set.",
    "updated": "2026-11-29",
@@ -498056,24 +498846,6 @@
      "type": "curseforge",
      "slug": "mats-easy-campfire-forever",
      "id": 1840250,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 3
-    }
-   ]
-  },
-  {
-   "name": "Mayak",
-   "summary": "Map signals and shared route points for your group: hold the middle mouse button on the world map to ping Attack, Warning, On my way, Assist or add a route point.",
-   "updated": "2026-11-29",
-   "category": "maps",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "mayak",
-     "id": 1840302,
      "flavors": [
       "forever"
      ],
@@ -500970,24 +501742,6 @@
    ]
   },
   {
-   "name": "QuickDecode",
-   "summary": "adds a minimap button to comprehend scrolls from your inventory in one click",
-   "updated": "2026-11-26",
-   "category": "bags",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "quickdecode",
-     "id": 1833646,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-26",
-     "cf_downloads": 2
-    }
-   ]
-  },
-  {
    "name": "Draggable Windows",
    "summary": "Makes all vanilla WoW windows draggable, and keeps their new positions.",
    "updated": "2026-11-26",
@@ -501182,24 +501936,6 @@
      "type": "curseforge",
      "slug": "azerothmail",
      "id": 1836546,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-28",
-     "cf_downloads": 2
-    }
-   ]
-  },
-  {
-   "name": "Terp Graphics",
-   "summary": "For streamers: lowers the game's render scale a step at a time when your frame rate drops, and brings it back when there is room.",
-   "updated": "2026-11-28",
-   "category": "qol",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "terp-graphics",
-     "id": 1836779,
      "flavors": [
       "forever"
      ],
@@ -501724,24 +502460,6 @@
    ]
   },
   {
-   "name": "CM Core",
-   "summary": "The shared core of the CM addons for World of Warcraft Forever",
-   "updated": "2026-11-29",
-   "category": "libraries",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "cm-core",
-     "id": 1838402,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-11-29",
-     "cf_downloads": 2
-    }
-   ]
-  },
-  {
    "name": "Wildstride",
    "summary": "A druid's combat HUD for WoW: Forever. Your form, range to target in every form, mana while shifted, energy ticks and swing timing, and a warning you cannot miss when your attack is off.",
    "updated": "2026-11-29",
@@ -502184,24 +502902,6 @@
      "type": "curseforge",
      "slug": "ezrez",
      "id": 1843979,
-     "flavors": [
-      "forever"
-     ],
-     "updated": "2026-12-01",
-     "cf_downloads": 2
-    }
-   ]
-  },
-  {
-   "name": "NodeBook",
-   "summary": "Records your ore, herb, and fishing spots on the world map and minimap in WoW Forever.",
-   "updated": "2026-12-01",
-   "category": "professions",
-   "sources": [
-    {
-     "type": "curseforge",
-     "slug": "nodebook",
-     "id": 1844053,
      "flavors": [
       "forever"
      ],
