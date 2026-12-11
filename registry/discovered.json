@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-10T1432",
+ "built": "2026-12-10T2020",
  "tier": "discovered",
  "addons": [
   {
@@ -46,7 +46,7 @@
     "MythicDungeonTools",
     "MythicDungeonTools_UI"
    ],
-   "stars": 360,
+   "stars": 361,
    "summary": "World of Warcraft AddOn for planning and optimizing Mythic+ dungeon runs ",
    "updated": "2026-11-25",
    "sources": [
@@ -87,7 +87,7 @@
     "EllesmereUIResourceBars",
     "EllesmereUIUnitFrames"
    ],
-   "stars": 299,
+   "stars": 300,
    "summary": "EllesmereUI combines the most intuitive UI editor in WoW with extreme performance optimization and endless customization. Bring your UI to life like never before.",
    "updated": "2026-12-10",
    "sources": [
@@ -115,7 +115,7 @@
    ],
    "stars": 271,
    "summary": "GSE is an alternative advanced macro editor and engine for World of Warcraft.  ",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -138,7 +138,7 @@
    ],
    "stars": 239,
    "summary": "WoW AddOn - Unit frame framework.",
-   "updated": "2026-11-14",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -173,7 +173,7 @@
    "folders": [
     "AllTheThings"
    ],
-   "stars": 189,
+   "stars": 190,
    "summary": "ALL THE THINGS - Addon for Tracking Collections & Account Completion in World of Warcraft",
    "updated": "2026-12-10",
    "sources": [
@@ -199,7 +199,7 @@
    "folders": [
     "ElvUI_WindTools"
    ],
-   "stars": 180,
+   "stars": 181,
    "summary": "\ud83d\udcaf Maybe the BEST ElvUI plugin to enhance your WoW experience.",
    "updated": "2026-11-19",
    "sources": [
@@ -409,9 +409,9 @@
    "folders": [
     "PremadeGroupsFilter"
    ],
-   "stars": 84,
+   "stars": 85,
    "summary": "A World of Warcraft addon for powerful filtering of premade group listings.",
-   "updated": "2026-10-19",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -916,7 +916,7 @@
    ],
    "stars": 36,
    "summary": "Battleground timers and other PvP features.",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -1168,33 +1168,12 @@
    ]
   },
   {
-   "name": "ForeverAuras",
-   "category": "auras",
-   "folders": [
-    "ForeverAuras",
-    "ForeverAurasArchive",
-    "ForeverAurasModelPaths",
-    "ForeverAurasOptions",
-    "ForeverAurasTemplates"
-   ],
-   "stars": 31,
-   "summary": "WoW Forever Addon",
-   "updated": "2026-12-10",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "neroxrw/foreverauras",
-     "flavors": []
-    }
-   ]
-  },
-  {
    "name": "ElvUI MerathilisUI [AllowLoadGameType standard, camelot]",
    "category": "ui",
    "folders": [
     "ElvUI_MerathilisUI"
    ],
-   "stars": 30,
+   "stars": 31,
    "summary": "MerathilisUI gives your interface a clean, transparent design with class-colored gradients and adds modules that go far beyond ElvUI. Everything is modular: turn off what you don't need, keep the rest.",
    "updated": "2026-12-06",
    "sources": [
@@ -1214,7 +1193,7 @@
    "folders": [
     "WowUp"
    ],
-   "stars": 30,
+   "stars": 31,
    "summary": "The official WowUp World of Warcraft addon",
    "updated": "2026-10-14",
    "sources": [
@@ -1230,6 +1209,27 @@
       "mists",
       "wrath"
      ]
+    }
+   ]
+  },
+  {
+   "name": "ForeverAuras",
+   "category": "auras",
+   "folders": [
+    "ForeverAuras",
+    "ForeverAurasArchive",
+    "ForeverAurasModelPaths",
+    "ForeverAurasOptions",
+    "ForeverAurasTemplates"
+   ],
+   "stars": 31,
+   "summary": "WoW Forever Addon",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "neroxrw/foreverauras",
+     "flavors": []
     }
    ]
   },
@@ -1345,6 +1345,38 @@
    ]
   },
   {
+   "name": "DaylightUI by Daylight",
+   "category": "ui",
+   "folders": [
+    "DaylightUI",
+    "DaylightUI_ActionBars",
+    "DaylightUI_AuctionHouse",
+    "DaylightUI_Bags",
+    "DaylightUI_Buffs",
+    "DaylightUI_Chat",
+    "DaylightUI_InfoPanel",
+    "DaylightUI_Nameplates",
+    "DaylightUI_Procs",
+    "DaylightUI_QoL",
+    "DaylightUI_Quests",
+    "DaylightUI_Skins",
+    "DaylightUI_Tooltip",
+    "DaylightUI_UnitFrames"
+   ],
+   "stars": 28,
+   "summary": "An immersive, stylish and animated UI Suite for WoW: Forever",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "dayightt/DaylightUI",
+     "flavors": [
+      "forever"
+     ]
+    }
+   ]
+  },
+  {
    "name": "SilverDragon",
    "category": "maps",
    "folders": [
@@ -1386,38 +1418,6 @@
      "type": "github",
      "repo": "mBlinkii/MaUI-ElvUI-Profile-Strings",
      "flavors": []
-    }
-   ]
-  },
-  {
-   "name": "DaylightUI by Daylight",
-   "category": "ui",
-   "folders": [
-    "DaylightUI",
-    "DaylightUI_ActionBars",
-    "DaylightUI_AuctionHouse",
-    "DaylightUI_Bags",
-    "DaylightUI_Buffs",
-    "DaylightUI_Chat",
-    "DaylightUI_InfoPanel",
-    "DaylightUI_Nameplates",
-    "DaylightUI_Procs",
-    "DaylightUI_QoL",
-    "DaylightUI_Quests",
-    "DaylightUI_Skins",
-    "DaylightUI_Tooltip",
-    "DaylightUI_UnitFrames"
-   ],
-   "stars": 27,
-   "summary": "An immersive, stylish and animated UI Suite for WoW: Forever",
-   "updated": "2026-12-10",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "dayightt/DaylightUI",
-     "flavors": [
-      "forever"
-     ]
     }
    ]
   },
@@ -1567,6 +1567,27 @@
    ]
   },
   {
+   "name": "Northern Sky Raid Tools",
+   "category": "raids",
+   "folders": [
+    "NorthernSkyRaidTools",
+    "NorthernSkyRaidTools_UI"
+   ],
+   "stars": 25,
+   "summary": "",
+   "updated": "2026-11-02",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "Reloe/NorthernSkyRaidTools",
+     "flavors": [
+      "forever",
+      "mainline"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Can I Mog It?",
    "category": "tooltips",
    "folders": [
@@ -1621,6 +1642,30 @@
      "type": "github",
      "repo": "dnl-gentile/olympus-addon",
      "flavors": []
+    }
+   ]
+  },
+  {
+   "name": "ElvUI Eltruism [AllowLoadGameType standard]",
+   "category": "ui",
+   "folders": [
+    "ElvUI_EltreumUI"
+   ],
+   "stars": 25,
+   "summary": "An ElvUI Plugin containing many features not available in ElvUI alongside DPS/Tank/Healer profiles and settings for other addons",
+   "updated": "2026-12-02",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "eltreum0/eltruism",
+     "flavors": [
+      "bcc",
+      "classic",
+      "forever",
+      "mainline",
+      "mists",
+      "titan"
+     ]
     }
    ]
   },
@@ -1684,51 +1729,6 @@
      "repo": "social-diary/social_diary",
      "flavors": [
       "forever"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Northern Sky Raid Tools",
-   "category": "raids",
-   "folders": [
-    "NorthernSkyRaidTools",
-    "NorthernSkyRaidTools_UI"
-   ],
-   "stars": 24,
-   "summary": "",
-   "updated": "2026-11-02",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "Reloe/NorthernSkyRaidTools",
-     "flavors": [
-      "forever",
-      "mainline"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "ElvUI Eltruism [AllowLoadGameType standard]",
-   "category": "ui",
-   "folders": [
-    "ElvUI_EltreumUI"
-   ],
-   "stars": 24,
-   "summary": "An ElvUI Plugin containing many features not available in ElvUI alongside DPS/Tank/Healer profiles and settings for other addons",
-   "updated": "2026-12-02",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "eltreum0/eltruism",
-     "flavors": [
-      "bcc",
-      "classic",
-      "forever",
-      "mainline",
-      "mists",
-      "titan"
      ]
     }
    ]
@@ -2120,7 +2120,7 @@
    ],
    "stars": 20,
    "summary": "not so Minimal anymore yet Awesome Multiboxing Assistant - WoW addon",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -2432,6 +2432,30 @@
    ]
   },
   {
+   "name": "Molinari",
+   "category": "professions",
+   "folders": [
+    "Molinari"
+   ],
+   "stars": 18,
+   "summary": "One-click Milling, Prospecting, Disenchanting and Lockpicking!",
+   "updated": "2026-11-23",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "p3lim-wow/Molinari",
+     "flavors": [
+      "bcc",
+      "classic",
+      "forever",
+      "mainline",
+      "mists",
+      "titan"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Gargul",
    "category": "raids",
    "folders": [
@@ -2650,12 +2674,13 @@
    ],
    "stars": 17,
    "summary": "This is an interface addon for World of Warcraft, which extends the ingame mount journal with some cool stuff.",
-   "updated": "2026-11-29",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
      "repo": "exochron/MountJournalEnhanced",
      "flavors": [
+      "forever",
       "mainline",
       "mists"
      ]
@@ -2688,30 +2713,6 @@
      "type": "github",
      "repo": "mjared123/OpenXP",
      "flavors": []
-    }
-   ]
-  },
-  {
-   "name": "Molinari",
-   "category": "professions",
-   "folders": [
-    "Molinari"
-   ],
-   "stars": 17,
-   "summary": "One-click Milling, Prospecting, Disenchanting and Lockpicking!",
-   "updated": "2026-11-23",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "p3lim-wow/Molinari",
-     "flavors": [
-      "bcc",
-      "classic",
-      "forever",
-      "mainline",
-      "mists",
-      "titan"
-     ]
     }
    ]
   },
@@ -3160,6 +3161,25 @@
    ]
   },
   {
+   "name": "REFlex",
+   "category": "pvp",
+   "folders": [
+    "REFlex"
+   ],
+   "stars": 14,
+   "summary": "Collect statistics of played arena matches and battlegrounds.",
+   "updated": "2026-04-22",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "AcidWeb/REFlex",
+     "flavors": [
+      "mainline"
+     ]
+    }
+   ]
+  },
+  {
    "name": "BetterBlizzFrames",
    "category": "unitframes",
    "folders": [
@@ -3243,6 +3263,31 @@
      "repo": "cloudbells/FieldGuide",
      "flavors": [
       "classic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Whisper Messenger",
+   "category": "chat",
+   "folders": [
+    "WhisperMessenger"
+   ],
+   "stars": 14,
+   "summary": "",
+   "updated": "2026-12-09",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "F0rty-Tw0/WhisperMessenger",
+     "flavors": [
+      "bcc",
+      "cata",
+      "classic",
+      "forever",
+      "mainline",
+      "mists",
+      "wrath"
      ]
     }
    ]
@@ -3353,7 +3398,7 @@
    ],
    "stars": 14,
    "summary": "Play World of Warcraft: Forever in Japanese: quests, NPC dialogue, books, tooltips and the game's windows. Hold Alt for the game's own English. / World of Warcraft: Forever \u3092\u65e5\u672c\u8a9e\u3067",
-   "updated": "2026-12-01",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -3365,29 +3410,11 @@
    ]
   },
   {
-   "name": "REFlex",
-   "category": "pvp",
-   "folders": [
-    "REFlex"
-   ],
-   "stars": 13,
-   "summary": "Collect statistics of played arena matches and battlegrounds.",
-   "updated": "2026-04-22",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "AcidWeb/REFlex",
-     "flavors": [
-      "mainline"
-     ]
-    }
-   ]
-  },
-  {
    "name": "DBM - Vanilla and Forever",
    "category": "raids",
    "folders": [
     "DBM-Azeroth",
+    "DBM-Raids-Forever",
     "DBM-Raids-Vanilla"
    ],
    "stars": 13,
@@ -3405,31 +3432,6 @@
       "mainline",
       "mists",
       "titan",
-      "wrath"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Whisper Messenger",
-   "category": "chat",
-   "folders": [
-    "WhisperMessenger"
-   ],
-   "stars": 13,
-   "summary": "",
-   "updated": "2026-12-09",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "F0rty-Tw0/WhisperMessenger",
-     "flavors": [
-      "bcc",
-      "cata",
-      "classic",
-      "forever",
-      "mainline",
-      "mists",
       "wrath"
      ]
     }
@@ -3871,7 +3873,7 @@
    ],
    "stars": 11,
    "summary": "Logging utility for boss encounters.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -4448,25 +4450,6 @@
    ]
   },
   {
-   "name": "ForeverLink",
-   "category": "bags",
-   "folders": [
-    "ForeverLink"
-   ],
-   "stars": 10,
-   "summary": "ChatGPT and Claude see your whole WoW Forever character (gear, bags, quests, professions, auctions) and answer from it.",
-   "updated": "2026-12-10",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "hubeiqiao/foreverlink",
-     "flavors": [
-      "forever"
-     ]
-    }
-   ]
-  },
-  {
    "name": "HelloWorld",
    "category": "qol",
    "folders": [
@@ -4582,6 +4565,25 @@
    ]
   },
   {
+   "name": "REPorter",
+   "category": "pvp",
+   "folders": [
+    "REPorter"
+   ],
+   "stars": 9,
+   "summary": "Provide proper battleground map.",
+   "updated": "2026-04-22",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "AcidWeb/REPorter",
+     "flavors": [
+      "mainline"
+     ]
+    }
+   ]
+  },
+  {
    "name": "RETabBinder",
    "category": "pvp",
    "folders": [
@@ -4679,6 +4681,30 @@
       "mainline",
       "mists",
       "titan",
+      "wrath"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Annoying Pop-up Remover",
+   "category": "qol",
+   "folders": [
+    "AnnoyingPopupRemover"
+   ],
+   "stars": 9,
+   "summary": "World of Warcraft addon to remove some annoying popups in the game",
+   "updated": "2026-12-02",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "KyrosKrane/AnnoyingPopupRemover",
+     "flavors": [
+      "bcc",
+      "classic",
+      "forever",
+      "mainline",
+      "mists",
       "wrath"
      ]
     }
@@ -4970,25 +4996,6 @@
    ]
   },
   {
-   "name": "REPorter",
-   "category": "pvp",
-   "folders": [
-    "REPorter"
-   ],
-   "stars": 8,
-   "summary": "Provide proper battleground map.",
-   "updated": "2026-04-22",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "AcidWeb/REPorter",
-     "flavors": [
-      "mainline"
-     ]
-    }
-   ]
-  },
-  {
    "name": "AutoGear",
    "category": "quests",
    "folders": [
@@ -5104,6 +5111,30 @@
    ]
   },
   {
+   "name": "FarmHud",
+   "category": "maps",
+   "folders": [
+    "FarmHud"
+   ],
+   "stars": 8,
+   "summary": "Turn your minimap into a hud for farming ore / herb.",
+   "updated": "2026-11-07",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "HizurosWoWAddOns/FarmHud",
+     "flavors": [
+      "bcc",
+      "classic",
+      "forever",
+      "mainline",
+      "mists",
+      "titan"
+     ]
+    }
+   ]
+  },
+  {
    "name": "HUI (ex-ActionBarsEnhanced)",
    "category": "actionbars",
    "folders": [
@@ -5166,30 +5197,6 @@
      "type": "github",
      "repo": "Ketrel/MinimapButtonFrame-Redux",
      "flavors": []
-    }
-   ]
-  },
-  {
-   "name": "Annoying Pop-up Remover",
-   "category": "qol",
-   "folders": [
-    "AnnoyingPopupRemover"
-   ],
-   "stars": 8,
-   "summary": "World of Warcraft addon to remove some annoying popups in the game",
-   "updated": "2026-12-02",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "KyrosKrane/AnnoyingPopupRemover",
-     "flavors": [
-      "bcc",
-      "classic",
-      "forever",
-      "mainline",
-      "mists",
-      "wrath"
-     ]
     }
    ]
   },
@@ -5593,30 +5600,6 @@
    ]
   },
   {
-   "name": "FarmHud",
-   "category": "maps",
-   "folders": [
-    "FarmHud"
-   ],
-   "stars": 7,
-   "summary": "Turn your minimap into a hud for farming ore / herb.",
-   "updated": "2026-11-07",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "HizurosWoWAddOns/FarmHud",
-     "flavors": [
-      "bcc",
-      "classic",
-      "forever",
-      "mainline",
-      "mists",
-      "titan"
-     ]
-    }
-   ]
-  },
-  {
    "name": "CrossGambling",
    "category": "qol",
    "folders": [
@@ -5942,6 +5925,28 @@
       "bcc",
       "classic"
      ]
+    }
+   ]
+  },
+  {
+   "name": "GoonbergShare",
+   "category": "qol",
+   "folders": [
+    "GoonbergShare",
+    "GoonbergTerminal",
+    "GoonbergTerminal_Seed",
+    "GoonbergTerminal_deDE",
+    "GoonbergTerminal_esES",
+    "GoonbergTerminal_zhCN"
+   ],
+   "stars": 7,
+   "summary": "The terminal of all terminals ",
+   "updated": "2026-12-09",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "gusnino123/goonberg",
+     "flavors": []
     }
    ]
   },
@@ -6848,28 +6853,6 @@
    ]
   },
   {
-   "name": "GoonbergShare",
-   "category": "qol",
-   "folders": [
-    "GoonbergShare",
-    "GoonbergTerminal",
-    "GoonbergTerminal_Seed",
-    "GoonbergTerminal_deDE",
-    "GoonbergTerminal_esES",
-    "GoonbergTerminal_zhCN"
-   ],
-   "stars": 6,
-   "summary": "The terminal of all terminals ",
-   "updated": "2026-12-09",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "gusnino123/goonberg",
-     "flavors": []
-    }
-   ]
-  },
-  {
    "name": "Spellmind",
    "category": "raids",
    "folders": [
@@ -7077,7 +7060,7 @@
    ],
    "stars": 6,
    "summary": "AI chat companion for World of Warcraft: Forever. Ask ChatGPT, Claude, Gemini, Grok or a local LLM about your quests, dungeons, gear and talents, in game. Free and open source.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -7353,7 +7336,7 @@
    ],
    "stars": 6,
    "summary": "World of Warcraft damage meter addon",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -9350,7 +9333,7 @@
    ],
    "stars": 4,
    "summary": "A World of Warcraft addon to reskin the default tooltip.",
-   "updated": "2026-12-04",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -10393,6 +10376,26 @@
    ]
   },
   {
+   "name": "Targeted Spells",
+   "category": "qol",
+   "folders": [
+    "TargetedSpells"
+   ],
+   "stars": 4,
+   "summary": "",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "ljosberinn/TargetedSpells",
+     "flavors": [
+      "forever",
+      "mainline"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Myu's Knowledge Points Tracker",
    "category": "professions",
    "folders": [
@@ -11297,7 +11300,7 @@
    ]
   },
   {
-   "name": "Azerite UI 5.60 JuNNeZ Edition",
+   "name": "Azerite UI 5.61 JuNNeZ Edition",
    "category": "ui",
    "folders": [
     "AzeriteUI5_JuNNeZ_Edition",
@@ -11305,7 +11308,7 @@
    ],
    "stars": 3,
    "summary": "Fan edit of AzeriteUI5",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -11635,7 +11638,7 @@
    ],
    "stars": 3,
    "summary": "BLU | Better Level Up! Play sounds from other games when you Level Up, complete Trade Post Activities, or Gain Reputation! ",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -11825,7 +11828,7 @@
    ],
    "stars": 3,
    "summary": "Adds icons to your items to show their collection status",
-   "updated": "2026-12-02",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -12074,7 +12077,7 @@
    ],
    "stars": 3,
    "summary": "\ud83e\udd84 Become anything in WoW 1.12 (OctoWoW)! \ud83d\udc32 16,000+ creatures with 3D previews \u00b7 \ud83d\udc0e 950 mounts \u00b7 \ud83e\udddd every race with real skin, face & hair \u00b7 \ud83d\udde1\ufe0f 13,000+ items & 351 sets \u00b7 \u2728 weapon glows \u00b7 \u26c8\ufe0f weather & time of day \u00b7 \ud83d\udccf your s",
-   "updated": "2026-11-26",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -13028,26 +13031,6 @@
    ]
   },
   {
-   "name": "Targeted Spells",
-   "category": "qol",
-   "folders": [
-    "TargetedSpells"
-   ],
-   "stars": 3,
-   "summary": "",
-   "updated": "2026-12-10",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "ljosberinn/TargetedSpells",
-     "flavors": [
-      "forever",
-      "mainline"
-     ]
-    }
-   ]
-  },
-  {
    "name": "XephUI",
    "category": "ui",
    "folders": [
@@ -13148,7 +13131,7 @@
    ],
    "stars": 3,
    "summary": "In-game companion for The Leveling Codex WoW: Forever leveling guides",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -14255,14 +14238,14 @@
    ]
   },
   {
-   "name": "FarstriderLib",
+   "name": "MountRoutePlanner",
    "category": "collections",
    "folders": [
-    "FarstriderLib"
+    "MountRoutePlanner"
    ],
    "stars": 2,
    "summary": "Optimized mount-farming routes with collection scanning, smart filters, waypoints, map overlays, and automatic step skipping.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -14336,7 +14319,7 @@
    ],
    "stars": 2,
    "summary": "A World of Warcraft addon for quick and easy dungeon and raid teleports.",
-   "updated": "2026-12-01",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -14585,7 +14568,7 @@
    ],
    "stars": 2,
    "summary": "DoesItDiePlus (formerly Useful Plates and Tooltips): DoT kill marker, cast and heal prediction, shields, action bar numbers, stat comparison, resource and range helpers. WoW Forever, Retail, Classic.",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -15423,14 +15406,17 @@
    ],
    "stars": 2,
    "summary": "Simple Quest Plates - Displays quest progress icons on enemy nameplates in World of Warcraft",
-   "updated": "2026-12-04",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
      "repo": "RGXMods/SimpleQuestPlates",
      "flavors": [
+      "bcc",
+      "classic",
       "forever",
-      "mainline"
+      "mainline",
+      "mists"
      ]
     }
    ]
@@ -18384,7 +18370,7 @@
    ],
    "stars": 2,
    "summary": "",
-   "updated": "2026-12-07",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -18420,7 +18406,7 @@
    ],
    "stars": 2,
    "summary": "A unified replacement for the Blizzard quest experience for WoW: Midnight \u2014 tracker, world map overlays, and a chain guide. Install TomTom for chain-guide waypoint arrows.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -18816,7 +18802,7 @@
    ],
    "stars": 1,
    "summary": "A map you can keep open while you walk, run and ride - zone map, quest log and quest tracker for WoW Forever, with native controller support.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -18872,7 +18858,7 @@
    ],
    "stars": 1,
    "summary": "Warcraft Logs and RaiderIO for Mythic+ and raid applicants and your current group. Requires the free Windows companion.",
-   "updated": "2026-12-02",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -19732,7 +19718,7 @@
    ],
    "stars": 1,
    "summary": "WOW FOREVER",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -19751,7 +19737,7 @@
    ],
    "stars": 1,
    "summary": "World of Warcraft addon for optimal travel routing using teleports, portals, spells and items",
-   "updated": "2026-12-04",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -20080,7 +20066,7 @@
    ],
    "stars": 1,
    "summary": "A fully customizable Spellbook integrated into TRP3 for roleplaying",
-   "updated": "2026-11-29",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -20900,7 +20886,7 @@
    ],
    "stars": 1,
    "summary": "A free World of Warcraft addon that explains why, not just what: weekly planning, Great Vault advice, Delves coaching, a beginner professions course and a class keybind coach. Seven languages built in, no dependencies.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -20990,7 +20976,7 @@
    ],
    "stars": 1,
    "summary": "Wow addon",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -22679,7 +22665,7 @@
    ],
    "stars": 1,
    "summary": "Shows the top Mythic+ runs from Raider.IO with keystone tooltips",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -23801,7 +23787,7 @@
    ],
    "stars": 1,
    "summary": "Modular library for WoW addon development - Fonts, Colors, Textures",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -24493,7 +24479,7 @@
    ],
    "stars": 1,
    "summary": "One button, maximum item level",
-   "updated": "2026-12-02",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -24512,7 +24498,7 @@
    ],
    "stars": 1,
    "summary": "A collection of QoL tweaks",
-   "updated": "2026-12-02",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -24738,7 +24724,7 @@
    ],
    "stars": 1,
    "summary": "A minimalist total-conversion UI for WoW Forever.",
-   "updated": "2026-11-28",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -24832,7 +24818,7 @@
    ],
    "stars": 1,
    "summary": "Advanced stat comparison and theorycrafting lab",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -26996,7 +26982,7 @@
    ],
    "stars": 1,
    "summary": "Emotes, commands and roleplay text from a searchable menu, a radial wheel and key bindings.",
-   "updated": "2026-12-07",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -28304,7 +28290,7 @@
    ],
    "stars": 1,
    "summary": "Automatic groups for dungeons and group quests: pick a role, get a group.",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -29118,7 +29104,7 @@
    ],
    "stars": 1,
    "summary": "Death leaderboard addon for the guild <Omen> in World of Warcraft: Forever",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -31060,7 +31046,7 @@
    ],
    "stars": 1,
    "summary": "WoW addon that gives an ingame overview of know secrets",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -31173,7 +31159,7 @@
    ],
    "stars": 1,
    "summary": "",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -32134,7 +32120,7 @@
    ],
    "stars": 1,
    "summary": "A standalone replacement for the World of Warcraft objective tracker. The tracker half of Everything Quests, extracted so you can use just the tracker.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -33129,7 +33115,7 @@
    ],
    "stars": 0,
    "summary": "Self Buff and Debuff frame Addon for WoW Forever",
-   "updated": "2026-11-15",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -33274,6 +33260,23 @@
      "flavors": [
       "forever"
      ]
+    }
+   ]
+  },
+  {
+   "name": "SuicideKingsForever",
+   "category": "qol",
+   "folders": [
+    "SuicideKingsForever"
+   ],
+   "stars": 0,
+   "summary": "Suicide Kings loot for WoW Forever.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "Ageous27/SuicideKingsForever",
+     "flavors": []
     }
    ]
   },
@@ -34154,7 +34157,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-07",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -35051,14 +35054,14 @@
    ]
   },
   {
-   "name": "TitanGatheredForever_AuctionItems",
-   "category": "economy",
+   "name": "TitanGatheredForever",
+   "category": "professions",
    "folders": [
-    "TitanGatheredForever_AuctionItems"
+    "TitanGatheredForever"
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-07",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -35869,7 +35872,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft: Forever addon that compares dungeon drops with your gear for your role and tells you when to roll Need.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -35915,14 +35918,14 @@
    ]
   },
   {
-   "name": "MarketSyncData_Retail_kr",
+   "name": "MarketSyncData_Classic_mankrik",
    "category": "qol",
    "folders": [
-    "MarketSyncData_Retail_kr"
+    "MarketSyncData_Classic_mankrik"
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -36003,6 +36006,40 @@
     {
      "type": "github",
      "repo": "Blackskyliner/ellesmereui-bagsync",
+     "flavors": []
+    }
+   ]
+  },
+  {
+   "name": "DoIGetScammed",
+   "category": "class",
+   "folders": [
+    "DoIGetScammed"
+   ],
+   "stars": 0,
+   "summary": "World of Warcraft addon (WoW Forever): a loot roll window that shows who rolls what, their class and their gear",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "Blaeste/DoIGetScammed",
+     "flavors": []
+    }
+   ]
+  },
+  {
+   "name": "MiniDock",
+   "category": "maps",
+   "folders": [
+    "MiniDock"
+   ],
+   "stars": 0,
+   "summary": "World of Warcraft addon (WoW Forever): tidies every minimap button into one panel",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "Blaeste/MiniDock",
      "flavors": []
     }
    ]
@@ -36675,7 +36712,7 @@
    ],
    "stars": 0,
    "summary": "WoW Forever supply desk for crates, writs, receipts, and Plan and buy.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -37368,7 +37405,7 @@
    ],
    "stars": 0,
    "summary": "WoW addon: drink alerts for anyone with mana - tells you when to drink after combat and announces it to your group.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -37414,7 +37451,7 @@
    ],
    "stars": 0,
    "summary": "WoW- Plays an appropriate Zelda sound when you loot a uncommmon (green) or better item.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -37991,7 +38028,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft interface suite for Retail (Midnight) and WoW Forever: action bars, unit and raid frames, nameplates, cooldown manager, Mythic+ and raid tools, all in one settings panel.",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -38668,6 +38705,26 @@
    ]
   },
   {
+   "name": "GoodStanding",
+   "category": "raids",
+   "folders": [
+    "GoodStanding"
+   ],
+   "stars": 0,
+   "summary": "A positive-only, Uber-style reputation and dungeon tracker for WoW: Retail & Forever with collectible 3D character commendation cards.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "DBSixSeven/GoodStanding",
+     "flavors": [
+      "forever",
+      "mainline"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Missing Raid Buffs (Era)",
    "category": "raids",
    "folders": [
@@ -38811,10 +38868,10 @@
    ]
   },
   {
-   "name": "Accents",
+   "name": "Attendwise",
    "category": "qol",
    "folders": [
-    "Accents"
+    "Attendwise"
    ],
    "stars": 0,
    "summary": "Small, free addons for the fun side of WoW: Forever",
@@ -38913,6 +38970,23 @@
     {
      "type": "github",
      "repo": "Datakingai/cosmic-warrior-overlay",
+     "flavors": []
+    }
+   ]
+  },
+  {
+   "name": "NoWhammies",
+   "category": "professions",
+   "folders": [
+    "NoWhammies"
+   ],
+   "stars": 0,
+   "summary": "WoW Forever addon: press-your-luck sounds for Mining, Herbalism & Skinning. Jackpot on scarce materials (Bountiful Harvest), whammy when you miss!",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "David-A-Phillips/NoWhammies",
      "flavors": []
     }
    ]
@@ -40572,7 +40646,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft addon for WoW Forever: who got what in your dungeon runs, and who got lucky.",
-   "updated": "2026-12-05",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -40894,7 +40968,7 @@
    ],
    "stars": 0,
    "summary": "Dial up the mayhem on your crits in World of Warcraft: Forever and Classic Era: themed on-screen effects and sounds, from cute butterflies to blood on the screen, plus your personal crit records for every ability.",
-   "updated": "2026-11-23",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -41034,7 +41108,7 @@
    ],
    "stars": 0,
    "summary": "Simple WOW Forever Add-On that allows setting up and switching weapon sets.",
-   "updated": "2026-11-23",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -41302,7 +41376,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -42955,6 +43029,25 @@
    ]
   },
   {
+   "name": "CrateDeal",
+   "category": "economy",
+   "folders": [
+    "CrateDeal"
+   ],
+   "stars": 0,
+   "summary": "CrateDeal - Waylaid Crates & Merchant's Favor: the cheapest crate per Favor, bought at the auction house. WoW Forever addon by GG Forge.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "GG-Forge-Dev/crate-deal",
+     "flavors": [
+      "forever"
+     ]
+    }
+   ]
+  },
+  {
    "name": "DailyReals",
    "category": "raids",
    "folders": [
@@ -43523,6 +43616,25 @@
    ]
   },
   {
+   "name": "Rep Reminder",
+   "category": "raids",
+   "folders": [
+    "RepReminder"
+   ],
+   "stars": 0,
+   "summary": "WoW Forever addon: in a dungeon, reminds you to use the item that lets you gain reputation there (Elemental Attractor, Arcane Censer, Seal of the Dawn...), in the middle of the screen or in the chat.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "Gizmous100/RepReminder",
+     "flavors": [
+      "forever"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Track By Target",
    "category": "professions",
    "folders": [
@@ -44038,6 +44150,23 @@
    ]
   },
   {
+   "name": "SyndicatorGearViewer",
+   "category": "bags",
+   "folders": [
+    "SyndicatorGearViewer"
+   ],
+   "stars": 0,
+   "summary": "A lightweight WoW Forever addon for viewing your alts' equipped gear using Syndicator's existing data, with optional Ellesmere UI integration.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "HappyWinMore/SyndicatorGearViewer",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "SpamReporter",
    "category": "collections",
    "folders": [
@@ -44070,6 +44199,25 @@
      "repo": "HardkorhPVP/BANZAI-UI",
      "flavors": [
       "forever",
+      "mainline"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BANZAI UI - EllesmereUI",
+   "category": "ui",
+   "folders": [
+    "BanzaiEllesmere"
+   ],
+   "stars": 0,
+   "summary": "BANZAI UI - EllesmereUI edition: the BANZAI look on EllesmereUI for World of Warcraft Retail. Requires EllesmereUI. For ElvUI use HardkorhPVP/BANZAI-UI.",
+   "updated": "2026-12-09",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "HardkorhPVP/BANZAI-UI-Ellesmere",
+     "flavors": [
       "mainline"
      ]
     }
@@ -44363,6 +44511,23 @@
     {
      "type": "github",
      "repo": "Hearts47/EnemyCounter",
+     "flavors": []
+    }
+   ]
+  },
+  {
+   "name": "GoldPace",
+   "category": "economy",
+   "folders": [
+    "GoldPace"
+   ],
+   "stars": 0,
+   "summary": "Lightweight, zero-polling World of Warcraft Lua add-on tracking live session net gold, Gold-Per-Hour pacing, and wipe repair buffer coverage.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "HeidiSeckman/GoldPace",
      "flavors": []
     }
    ]
@@ -45436,6 +45601,40 @@
    ]
   },
   {
+   "name": "PadBag",
+   "category": "bags",
+   "folders": [
+    "PadBag"
+   ],
+   "stars": 0,
+   "summary": "Gamepad-first unified World of Warcraft bag replacement addon with combat-safe item use, category grouping, instant search, smart sort & alt inventory cache. WoW: Forever, Classic, Retail.",
+   "updated": "2026-12-11",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "Ironship/PadBag",
+     "flavors": []
+    }
+   ]
+  },
+  {
+   "name": "PadBank",
+   "category": "bags",
+   "folders": [
+    "PadBank"
+   ],
+   "stars": 0,
+   "summary": "Gamepad-first unified World of Warcraft bank replacement for Classic, WoW Forever Character Bank Tabs & Retail Warband Bank with 1-click batch deposit & withdraw, profession transfers, offline cache & cross-alt search.",
+   "updated": "2026-12-11",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "Ironship/PadBank",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "PadMail",
    "category": "economy",
    "folders": [
@@ -45443,7 +45642,7 @@
    ],
    "stars": 0,
    "summary": "Gamepad-first unified World of Warcraft mailbox replacement addon with fast batch looting, inline mail reader, and quick send tools. WoW: Forever, Classic, Retail.",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -45864,7 +46063,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -46044,7 +46243,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -46063,7 +46262,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-01",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -46082,7 +46281,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-11-30",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -46120,7 +46319,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-04",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -46158,7 +46357,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -46177,7 +46376,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-01",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -46196,7 +46395,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -46215,7 +46414,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -46234,7 +46433,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-11-17",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -47456,6 +47655,24 @@
    ]
   },
   {
+   "name": "TemperedWorks",
+   "category": "economy",
+   "folders": [
+    "TemperedWorks",
+    "TemperedWorks_Journal"
+   ],
+   "stars": 0,
+   "summary": "All-in-one interface addon for WoW **Forever** (Interface 16001): profession leveling planner and crafting window, HUD widgets, loot, gear upgrades, information bar, interface skin, tooltips and more, in two themes (Forg",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "K0bus/TemperedWorks",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "FarmerNodes",
    "category": "qol",
    "folders": [
@@ -47485,7 +47702,7 @@
    ],
    "stars": 0,
    "summary": "Gold, bags and gear for WoW Forever: farm and craft profits, AH deals, bag values and upgrades.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -47665,6 +47882,23 @@
      "flavors": [
       "mainline"
      ]
+    }
+   ]
+  },
+  {
+   "name": "AngryOwlNest",
+   "category": "raids",
+   "folders": [
+    "AngryOwlNest"
+   ],
+   "stars": 0,
+   "summary": "Guild add-on for Angry Owl on WoW: Forever: guild recipes and crafters, calendar, banlist, kill on sight, raid guides, farm, donations, guild points, availability. Free, MIT.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "KawaLeDev/Angry-Owl-Nest-addon",
+     "flavors": []
     }
    ]
   },
@@ -47956,7 +48190,7 @@
    ],
    "stars": 0,
    "summary": "Adds ranked PvP ratings, personal bests and season stats to player tooltips. Hover any player to see 2v2/3v3/Shuffle/RBG/Blitz ratings instantly \u2014 no clicks, no website. Updated frequently.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -48161,7 +48395,7 @@
    ],
    "stars": 0,
    "summary": "ForeverDungeonScout Addon",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -48203,6 +48437,23 @@
      "flavors": [
       "forever"
      ]
+    }
+   ]
+  },
+  {
+   "name": "Hermes",
+   "category": "raids",
+   "folders": [
+    "Hermes"
+   ],
+   "stars": 0,
+   "summary": "",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "Konlet/Hermes",
+     "flavors": []
     }
    ]
   },
@@ -48329,10 +48580,10 @@
    ]
   },
   {
-   "name": "KW_CampGuide",
-   "category": "quests",
+   "name": "KW_DungeonEntrances",
+   "category": "raids",
    "folders": [
-    "KW_CampGuide"
+    "KW_DungeonEntrances"
    ],
    "stars": 0,
    "summary": "Krool World Forever: quality-of-life feature bundle addon for World of Warcraft: Forever (Quest Trash, Kill Value). Each feature toggleable.",
@@ -49591,6 +49842,23 @@
     {
      "type": "github",
      "repo": "Lyraedan/XIVEquip-Forever",
+     "flavors": []
+    }
+   ]
+  },
+  {
+   "name": "MythicPlusTimer",
+   "category": "raids",
+   "folders": [
+    "MythicPlusTimer"
+   ],
+   "stars": 0,
+   "summary": "Patched build of Fabys' MythicPlusTimer for Legion 7.3.5: death counter modes, test mode, anchor checkbox.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "M0nsh3r1/MythicPlusTimer-Legion",
      "flavors": []
     }
    ]
@@ -52998,23 +53266,6 @@
    ]
   },
   {
-   "name": "AzerothCapital",
-   "category": "economy",
-   "folders": [
-    "AzerothCapital"
-   ],
-   "stars": 0,
-   "summary": "Auction house and gold-making companion for World of Warcraft: Forever \u2014 macOS app and in-game addon",
-   "updated": "2026-12-09",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "Natsume911/Azeroth-Capital",
-     "flavors": []
-    }
-   ]
-  },
-  {
    "name": "HideTooltips",
    "category": "tooltips",
    "folders": [
@@ -53132,7 +53383,7 @@
    ],
    "stars": 0,
    "summary": "J\u00e4ger-Addon f\u00fcr WoW Forever mit Wildtier-Journal, Begleiter-HUD, Munitionshilfe und Fernkampftimer.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -54016,7 +54267,7 @@
    ],
    "stars": 0,
    "summary": "My Map Is Rich: a seamless world map for WoW Forever, fully playable with a controller (OpenMap + OpenMap On Gamepad).",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -54225,7 +54476,7 @@
    ],
    "stars": 0,
    "summary": "CheckThat is an in-game testing assistant for WoW Forever and Classic Era that turns imported test plans into a walk through of an addon's in-game capabilities, ticking off each step, and collecting evidence for review.",
-   "updated": "2026-12-06",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -55085,7 +55336,7 @@
    ],
    "stars": 0,
    "summary": "Shared guild chat and a dungeon group finder for your guild and its allied guilds.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -55155,7 +55406,7 @@
    ],
    "stars": 0,
    "summary": "WoW Forever profession guide: best skill path, materials, AH prices (Auctionator) and TomTom waypoints for all 12 professions.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -55345,6 +55596,23 @@
    ]
   },
   {
+   "name": "DoesItLive",
+   "category": "nameplates",
+   "folders": [
+    "DoesItLive"
+   ],
+   "stars": 0,
+   "summary": "WoW: Forever addon that shows the healing your HoTs still have to do on unit frames, raid frames and nameplates. The HoT counterpart to DoesItDie.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "PeluxGit/DoesItLive-Deprecated",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "ElvUI_DynamicGroupFrames",
    "category": "ui",
    "folders": [
@@ -55460,7 +55728,7 @@
    ],
    "stars": 0,
    "summary": "Wolf: an auction-house advisor for WoW Forever. It reads the market, makes buy, sell and craft calls, and guides you to the gold.",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -55484,7 +55752,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -56176,7 +56444,7 @@
    ],
    "stars": 0,
    "summary": "WoW Forever addon: your class rotation on screen, the next spell to cast, for all 27 specs.",
-   "updated": "2026-12-06",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -57125,7 +57393,7 @@
    ],
    "stars": 0,
    "summary": "Reference addon demonstrating RGX Framework integration.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -57550,6 +57818,25 @@
    ]
   },
   {
+   "name": "Keep Quests Untracked",
+   "category": "quests",
+   "folders": [
+    "KeepQuestsUntracked"
+   ],
+   "stars": 0,
+   "summary": "Quests you untrack stay untracked: WoW Forever's quest tracker stops putting them back every time they progress.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "Rambomst/keep-quests-untracked",
+     "flavors": [
+      "forever"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Titan Panel [Arranger]",
    "category": "ui",
    "folders": [
@@ -57562,6 +57849,25 @@
     {
      "type": "github",
      "repo": "Rambomst/titan-arranger",
+     "flavors": [
+      "forever"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Titan Panel [Crafting Cooldowns]",
+   "category": "auras",
+   "folders": [
+    "TitanCraftingCooldowns"
+   ],
+   "stars": 0,
+   "summary": "Crafting cooldowns on the Titan Panel bar for WoW: Forever, with a reminder when one is ready.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "Rambomst/titan-crafting-cooldowns",
      "flavors": [
       "forever"
      ]
@@ -58156,6 +58462,30 @@
    ]
   },
   {
+   "name": "ElvUI NamePlate Buddy",
+   "category": "nameplates",
+   "folders": [
+    "ElvUI_NamePlateBuddy"
+   ],
+   "stars": 0,
+   "summary": "",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "Repooc/ElvUI_NamePlateBuddy",
+     "flavors": [
+      "bcc",
+      "classic",
+      "forever",
+      "mainline",
+      "mists",
+      "titan"
+     ]
+    }
+   ]
+  },
+  {
    "name": "SquanchOn",
    "category": "class",
    "folders": [
@@ -58180,7 +58510,7 @@
    ],
    "stars": 0,
    "summary": "Bloodfang guild addon and optional uploader for WoW: Forever. Open source so anyone can review it.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -59375,7 +59705,7 @@
     "BuffRadar"
    ],
    "stars": 0,
-   "summary": "Click-to-buff for WoW: Forever, with class and role assignments, caster coordination, raid coverage and readiness, spell-rank limits, town and city pauses, customizable themes, controller support, profiles, and searchabl",
+   "summary": "See who needs your buffs in WoW: Forever. Click to cast, or coordinate assignments with other BuffRadar users.",
    "updated": "2026-12-08",
    "sources": [
     {
@@ -59392,8 +59722,8 @@
     "DamageTips"
    ],
    "stars": 0,
-   "summary": "DamageTips spell tooltip addon for World of Warcraft Forever",
-   "updated": "2026-11-21",
+   "summary": "Add damage, healing, and mana details to spell tooltips in WoW: Forever.",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -59409,7 +59739,7 @@
     "DruidActionBarPager"
    ],
    "stars": 0,
-   "summary": "Automatic action bar paging for druid forms in WoW Forever \u2014 Bear, Cat and Moonkin pages switch in combat, with Blizzard, EllesmereUI, Bartender4, ElvUI and Dominos bars",
+   "summary": "Switch action bar pages automatically when your druid changes form in WoW: Forever.",
    "updated": "2026-11-22",
    "sources": [
     {
@@ -59426,7 +59756,7 @@
     "LifeTimeStats"
    ],
    "stars": 0,
-   "summary": "Lifetime character statistics for World of Warcraft: Forever: 550 stats, 107 achievements, dungeon book, damage-meter and death-recap data, in an odometer-styled dashboard.",
+   "summary": "See what your WoW: Forever characters have done, from exploration to dungeons and combat.",
    "updated": "2026-12-03",
    "sources": [
     {
@@ -59443,7 +59773,7 @@
     "!NoWelcome"
    ],
    "stars": 0,
-   "summary": "Per-addon startup chat controls for WoW Forever",
+   "summary": "Choose which WoW: Forever add-ons may post chat messages when you sign in.",
    "updated": "2026-12-03",
    "sources": [
     {
@@ -62045,7 +62375,7 @@
    ],
    "stars": 0,
    "summary": "Plug in for SharpiesGearJudge",
-   "updated": "2026-12-08",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -62090,7 +62420,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-08",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -62624,7 +62954,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -62816,6 +63146,23 @@
      "flavors": [
       "forever"
      ]
+    }
+   ]
+  },
+  {
+   "name": "TeddiGatherer",
+   "category": "professions",
+   "folders": [
+    "TeddiGatherer"
+   ],
+   "stars": 0,
+   "summary": "A gathering addon for WoW Forever",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "TeddiO/TeddiGatherer",
+     "flavors": []
     }
    ]
   },
@@ -63869,7 +64216,7 @@
    ],
    "stars": 0,
    "summary": "Leveling Codex Guide Pack Companion App",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -64245,7 +64592,7 @@
    ],
    "stars": 0,
    "summary": "Tylesser - Buff Tracker: World of Warcraft addon that shows the buffs you choose when they are missing, with click-to-buff party buttons.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -64269,7 +64616,7 @@
    ],
    "stars": 0,
    "summary": "WoW addon for WoW Forever's Commerce Authority: Craftsman's Writs and Waylaid Crates with auction prices, reputation, Merchant's Favor and the cheapest writs to buy.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -64293,7 +64640,7 @@
    ],
    "stars": 0,
    "summary": "Tylesser - Proc Glow: action buttons glow when an ability procs, with art beside your character (WoW Forever)",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -64312,7 +64659,7 @@
    ],
    "stars": 0,
    "summary": "WoW addon: sort profession recipes by profit, cost or AH value using Auctionator price data",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -64336,7 +64683,7 @@
    ],
    "stars": 0,
    "summary": "Tylesser - Stat Delta: hold Shift over an item to see what you gain or lose compared to your equipped gear.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -64360,7 +64707,7 @@
    ],
    "stars": 0,
    "summary": "Tylesser - Trade Crier: your profession links in Trade chat, one click a round. WoW Forever addon.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -64379,7 +64726,7 @@
    ],
    "stars": 0,
    "summary": "Tylesser - Collector: records the WoW Forever game data you see while you play, to share on tylesser.com for Tylesser - Data (never records players)",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -64398,7 +64745,7 @@
    ],
    "stars": 0,
    "summary": "Tylesser - Data: WoW Forever game data shared by players (NPCs, quests, drops, herbs and ore, rares, vendors, trainers, travel), rebuilt weekly",
-   "updated": "2026-12-07",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -64417,7 +64764,7 @@
    ],
    "stars": 0,
    "summary": "WoW addon: search the vendor window by item name, type or slot, then jump to or buy items",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -65398,7 +65745,7 @@
    ],
    "stars": 0,
    "summary": "Quest chains, quest levels and quest givers for the OpenXP leveling guide addon in WoW Forever. Data from ForeverDB.net (https://foreverdb.net).",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -65741,6 +66088,23 @@
    ]
   },
   {
+   "name": "M+Overview",
+   "category": "raids",
+   "folders": [
+    "M+Overview"
+   ],
+   "stars": 0,
+   "summary": "Shows your best Mythic+ keys per dungeon below the Dungeons & Raids window, with auto sign-up and auto-accept.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "VreziTW/MPlusOverview",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "WarLegendRaidTool",
    "category": "raids",
    "folders": [
@@ -66054,6 +66418,25 @@
      "flavors": [
       "forever",
       "mainline"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Thank-o-Matic",
+   "category": "auras",
+   "folders": [
+    "ThankOMatic"
+   ],
+   "stars": 0,
+   "summary": "A marvel of gnomish engineering: a World of Warcraft addon that automatically thanks players who buff you.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "WickedHanschen/ThankOMatic",
+     "flavors": [
+      "forever"
      ]
     }
    ]
@@ -67589,7 +67972,7 @@
    ],
    "stars": 0,
    "summary": "Builds de talentos para WoW Forever: Talents Forever, Icy Veins y tus enlaces, con actualizacion diaria",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -67639,14 +68022,14 @@
    ]
   },
   {
-   "name": "GanderData",
+   "name": "Tuppence",
    "category": "qol",
    "folders": [
-    "GanderData"
+    "Tuppence"
    ],
    "stars": 0,
    "summary": "World of Warcraft addons (Downcast, Hawker), released to CurseForge",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -68702,7 +69085,7 @@
    ],
    "stars": 0,
    "summary": "WoW Forever: shows each player's zone/subzone and dungeon distance directly in the LFG - How It Should Be Browse list, with a sort-by-distance heading.",
-   "updated": "2026-12-01",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -68721,7 +69104,7 @@
    ],
    "stars": 0,
    "summary": "WoW Forever add-on: remember and rate players you grouped with, shown in LFG - How It Should Be, with guild sync",
-   "updated": "2026-12-06",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -69234,7 +69617,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -69282,6 +69665,23 @@
    ]
   },
   {
+   "name": "DocksForever",
+   "category": "collections",
+   "folders": [
+    "DocksForever"
+   ],
+   "stars": 0,
+   "summary": "Your potions, food, trinkets, spells, mounts and scrolls on docks in WoW Forever's own look, each one click away. WoW Forever & Classic Era addon.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "aktalaybilisim/DocksForever",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "NavigatorForever",
    "category": "professions",
    "folders": [
@@ -69306,7 +69706,7 @@
    ],
    "stars": 0,
    "summary": "WoW mage addon for WoW Forever, Classic Era and retail (Midnight): sell portals, water, food and Mana Buns with one key. Spots requests, invites, fills the trade, tracks tips.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -69976,7 +70376,7 @@
    ],
    "stars": 0,
    "summary": "Shared settings window and Edit Mode library for the Sexy WoW addons",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -71107,7 +71507,7 @@
    ],
    "stars": 0,
    "summary": "WoW Addon",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72110,7 +72510,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft: Forever addon - all your characters at a glance: level, gold, zone, rested, professions, bags",
-   "updated": "2026-12-06",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72129,7 +72529,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft: Forever addon: auction house helper. Prices what you post just under the lowest listing and warns before you post far below the usual price.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72148,7 +72548,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72167,7 +72567,7 @@
    ],
    "stars": 0,
    "summary": "Bizzal's Forever Toolkit: all of Bizzal's World of Warcraft: Forever addons in one install.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72186,7 +72586,7 @@
    ],
    "stars": 0,
    "summary": "CooldownMate: your abilities on cooldown in one draggable bar, with the swirl and a countdown (WoW Forever)",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72205,7 +72605,7 @@
    ],
    "stars": 0,
    "summary": "FDR - Flight Data Recorder: times every flight-master flight in World of Warcraft: Forever and counts the next one down to landing.",
-   "updated": "2026-12-06",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72224,7 +72624,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft: Forever addon - ready-made macros for controller and Steam Deck players",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72243,7 +72643,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft: Forever addon - remembers where you find ore, herbs, pools, skins, chests and rares, and guides you back",
-   "updated": "2026-12-06",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -72262,7 +72662,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft: Forever addon - sells your junk and repairs your gear when you open a vendor",
-   "updated": "2026-12-08",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -72281,7 +72681,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft: Forever addon: adds ready-made class and spec macros (Paladin for now).",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72300,7 +72700,7 @@
    ],
    "stars": 0,
    "summary": "A clean mail window for WoW Forever (in testing)",
-   "updated": "2026-12-06",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72319,7 +72719,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft: Forever addon - shows tooltips at the mouse cursor",
-   "updated": "2026-12-06",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72338,7 +72738,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft: Forever addon - shades action bar buttons red when the target is out of range",
-   "updated": "2026-12-06",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72357,7 +72757,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72376,7 +72776,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft: Forever addon - a running tally of your play session: time, money, experience, quests, loot and gathering",
-   "updated": "2026-12-06",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72395,7 +72795,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft: Forever addon - accepts quests and hands them in as soon as you talk to the quest giver",
-   "updated": "2026-12-06",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -72414,7 +72814,7 @@
    ],
    "stars": 0,
    "summary": "TalentMate: talent build advice for World of Warcraft: Forever, point by point, with reasons.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -72433,7 +72833,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft: Forever addon - big + and - buttons on screen that zoom the camera, made for the Steam Deck touchscreen",
-   "updated": "2026-12-06",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -73342,6 +73742,25 @@
     {
      "type": "github",
      "repo": "byWulf/wow-arkinventory-rules-restedxp",
+     "flavors": [
+      "forever"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ArkInventory Send Mail",
+   "category": "bags",
+   "folders": [
+    "ArkInventorySendMail"
+   ],
+   "stars": 0,
+   "summary": "Mail a whole ArkInventory bag bar to another character from the mailbox (WoW Forever)",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "byWulf/wow-arkinventory-send-mail",
      "flavors": [
       "forever"
      ]
@@ -75860,7 +76279,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -75941,23 +76360,6 @@
     {
      "type": "github",
      "repo": "dBlocc/ElvUI_RedtuzkClassic",
-     "flavors": []
-    }
-   ]
-  },
-  {
-   "name": "WoWKillboard",
-   "category": "qol",
-   "folders": [
-    "WoWKillboard"
-   ],
-   "stars": 0,
-   "summary": "",
-   "updated": "2026-10-20",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "dagariane-commits/WoW_Killboard",
      "flavors": []
     }
    ]
@@ -76063,7 +76465,7 @@
    ],
    "stars": 0,
    "summary": "SpeakStone WoW Forever quest audio, pack 1 of 2. Install both packs. Requires SpeakStone_Forever_Main.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76082,7 +76484,7 @@
    ],
    "stars": 0,
    "summary": "SpeakStone WoW Forever quest audio, pack 2 of 2. Install both packs. Requires SpeakStone_Forever_Main.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76101,7 +76503,7 @@
    ],
    "stars": 0,
    "summary": "SpeakStone WoW Forever quest audio, pack 3 of 3. Install all packs. Requires SpeakStone_Forever_Main.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76120,7 +76522,7 @@
    ],
    "stars": 0,
    "summary": "SpeakStone Narration - WoW Forever gossip and book audio. Unofficial; not affiliated with Blizzard Entertainment.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76139,11 +76541,30 @@
    ],
    "stars": 0,
    "summary": "SpeakStone base addon for WoW Forever (Classic+, interface 16001). Generated from SpeakStone_Main.",
-   "updated": "2026-12-07",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
      "repo": "dandwhelan/SpeakStone_Forever_Main",
+     "flavors": [
+      "forever"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SpeakStone Narration - Forever Lore",
+   "category": "raids",
+   "folders": [
+    "SpeakStone_Forever_Pack_Lore"
+   ],
+   "stars": 0,
+   "summary": "SpeakStone WoW Forever Lore pack: the narrator tells the story of every zone, area, dungeon and boss. Requires SpeakStone_Forever_Main 6.2.0+. Unofficial; not affiliated with Blizzard Entertainment.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "dandwhelan/SpeakStone_Forever_Pack_Lore",
      "flavors": [
       "forever"
      ]
@@ -76158,7 +76579,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-07",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76196,7 +76617,7 @@
    ],
    "stars": 0,
    "summary": "SpeakStone Narration audio pack",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76215,7 +76636,7 @@
    ],
    "stars": 0,
    "summary": "SpeakStone Narration audio pack. Unofficial; not affiliated with Blizzard Entertainment.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76234,7 +76655,7 @@
    ],
    "stars": 0,
    "summary": "SpeakStone Narration audio pack",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76253,7 +76674,7 @@
    ],
    "stars": 0,
    "summary": "SpeakStone Narration audio pack",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76272,7 +76693,7 @@
    ],
    "stars": 0,
    "summary": "SpeakStone Narration audio pack",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76291,7 +76712,7 @@
    ],
    "stars": 0,
    "summary": "Quest Reader voiceover pack - Classic, part 1 of 7. Split to stay under CurseForge's 500 MB file cap.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76310,7 +76731,7 @@
    ],
    "stars": 0,
    "summary": "Quest Reader voiceover pack - Classic, part 2 of 7. Split to stay under CurseForge's 500 MB file cap.",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76329,7 +76750,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76348,7 +76769,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76367,7 +76788,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76386,7 +76807,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76405,7 +76826,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76424,7 +76845,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76443,7 +76864,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76462,7 +76883,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76481,7 +76902,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -76861,7 +77282,7 @@
    ],
    "stars": 0,
    "summary": "WoW Forever addon: Auctionator snipe caps and selling prices from hourly auction house data, plus a ledger of every flip",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -78987,7 +79408,7 @@
    ],
    "stars": 0,
    "summary": "Proyecto para mejorar el addon de CalvitosGuild",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -81436,7 +81857,7 @@
    ],
    "stars": 0,
    "summary": "Goldfang: a gold planner and levelling guide for WoW Forever, its companion and shared database",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -82117,7 +82538,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -82126,6 +82547,24 @@
       "forever",
       "mainline"
      ]
+    }
+   ]
+  },
+  {
+   "name": "AzerothNarrator",
+   "category": "quests",
+   "folders": [
+    "AzerothNarrator",
+    "AzerothNarrator_Lore"
+   ],
+   "stars": 0,
+   "summary": "Spoiler-safe, faction-aware bilingual (enUS/zhCN) fireside storyteller & personal adventure chronicle for World of Warcraft: Forever (1.60.1) \u2014 48 zones, 2,360 voiced tales, 100% pure Lua.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "hengheng2100/AzerothNarrator",
+     "flavors": []
     }
    ]
   },
@@ -82331,6 +82770,23 @@
    ]
   },
   {
+   "name": "SyncForever",
+   "category": "qol",
+   "folders": [
+    "SyncForever"
+   ],
+   "stars": 0,
+   "summary": "",
+   "updated": "2026-12-11",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "hisXLNC/SyncForever",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "AbsorbWatch",
    "category": "qol",
    "folders": [
@@ -82355,7 +82811,7 @@
    ],
    "stars": 0,
    "summary": "A simple addon to remind you about missing buffs in WoW: Forever",
-   "updated": "2026-12-06",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -82507,6 +82963,23 @@
      "flavors": [
       "mainline"
      ]
+    }
+   ]
+  },
+  {
+   "name": "GHOST",
+   "category": "chat",
+   "folders": [
+    "GHOST"
+   ],
+   "stars": 0,
+   "summary": "GHOST: a guild addon for WoW: Forever that syncs with a Discord bot you host yourself",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "hustlersdev/ghost",
+     "flavors": []
     }
    ]
   },
@@ -82962,7 +83435,7 @@
    ],
    "stars": 0,
    "summary": "Campfire & Cozy Sleeping Bag invite manager, humorous refresh toasts, TOS-compliant native macros, and peer-synced Horde & Alliance Snuggies Leaderboards for World of Warcraft: Forever (1.60.1 / Interface 16001).",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -82981,7 +83454,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -83333,6 +83806,23 @@
    ]
   },
   {
+   "name": "DailyXPBar",
+   "category": "quests",
+   "folders": [
+    "DailyXPBar"
+   ],
+   "stars": 0,
+   "summary": "An addon for World of Warcraft Forever that replaces the default experience bar",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "j3r-dev/WoW-Forever-DailyXPBar",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "OneKeyFishing",
    "category": "professions",
    "folders": [
@@ -83432,7 +83922,7 @@
    ],
    "stars": 0,
    "summary": "Configurable, click-driven pet stance and autocast profiles for World of Warcraft: Forever.",
-   "updated": "2026-12-02",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -83826,6 +84316,25 @@
    ]
   },
   {
+   "name": "Doctor's Titan Extensions",
+   "category": "qol",
+   "folders": [
+    "DoctorsTitanExtensions"
+   ],
+   "stars": 0,
+   "summary": "Doctor's Titan Extensions: standalone Titan Panel utilities for World of Warcraft: Forever",
+   "updated": "2026-12-09",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "jdylanmc/forever-titan-extensions",
+     "flavors": [
+      "forever"
+     ]
+    }
+   ]
+  },
+  {
    "name": "WhatsMySpeed",
    "category": "qol",
    "folders": [
@@ -83925,6 +84434,23 @@
     {
      "type": "github",
      "repo": "jeferson-jcosta/Milkshakson-ReadyQuests",
+     "flavors": []
+    }
+   ]
+  },
+  {
+   "name": "Milkshakson-Rivals",
+   "category": "pvp",
+   "folders": [
+    "Milkshakson-Rivals"
+   ],
+   "stars": 0,
+   "summary": "WoW: Forever addon - PvP rival tracker and enemy player alert: who ganked you, who you killed, rivals. English + Portugues.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "jeferson-jcosta/Milkshakson-Rivals",
      "flavors": []
     }
    ]
@@ -84721,6 +85247,23 @@
    ]
   },
   {
+   "name": "PartyQuestRoute",
+   "category": "quests",
+   "folders": [
+    "PartyQuestRoute"
+   ],
+   "stars": 0,
+   "summary": "WoW Forever addon: pick your quests, get a short route, and see where your party is on each one.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "jonathancartwright/QuestRoute",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "ZodUI",
    "category": "ui",
    "folders": [
@@ -85440,7 +85983,7 @@
    ],
    "stars": 0,
    "summary": "World of Warcraft crit counter addon (account-wide & per-character) with customizable and random sounds",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -85854,7 +86397,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -86268,7 +86811,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever addon - a poker roguelike dealt in whenever you take a flight path",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -86938,7 +87481,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-08",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -88134,6 +88677,23 @@
    ]
   },
   {
+   "name": "SkillHelper",
+   "category": "professions",
+   "folders": [
+    "SkillHelper"
+   ],
+   "stars": 0,
+   "summary": "Addon to allow quick viewing of Profession Skill Bars, Access to quick use Skill Buttons,",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "lownignitus/SkillHelper",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "iLvLr",
    "category": "qol",
    "folders": [
@@ -88344,6 +88904,25 @@
       "mainline",
       "mists",
       "titan"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Forever Order System",
+   "category": "economy",
+   "folders": [
+    "ForeverOrderSystem"
+   ],
+   "stars": 0,
+   "summary": "Crafting orders between players for WoW Forever: order from offline crafters, pick crafters by price or rating, settle by COD mail or in person. \u4e2d\u82f1\u53cc\u8bed\u3002",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "lukecold/ForeverOrderSystem",
+     "flavors": [
+      "forever"
      ]
     }
    ]
@@ -88960,7 +89539,7 @@
    ],
    "stars": 0,
    "summary": "Voiceover pack for ChattyLittleNpc addon Midnight Wow expansion",
-   "updated": "2026-12-02",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89348,7 +89927,7 @@
    ],
    "stars": 0,
    "summary": "When a raid break timer ends, a vanilla boss calls you back. DBM, BigWigs and Blizzard countdown. WoW: Forever.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89367,7 +89946,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever Frost Mage suite: BarrierReef",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89386,7 +89965,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever addon: pet and Hawk box for Hunters - pet happiness and ability flashes live, then the you / pet / Hawk damage split.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89405,7 +89984,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever Frost Mage suite: ConeOfPlenty",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89443,7 +90022,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever Frost Mage suite: EightSecondArgument",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89462,7 +90041,7 @@
    ],
    "stars": 0,
    "summary": "Details! plugin: avoidable-damage and deaths board after group fights, with a season tally. WoW: Forever.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89481,7 +90060,7 @@
    ],
    "stars": 0,
    "summary": "All-in-one Frost Mage HUD suite for World of Warcraft: Forever \u2014 combines all seven Frost helpers with a simple /frost toggle panel.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89500,7 +90079,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever addon: Windfury tracker for Shamans - counts procs live, then shows Windfury's damage, share and average per proc.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89519,7 +90098,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever addon (formerly FarmTracker): gold per hour per farming spot and a this-spot-vs-your-best verdict.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89538,7 +90117,7 @@
    ],
    "stars": 0,
    "summary": "Gag countdown voices for BigWigs: murlocs, kobolds and peons count you in. WoW: Forever.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89557,7 +90136,7 @@
    ],
    "stars": 0,
    "summary": "Heating Up counter for Fire Mages: hot Pyros, wasted stacks, Pyroblast and Ignite share. (WoW: Forever addon)",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89576,7 +90155,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever Frost Mage suite: HoldTheWeather",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89588,14 +90167,14 @@
    ]
   },
   {
-   "name": "Light Speed",
+   "name": "Speed of Light",
    "category": "class",
    "folders": [
     "LightSpeed"
    ],
    "stars": 0,
    "summary": "Infusion of Light counter for Holy Paladins: fast Holy Lights, lost Infusions, share. (WoW: Forever addon)",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89614,7 +90193,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever addon: AH/vendor price and a sell-or-vendor verdict on leather and herb tooltips.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89633,7 +90212,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever addon: compares your faction AH with the neutral (Booty Bay/Gadgetzan/Everlook) AH and lists flips worth carrying, after the cut.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89653,7 +90232,7 @@
    ],
    "stars": 0,
    "summary": "Searing Light counter for Holy Priests: free Holy Novas used, lost, and their share. (WoW: Forever addon)",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89672,7 +90251,7 @@
    ],
    "stars": 0,
    "summary": "Lightning Overload counter for Elemental Shamans: bonus bolts, streaks and their damage share. (WoW: Forever addon)",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89710,7 +90289,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever addon: logs AH prices from your own scans and searches, with trends and CSV export.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89729,7 +90308,7 @@
    ],
    "stars": 0,
    "summary": "The peon's \"Job's done!\" when Questie sees a quest's objectives finished. WoW: Forever.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89748,7 +90327,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever addon: Reckoning and Seal of Command counter for Paladins - counts charges and procs live, then shows damage, share and average per proc.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89767,7 +90346,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever Frost Mage suite: ScrollCall",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89786,7 +90365,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever addon: Nightfall counter for Warlocks - flashes on Shadow Trance, counts instant Shadow Bolts, then shows Shadow Bolt damage, share and average.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89805,7 +90384,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever Frost Mage suite: ShatterHappens",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89824,7 +90403,7 @@
    ],
    "stars": 0,
    "summary": "Weaponmaster counter for Arms Warriors: extra swings, chains, per-weapon tally. (WoW: Forever addon)",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89843,7 +90422,7 @@
    ],
    "stars": 0,
    "summary": "Eclipse counter for Balance Druids: fast Starfires, wasted charges, Starfire share. (WoW: Forever addon)",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89862,7 +90441,7 @@
    ],
    "stars": 0,
    "summary": "WoW: Forever Frost Mage suite: WaterBill",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -89881,7 +90460,7 @@
    ],
    "stars": 0,
    "summary": "Vanilla victory and wipe lines for DBM's sound lists and LibSharedMedia. WoW: Forever.",
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -90215,6 +90794,23 @@
    ]
   },
   {
+   "name": "AuctionDesk",
+   "category": "economy",
+   "folders": [
+    "AuctionDesk"
+   ],
+   "stars": 0,
+   "summary": "",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "mdiener/wow-addons",
+     "flavors": []
+    }
+   ]
+  },
+  {
    "name": "Lookout",
    "category": "quests",
    "folders": [
@@ -90370,7 +90966,7 @@
    ],
    "stars": 0,
    "summary": "Addon de WoW de Rebirth Knights: prende el registro de combate avanzado al entrar a una banda",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -90520,6 +91116,23 @@
      "flavors": [
       "forever"
      ]
+    }
+   ]
+  },
+  {
+   "name": "ForeverBetterChat",
+   "category": "chat",
+   "folders": [
+    "ForeverBetterChat"
+   ],
+   "stars": 0,
+   "summary": "",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "mihailfox/forever-better-chat",
+     "flavors": []
     }
    ]
   },
@@ -92473,7 +93086,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -92807,7 +93420,7 @@
    ],
    "stars": 0,
    "summary": "Forever Rogue: the do-everything Rogue companion for WoW Forever (Pick Pocket log, junkboxes and Lockpicking, poisons, rotation, gear, leveling, gold, PvP).",
-   "updated": "2026-11-20",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -92933,23 +93546,6 @@
    ]
   },
   {
-   "name": "NiniTools",
-   "category": "qol",
-   "folders": [
-    "NiniTools"
-   ],
-   "stars": 0,
-   "summary": "",
-   "updated": "2026-12-09",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "niniano/NiniTools",
-     "flavors": []
-    }
-   ]
-  },
-  {
    "name": "WatchX",
    "category": "nameplates",
    "folders": [
@@ -92957,7 +93553,7 @@
    ],
    "stars": 0,
    "summary": "WatchX \u2013 a PvP addon for WoW: Forever: Nearby enemies, Kill on sight, WANTED bounties, nameplate icons and phone alerts, plus a rare scan like unitscan.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -93028,7 +93624,7 @@
    ],
    "stars": 0,
    "summary": "Player Codex: notes on other players for WoW Forever and Retail",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -94458,7 +95054,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -94751,7 +95347,7 @@
    ],
    "stars": 0,
    "summary": "Dungeon and raid maps, loot and boss abilities for WoW Forever, built into the default World Map (WoW addon, GPL-3.0).",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -94977,6 +95573,23 @@
      "flavors": [
       "mainline"
      ]
+    }
+   ]
+  },
+  {
+   "name": "RaceLobby",
+   "category": "qol",
+   "folders": [
+    "RaceLobby"
+   ],
+   "stars": 0,
+   "summary": "Mirage Raceway \u2013 race lobby addon for WoW Forever: roll a destination, countdown, first to arrive wins",
+   "updated": "2026-12-07",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "phuelsebus/wow-race-lobby",
+     "flavors": []
     }
    ]
   },
@@ -95368,7 +95981,7 @@
    ],
    "stars": 0,
    "summary": "No-DKP raid loot for WoW Forever: soft reserves, server-verified rolls, one item each, raid history and a shared loot catalogue.",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -95572,7 +96185,7 @@
    ],
    "stars": 0,
    "summary": "Stacked whisper windows, quick replies, and searchable whisper history.",
-   "updated": "2026-11-26",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -95652,7 +96265,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -95660,6 +96273,23 @@
      "flavors": [
       "mainline"
      ]
+    }
+   ]
+  },
+  {
+   "name": "ProfessionExchange",
+   "category": "professions",
+   "folders": [
+    "ProfessionExchange"
+   ],
+   "stars": 0,
+   "summary": "Crafting requests, quotes and profession services in the WoW Forever Professions window. Open with /pex.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "psalkowski/ProfessionExchange",
+     "flavors": []
     }
    ]
   },
@@ -95751,7 +96381,7 @@
    ],
    "stars": 0,
    "summary": "Queue native WoW equipment swaps until combat ends",
-   "updated": "2026-12-07",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -95789,7 +96419,7 @@
    ],
    "stars": 0,
    "summary": "WoW Forever addon showing time until full health and mana while eating or drinking",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -96089,6 +96719,119 @@
     {
      "type": "github",
      "repo": "pvwvuow/bagnotebook",
+     "flavors": []
+    }
+   ]
+  },
+  {
+   "name": "WoWStockVoice",
+   "category": "qol",
+   "folders": [
+    "WoWStockVoice",
+    "WoWStockVoice_Data01",
+    "WoWStockVoice_Data02",
+    "WoWStockVoice_Data03",
+    "WoWStockVoice_Data04",
+    "WoWStockVoice_Data05",
+    "WoWStockVoice_Data06",
+    "WoWStockVoice_Data07",
+    "WoWStockVoice_Data08",
+    "WoWStockVoice_Data09",
+    "WoWStockVoice_Data10",
+    "WoWStockVoice_Data11",
+    "WoWStockVoice_Data12",
+    "WoWStockVoice_Data13",
+    "WoWStockVoice_Data14",
+    "WoWStockVoice_Data15",
+    "WoWStockVoice_Data16",
+    "WoWStockVoice_Data17",
+    "WoWStockVoice_Data18",
+    "WoWStockVoice_Data19",
+    "WoWStockVoice_Data20",
+    "WoWStockVoice_Data21",
+    "WoWStockVoice_Data22",
+    "WoWStockVoice_Data23",
+    "WoWStockVoice_Data24",
+    "WoWStockVoice_Data25",
+    "WoWStockVoice_Data26",
+    "WoWStockVoice_Data27",
+    "WoWStockVoice_Data28",
+    "WoWStockVoice_Data29",
+    "WoWStockVoice_Data30",
+    "WoWStockVoice_Data31",
+    "WoWStockVoice_Data32",
+    "WoWStockVoice_Data33",
+    "WoWStockVoice_Data34",
+    "WoWStockVoice_Data35",
+    "WoWStockVoice_Data36",
+    "WoWStockVoice_Data37",
+    "WoWStockVoice_Data38",
+    "WoWStockVoice_Data39",
+    "WoWStockVoice_Data40",
+    "WoWStockVoice_Data41",
+    "WoWStockVoice_Data42",
+    "WoWStockVoice_Data43",
+    "WoWStockVoice_Data44",
+    "WoWStockVoice_Data45",
+    "WoWStockVoice_Data46",
+    "WoWStockVoice_Data47",
+    "WoWStockVoice_Data48",
+    "WoWStockVoice_Data49",
+    "WoWStockVoice_Data50",
+    "WoWStockVoice_Data51",
+    "WoWStockVoice_Data52",
+    "WoWStockVoice_Data53",
+    "WoWStockVoice_Data54",
+    "WoWStockVoice_Data55",
+    "WoWStockVoice_Data56",
+    "WoWStockVoice_Data57",
+    "WoWStockVoice_Data58",
+    "WoWStockVoice_Data59",
+    "WoWStockVoice_Data60",
+    "WoWStockVoice_Data61",
+    "WoWStockVoice_Data62",
+    "WoWStockVoice_Data63",
+    "WoWStockVoice_Data64",
+    "WoWStockVoice_Data65",
+    "WoWStockVoice_Data66",
+    "WoWStockVoice_Data67",
+    "WoWStockVoice_Data68",
+    "WoWStockVoice_Data69",
+    "WoWStockVoice_Data70",
+    "WoWStockVoice_Data71",
+    "WoWStockVoice_Data72",
+    "WoWStockVoice_Data73",
+    "WoWStockVoice_Data74",
+    "WoWStockVoice_Data75",
+    "WoWStockVoice_Data76",
+    "WoWStockVoice_Data77",
+    "WoWStockVoice_Data78",
+    "WoWStockVoice_Data79",
+    "WoWStockVoice_Data80",
+    "WoWStockVoice_Data81",
+    "WoWStockVoice_Data82",
+    "WoWStockVoice_Data83",
+    "WoWStockVoice_Data84",
+    "WoWStockVoice_Data85",
+    "WoWStockVoice_Data86",
+    "WoWStockVoice_Data87",
+    "WoWStockVoice_Data88",
+    "WoWStockVoice_Data89",
+    "WoWStockVoice_Data90",
+    "WoWStockVoice_Data91",
+    "WoWStockVoice_Data92",
+    "WoWStockVoice_Data93",
+    "WoWStockVoice_Data94",
+    "WoWStockVoice_Data95",
+    "WoWStockVoice_Data96"
+   ],
+   "stars": 0,
+   "summary": "SATLOOT Markets \u00b7 \u9b54\u517d\u4e16\u754c\u884c\u60c5\u81ea\u9009\u3001\u79c1\u804a\u67e5\u4ef7\u4e0e\u827e\u6cfd\u62c9\u65af\u4ea4\u6613\u6240 | WoW add-on and optional desktop companion \u00b7 MIT",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "q3579338/SATLOOT-WoW",
      "flavors": []
     }
    ]
@@ -96572,6 +97315,23 @@
      "flavors": [
       "mainline"
      ]
+    }
+   ]
+  },
+  {
+   "name": "AGGRESSION",
+   "category": "raids",
+   "folders": [
+    "AGGRESSION"
+   ],
+   "stars": 0,
+   "summary": "Guild addon for WoW Forever: members, professions, crafting market, attunements, raid consumables and summons.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "rahlock/aggression-guild-suite",
+     "flavors": []
     }
    ]
   },
@@ -99076,6 +99836,25 @@
    ]
   },
   {
+   "name": "ZugZugGo",
+   "category": "qol",
+   "folders": [
+    "ZugZugGo"
+   ],
+   "stars": 0,
+   "summary": "",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "shwill/wow-addon-ZugZugGo",
+     "flavors": [
+      "forever"
+     ]
+    }
+   ]
+  },
+  {
    "name": "ShyXP",
    "category": "quests",
    "folders": [
@@ -99119,7 +99898,7 @@
    ],
    "stars": 0,
    "summary": "A family of World of Warcraft addons for WoW Forever. Quests with a route guide, maps, bags, unit frames, nameplates, chat, the auction house and more, all wearing one look you pick once. Each commit here is one release,",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -99138,7 +99917,7 @@
    ],
    "stars": 0,
    "summary": "The terrain the addons find routes over: the ground of each world in three dimensions, read from the game's own files, loaded only while you're in that world. Released alongside the addons and changes only when the game'",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -99281,7 +100060,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -100679,6 +101458,25 @@
    ]
   },
   {
+   "name": "PetCompass",
+   "category": "maps",
+   "folders": [
+    "PetCompass"
+   ],
+   "stars": 0,
+   "summary": "All-in-one World of Warcraft battle pet addon: collection overview, pet & vendor map pins, team suggestions, battle helper and leveling queue. Part of the Compass family.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "streamontobi/PetCompass",
+     "flavors": [
+      "mainline"
+     ]
+    }
+   ]
+  },
+  {
    "name": "Godslayer",
    "category": "chat",
    "folders": [
@@ -100975,25 +101773,6 @@
      "repo": "swirladdons/swirlui",
      "flavors": [
       "mainline"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "DoesItLive",
-   "category": "qol",
-   "folders": [
-    "DoesItLive"
-   ],
-   "stars": 0,
-   "summary": "",
-   "updated": "2026-12-07",
-   "sources": [
-    {
-     "type": "github",
-     "repo": "swirllyman/DoesItLive",
-     "flavors": [
-      "forever"
      ]
     }
    ]
@@ -101355,6 +102134,25 @@
     {
      "type": "github",
      "repo": "tf4482/AutoRole",
+     "flavors": [
+      "forever"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DmgMeterControl",
+   "category": "combat",
+   "folders": [
+    "DmgMeterControl"
+   ],
+   "stars": 0,
+   "summary": "",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "tf4482/DmgMeterControl",
      "flavors": [
       "forever"
      ]
@@ -102604,6 +103402,25 @@
    ]
   },
   {
+   "name": "LitanyMarker",
+   "category": "qol",
+   "folders": [
+    "LitanyMarker"
+   ],
+   "stars": 0,
+   "summary": "WoW Forever addon: outlines the action buttons of your last heal, for Litany of Light",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "trevjonez/LitanyMarker",
+     "flavors": [
+      "forever"
+     ]
+    }
+   ]
+  },
+  {
    "name": "TalkingForever",
    "category": "chat",
    "folders": [
@@ -102685,7 +103502,7 @@
    ],
    "stars": 0,
    "summary": "",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
     {
      "type": "github",
@@ -102918,13 +103735,17 @@
    ],
    "stars": 0,
    "summary": "A Discord-style chat addon for World of Warcraft: Forever",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
      "repo": "tyggerdev/Blizzcord",
      "flavors": [
-      "forever"
+      "bcc",
+      "classic",
+      "forever",
+      "mainline",
+      "mists"
      ]
     }
    ]
@@ -103448,7 +104269,7 @@
    ],
    "stars": 0,
    "summary": "PandaQuest Database",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "type": "github",
@@ -103568,6 +104389,25 @@
     {
      "type": "github",
      "repo": "viceaperez/ForeverSpeed",
+     "flavors": [
+      "forever"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PartyAlert",
+   "category": "qol",
+   "folders": [
+    "PartyAlert"
+   ],
+   "stars": 0,
+   "summary": "",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "type": "github",
+     "repo": "viceaperez/PartyAlert",
      "flavors": [
       "forever"
      ]
